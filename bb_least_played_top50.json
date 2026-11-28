@@ -1,17 +1,5 @@
 [
   {
-    "artist": "Wham!",
-    "title": "Last Christmas (Pudding Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 11:43:39Z",
-    "last_played_vienna": "2026-11-22 12:43:39 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Ricchi E Poveri",
     "title": "Sarà perché ti amo",
     "type": "Station-Specific",
@@ -53,7 +41,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-27 18:43:56Z",
     "last_played_vienna": "2026-11-27 19:43:56 MEZ",
     "file_id": "",
@@ -65,9 +53,21 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-27 19:53:56Z",
     "last_played_vienna": "2026-11-27 20:53:56 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Melanie Thornton",
+    "title": "Wonderful Dream (Holidays Are Coming) (Radio Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-11-28 19:13:00Z",
+    "last_played_vienna": "2026-11-28 20:13:00 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -156,18 +156,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Palaver",
-    "title": "Rainer us der Diskothek (Party Edit)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-26 11:32:21Z",
-    "last_played_vienna": "2026-11-26 12:32:21 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "MEUTE",
     "title": "Delirium",
     "type": "Station-Specific",
@@ -185,7 +173,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-27 19:37:26Z",
     "last_played_vienna": "2026-11-27 20:37:26 MEZ",
     "file_id": "",
@@ -212,6 +200,18 @@
     "play_count_24h": 1,
     "last_played": "2026-11-28 14:04:28Z",
     "last_played_vienna": "2026-11-28 15:04:28 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas (Pudding Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-11-28 17:44:59Z",
+    "last_played_vienna": "2026-11-28 18:44:59 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -344,6 +344,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-27 13:35:55Z",
     "last_played_vienna": "2026-11-27 14:35:55 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Palaver",
+    "title": "Rainer us der Diskothek (Party Edit)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-11-28 17:37:29Z",
+    "last_played_vienna": "2026-11-28 18:37:29 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -509,7 +521,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-27 20:04:56Z",
     "last_played_vienna": "2026-11-27 21:04:56 MEZ",
     "file_id": "",
@@ -521,7 +533,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-27 20:47:27Z",
     "last_played_vienna": "2026-11-27 21:47:27 MEZ",
     "file_id": "",
@@ -586,17 +598,5 @@
     "last_played_vienna": "2026-10-09 19:05:31 MESZ",
     "file_id": "",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Kalim",
-    "title": "LINEA ROSSA",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-10 14:54:33Z",
-    "last_played_vienna": "2026-10-10 16:54:33 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
   }
 ]

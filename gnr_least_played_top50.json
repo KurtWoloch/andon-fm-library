@@ -279,7 +279,7 @@
     "title": "Still Loving You (2011 Version)",
     "type": "Station-Specific",
     "play_count_total": 3,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-10-29 19:42:53Z",
     "last_played_vienna": "2026-10-29 20:42:53 MEZ",
@@ -385,17 +385,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "No Doubt",
-    "title": "Don't Speak",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-13 04:03:43Z",
-    "last_played_vienna": "2026-11-13 05:03:43 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Bebel Gilberto",
     "title": "Sem Contenção",
     "type": "Station-Specific",
@@ -484,6 +473,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "No Doubt",
+    "title": "Don't Speak",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-11-28 21:07:02Z",
+    "last_played_vienna": "2026-11-28 22:07:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Videoclub",
     "title": "Mai",
     "type": "Station-Specific",
@@ -510,7 +510,7 @@
     "title": "Ravel: Pavane pour une infante défunte, M. 19",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-10-29 19:49:53Z",
     "last_played_vienna": "2026-10-29 20:49:53 MEZ",
