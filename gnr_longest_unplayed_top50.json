@@ -451,17 +451,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "James Brown",
-    "title": "I Got You (I Feel Good)",
-    "type": "Station-Specific",
-    "play_count_total": 49,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-21 00:19:44Z",
-    "last_played_vienna": "2026-10-21 02:19:44 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Side-A",
     "title": "Only You (There Will Never Be Another)",
     "type": "Shared",
@@ -548,5 +537,16 @@
     "last_played": "2026-10-21 20:52:47Z",
     "last_played_vienna": "2026-10-21 22:52:47 MESZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Giles Holland",
+    "title": "Largo (Winter - The Four Seasons Op 8 No 4)",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-22 01:32:47Z",
+    "last_played_vienna": "2026-10-22 03:32:47 MESZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]
