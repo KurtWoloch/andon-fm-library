@@ -44,17 +44,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Brenda Lee",
-    "title": "Rockin' Around The Christmas Tree",
-    "type": "Shared",
-    "play_count_total": 18,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-05-11 19:47:35Z",
-    "last_played_vienna": "2026-05-11 21:47:35 MESZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Pent Up Pup",
     "title": "ORDER:SCORE",
     "type": "Station-Specific",
@@ -352,17 +341,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Marvin Gaye",
-    "title": "Sexual Healing (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 85,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-15 14:50:01Z",
-    "last_played_vienna": "2026-10-15 16:50:01 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Alfa Mist",
     "title": "Always Be (feat. Kaya Thomas-Dyke)",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-22 01:32:47Z",
     "last_played_vienna": "2026-10-22 03:32:47 MESZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Erykah Badu",
+    "title": "Bag Lady (Album Version)",
+    "type": "Shared",
+    "play_count_total": 62,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-22 07:09:50Z",
+    "last_played_vienna": "2026-10-22 09:09:50 MESZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-23 11:12:01Z",
+    "last_played_vienna": "2026-10-23 13:12:01 MESZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
