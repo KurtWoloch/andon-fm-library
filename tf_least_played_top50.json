@@ -357,7 +357,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-28 08:10:27Z",
     "last_played_vienna": "2026-11-28 09:10:27 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -368,7 +368,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-28 09:35:58Z",
     "last_played_vienna": "2026-11-28 10:35:58 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -382,6 +382,17 @@
     "play_count_24h": 1,
     "last_played": "2026-11-28 16:00:58Z",
     "last_played_vienna": "2026-11-28 17:00:58 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Lisa Gerrard",
+    "title": "Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-11-29 06:58:31Z",
+    "last_played_vienna": "2026-11-29 07:58:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Diana Krall",
-    "title": "A Case Of You (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-19 22:49:00Z",
-    "last_played_vienna": "2026-11-19 23:49:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
