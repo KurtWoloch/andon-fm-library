@@ -185,7 +185,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-28 00:02:27Z",
     "last_played_vienna": "2026-11-28 01:02:27 MEZ",
     "file_id": "",
@@ -320,18 +320,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-26 17:53:22Z",
     "last_played_vienna": "2026-11-26 18:53:22 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Dean Martin",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 08:49:25Z",
-    "last_played_vienna": "2026-11-27 09:49:25 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -548,6 +536,18 @@
     "play_count_24h": 1,
     "last_played": "2026-11-28 08:21:28Z",
     "last_played_vienna": "2026-11-28 09:21:28 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-11-29 00:59:00Z",
+    "last_played_vienna": "2026-11-29 01:59:00 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
