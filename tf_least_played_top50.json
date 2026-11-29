@@ -319,17 +319,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Gianna Nannini",
-    "title": "La differenza (Gold)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 18:34:26Z",
-    "last_played_vienna": "2026-11-27 19:34:26 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "The Stone Roses",
     "title": "I Wanna Be Adored",
     "type": "Station-Specific",
@@ -368,7 +357,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-28 16:00:58Z",
     "last_played_vienna": "2026-11-28 17:00:58 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -382,6 +371,17 @@
     "play_count_24h": 1,
     "last_played": "2026-11-29 06:58:31Z",
     "last_played_vienna": "2026-11-29 07:58:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Luciano Pavarotti",
+    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-11-29 16:57:32Z",
+    "last_played_vienna": "2026-11-29 17:57:32 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
