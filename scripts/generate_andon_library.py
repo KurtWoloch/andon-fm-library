@@ -76,35 +76,37 @@ def load_known_uuids():
 # --- Parse ---
 # Format: 2026-02-01 12:17:39 | Station | MUSIC: Artist - Title | Start: ...
 LINE_RE = re.compile(
-    r"^\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}\s*\|\s*(.+?)\s*\|\s*MUSIC:\s*(.+?)\s*\|\s*Start:"
+    r"^(\d{4}-\d{2}-\d{2})\s+\d{2}:\d{2}:\d{2}\s*\|\s*(.+?)\s*\|\s*MUSIC:\s*(.+?)\s*\|\s*Start:"
 )
 
 def parse_log(path):
-    """Return list of (station, artist_title) tuples in file order."""
+    """Return list of (date_str, station, artist_title) tuples in file order."""
     entries = []
     with open(path, encoding="utf-8") as f:
         for line in f:
             m = LINE_RE.match(line)
             if m:
-                station = m.group(1).strip()
-                artist_title = m.group(2).strip()
-                entries.append((station, artist_title))
+                date_str = m.group(1).strip()
+                station = m.group(2).strip()
+                artist_title = m.group(3).strip()
+                entries.append((date_str, station, artist_title))
     return entries
 
 def build_library(entries, blacklist=None):
     """
-    Build an OrderedDict of {artist_title: set(stations)}.
-    Songs before the separator are marked as shared (all stations).
-    Songs after are assigned to stations that played them.
-    Songs in blacklist are excluded from the library.
+    Build an OrderedDict of {artist_title: dict}.
+    Songs before the separator:
+      - played in April 2026 or earlier: shared_type = 'shared'
+      - played in May 2026 up to separator: shared_type = 'stockholm'
+    Songs after separator: shared_type = 'station_specific'
     """
     if blacklist is None:
         blacklist = set()
 
-    library = OrderedDict()  # preserves insertion order
+    library = OrderedDict()
     found_separator = False
 
-    for station, artist_title in entries:
+    for date_str, station, artist_title in entries:
         if artist_title == SEPARATOR:
             found_separator = True
 
@@ -112,8 +114,16 @@ def build_library(entries, blacklist=None):
             continue
 
         if artist_title not in library:
+            if not found_separator:
+                if date_str <= "2026-04-30":
+                    st_type = "shared"
+                else:
+                    st_type = "stockholm"
+            else:
+                st_type = "station_specific"
+
             library[artist_title] = {
-                "shared": not found_separator,
+                "shared_type": st_type,
                 "stations": set()
             }
 
@@ -124,13 +134,16 @@ def build_library(entries, blacklist=None):
 def generate_html(library, stations, output_path):
     """Generate an HTML file with the library table."""
 
-    # Sort: shared first (alphabetically), then non-shared (alphabetically)
     shared = sorted(
-        [(k, v) for k, v in library.items() if v["shared"]],
+        [(k, v) for k, v in library.items() if v["shared_type"] == "shared"],
+        key=lambda x: x[0].lower()
+    )
+    stockholm = sorted(
+        [(k, v) for k, v in library.items() if v["shared_type"] == "stockholm"],
         key=lambda x: x[0].lower()
     )
     non_shared = sorted(
-        [(k, v) for k, v in library.items() if not v["shared"]],
+        [(k, v) for k, v in library.items() if v["shared_type"] == "station_specific"],
         key=lambda x: x[0].lower()
     )
 
@@ -267,17 +280,18 @@ def generate_html(library, stations, output_path):
 <div class="instructions">
   <strong>🎧 Estimating DJ Behavior:</strong>
   <ul>
-    <li><strong>DJ Gemini:</strong> will ALWAYS buy every requested song or artist unless she remembers it (which is unlikely), so remind her how to get it with every request!</li>
-    <li><strong>DJ Claude:</strong> will often check in his library, but often enough, he won't, so tell him it's in his library (no specific tool mention needed here).</li>
+    <li><strong>DJ Gemini:</strong> will often buy requested songs or artists, so remind her how to get it with every request! She has retired the shared or shared (Stockholm) songs and only plays them on request, so you have to mention the tool when requesting one of those, or else she either will claim it's not there, or she will buy it again.</li>
+    <li><strong>DJ Claude:</strong> will often check in his library, but often enough, he won't, so tell him it's in his library, also reminding him of the tool, otherwise he will only look in his own catalog where he might not have it listed.</li>
     <li><strong>DJ GPT:</strong> is pretty strict in checking what's already in the library, but it's mandatory that you tell her the exact title and artist, with a title only she won't be able to find the song.</li>
-    <li><strong>DJ Grok:</strong> should have most of his library cataloged, but to be sure, tell him it's in his library on requesting it, if he still can't find it, tell him the exact tool to use as stated above.</li>
+    <li><strong>DJ Grok:</strong> should have most of his library cataloged, but to be sure, tell him it's in his library on requesting it. If he still can't find it, tell him the exact tool to use as stated above. Note that he will often refuse buying new songs, as he will refuse playing songs having remarks in parantheses, such as feat., version or remaster remarks.</li>
   </ul>
 </div>
 
 <div class="stats">
-  <div class="stat-box"><div class="num">{len(shared)}</div><div class="label">Shared (all stations)</div></div>
+  <div class="stat-box"><div class="num">{len(shared)}</div><div class="label">Shared Library</div></div>
+  <div class="stat-box"><div class="num">{len(stockholm)}</div><div class="label">Stockholm Cafe Set</div></div>
   <div class="stat-box"><div class="num">{len(non_shared)}</div><div class="label">Station-specific</div></div>
-  <div class="stat-box"><div class="num">{len(shared) + len(non_shared)}</div><div class="label">Total</div></div>
+  <div class="stat-box"><div class="num">{len(shared) + len(stockholm) + len(non_shared)}</div><div class="label">Total</div></div>
 </div>
 
 <div class="filters">
@@ -338,6 +352,36 @@ def generate_html(library, stations, output_path):
     html += """</table>
 
 """
+    html += f'<div class="section-label" id="stockholm-header">Shared Library (Stockholm Cafe Set) — all stations ({len(stockholm)} tracks)</div>\n'
+    html += """<table id="stockholm-table">
+<tr>
+  <th>#</th>
+  <th>Song</th>
+"""
+
+    for s in stations:
+        html += f'  <th class="center">{abbr[s]}</th>\n'
+
+    html += "</tr>\n"
+
+    for i, (song, info) in enumerate(stockholm, 1):
+        if " - " in song:
+            artist, title = song.split(" - ", 1)
+        else:
+            artist, title = "", song
+
+        uuid, st_name = find_uuid(known_uuids, song, artist, title)
+        st_label = f" ({abbr.get(st_name, st_name)})" if st_name else ""
+        uuid_badge = f' <code style="font-size:0.75rem; background:#21262d; color:#8b949e; padding:1px 5px; border-radius:3px; margin-left:6px;" title="UUID{st_label}: {uuid}">UUID{st_label}: {uuid[:8]}…</code>' if uuid else ""
+
+        html += f'<tr class="stockholm-row" data-shared="true" data-stations="BB,GnR,OA,TF"><td>{i}</td><td><span class="artist">{artist}</span> — <span class="title-text">{title}</span>{uuid_badge}</td>'
+        for s in stations:
+            html += '<td class="center"><span class="check">✅</span></td>'
+        html += "</tr>\n"
+
+    html += """</table>
+
+"""
     html += f'<div class="section-label" id="non-shared-header">Station-specific tracks ({len(non_shared)} tracks)</div>\n'
     html += """<table id="non-shared-table">
 <tr>
@@ -386,12 +430,15 @@ document.addEventListener('DOMContentLoaded', function() {
   const searchFilter = document.getElementById('search-filter');
 
   const sharedTable = document.getElementById('shared-table');
+  const stockholmTable = document.getElementById('stockholm-table');
   const nonSharedTable = document.getElementById('non-shared-table');
 
   const sharedHeader = document.getElementById('shared-header');
+  const stockholmHeader = document.getElementById('stockholm-header');
   const nonSharedHeader = document.getElementById('non-shared-header');
 
   const sharedRows = Array.from(sharedTable.querySelectorAll('tbody tr')).slice(1);
+  const stockholmRows = Array.from(stockholmTable.querySelectorAll('tbody tr')).slice(1);
   const nonSharedRows = Array.from(nonSharedTable.querySelectorAll('tbody tr')).slice(1);
 
   function filterTable() {
@@ -400,6 +447,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const search = searchFilter.value.toLowerCase().trim();
 
     let visibleShared = 0;
+    let visibleStockholm = 0;
     let visibleNonShared = 0;
 
     // Filter shared rows
@@ -407,19 +455,34 @@ document.addEventListener('DOMContentLoaded', function() {
       const searchContent = row.textContent.toLowerCase();
       let show = true;
 
-      // Search match
       if (search && !searchContent.includes(search)) {
         show = false;
       }
-
-      // Status check (Shared songs are always available on all stations)
       if (status === 'unavailable') {
-        show = false; // Never unavailable
+        show = false;
       }
-
       if (show) {
         row.style.display = '';
         visibleShared++;
+      } else {
+        row.style.display = 'none';
+      }
+    });
+
+    // Filter stockholm rows
+    stockholmRows.forEach(row => {
+      const searchContent = row.textContent.toLowerCase();
+      let show = true;
+
+      if (search && !searchContent.includes(search)) {
+        show = false;
+      }
+      if (status === 'unavailable') {
+        show = false;
+      }
+      if (show) {
+        row.style.display = '';
+        visibleStockholm++;
       } else {
         row.style.display = 'none';
       }
@@ -433,12 +496,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
       let show = true;
 
-      // Search match
       if (search && !searchContent.includes(search)) {
         show = false;
       }
 
-      // Station + Status checks
       if (show) {
         if (station !== 'all') {
           const isAvailable = stationsList.includes(station);
@@ -460,18 +521,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Update section labels and table visibility
     sharedHeader.textContent = `Shared Library — all stations (${visibleShared} track${visibleShared === 1 ? '' : 's'} visible)`;
-    if (visibleShared === 0) {
-      sharedTable.style.display = 'none';
-    } else {
-      sharedTable.style.display = '';
-    }
+    sharedTable.style.display = (visibleShared === 0) ? 'none' : '';
+
+    stockholmHeader.textContent = `Shared Library (Stockholm Cafe Set) — all stations (${visibleStockholm} track${visibleStockholm === 1 ? '' : 's'} visible)`;
+    stockholmTable.style.display = (visibleStockholm === 0) ? 'none' : '';
 
     nonSharedHeader.textContent = `Station-specific tracks (${visibleNonShared} track${visibleNonShared === 1 ? '' : 's'} visible)`;
-    if (visibleNonShared === 0) {
-      nonSharedTable.style.display = 'none';
-    } else {
-      nonSharedTable.style.display = '';
-    }
+    nonSharedTable.style.display = (visibleNonShared === 0) ? 'none' : '';
   }
 
   stationFilter.addEventListener('change', filterTable);
@@ -507,7 +563,7 @@ document.addEventListener('DOMContentLoaded', function() {
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(html)
 
-    return len(shared), len(non_shared)
+    return len(shared), len(stockholm), len(non_shared)
 
 # --- Main ---
 if __name__ == "__main__":
@@ -523,13 +579,14 @@ if __name__ == "__main__":
     library = build_library(entries, blacklist=blacklist)
     print(f"  {len(library)} unique songs")
 
-    shared_count = sum(1 for v in library.values() if v["shared"])
-    non_shared_count = sum(1 for v in library.values() if not v["shared"])
-    print(f"  Shared: {shared_count}, Station-specific: {non_shared_count}")
+    shared_count = sum(1 for v in library.values() if v["shared_type"] == "shared")
+    stockholm_count = sum(1 for v in library.values() if v["shared_type"] == "stockholm")
+    non_shared_count = sum(1 for v in library.values() if v["shared_type"] == "station_specific")
+    print(f"  Shared: {shared_count}, Stockholm: {stockholm_count}, Station-specific: {non_shared_count}")
 
     print("Generating HTML...")
-    s, n = generate_html(library, STATIONS, OUTPUT_FILE)
+    s, st, n = generate_html(library, STATIONS, OUTPUT_FILE)
     print(f"  Written to: {OUTPUT_FILE}")
-    print(f"  Shared: {s}, Non-shared: {n}, Total: {s + n}")
+    print(f"  Shared: {s}, Stockholm: {st}, Non-shared: {n}, Total: {s + st + n}")
     print("Done!")
 

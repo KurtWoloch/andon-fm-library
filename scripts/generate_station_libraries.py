@@ -115,9 +115,9 @@ def generate_libraries():
     print(f"30 days ago threshold: {thirty_days_ago.strftime('%Y-%m-%d %H:%M:%S')}")
     print(f"24 hours ago threshold: {twenty_four_hours_ago.strftime('%Y-%m-%d %H:%M:%S')}")
 
-    # Determine shared status based on first appearance relative to SEPARATOR
+    # Determine track classification based on first appearance relative to SEPARATOR and May 2026
     found_separator = False
-    library_meta = {}  # {song: {"shared": bool, "stations": set()}}
+    library_meta = {}  # {song: {"type": str, "stations": set()}}
 
     for dt_str, dt, station, song in entries:
         if song == SEPARATOR:
@@ -127,8 +127,17 @@ def generate_libraries():
             continue
 
         if song not in library_meta:
+            date_prefix = dt_str[:10]
+            if not found_separator:
+                if date_prefix <= "2026-04-30":
+                    t_type = "Shared"
+                else:
+                    t_type = "Shared (Stockholm)"
+            else:
+                t_type = "Station-Specific"
+
             library_meta[song] = {
-                "shared": not found_separator,
+                "type": t_type,
                 "stations": set()
             }
         library_meta[song]["stations"].add(station)
@@ -147,23 +156,25 @@ def generate_libraries():
                 if dt:
                     plays_by_song[song].append(dt)
 
-        # Filter songs that are either shared OR played by this station
+        # Filter songs that are shared (regular or Stockholm) OR played by this station
         accessible_songs = []
         for song, meta in library_meta.items():
-            is_shared = meta["shared"]
+            t_type = meta["type"]
+            is_shared = t_type in ("Shared", "Shared (Stockholm)")
             has_play = (station_name in meta["stations"])
             
             if is_shared or has_play:
-                accessible_songs.append((song, is_shared))
+                accessible_songs.append((song, t_type))
 
-        # Sort: Shared first, then non-shared, alphabetically by Artist, then Title
+        # Sort: Shared first, then Shared (Stockholm), then Station-Specific, alphabetically by Artist, then Title
         def get_sort_key(item):
-            song_name, is_shared = item
+            song_name, t_type = item
             if " - " in song_name:
                 artist, title = song_name.split(" - ", 1)
             else:
                 artist, title = "", song_name
-            return (not is_shared, artist.lower().strip(), title.lower().strip())
+            type_order = 0 if t_type == "Shared" else (1 if t_type == "Shared (Stockholm)" else 2)
+            return (type_order, artist.lower().strip(), title.lower().strip())
 
         accessible_songs.sort(key=get_sort_key)
 
@@ -179,7 +190,7 @@ def generate_libraries():
                 station_uuids = known_uuids
 
         export_data = []
-        for song, is_shared in accessible_songs:
+        for song, track_type in accessible_songs:
             if " - " in song:
                 artist, title = song.split(" - ", 1)
             else:
@@ -208,7 +219,7 @@ def generate_libraries():
                 last_played_vienna_str = "Never"
 
             # Added source/confidence/file_id as requested by DJ GPT
-            source = "Shared Library" if is_shared else f"Scraper Logs ({abbr.upper()} Play History)"
+            source = "Shared Library" if track_type in ("Shared", "Shared (Stockholm)") else f"Scraper Logs ({abbr.upper()} Play History)"
 
             file_id = (
                 station_uuids.get(song) or
@@ -219,7 +230,7 @@ def generate_libraries():
             item_dict = {
                 "artist": artist.strip(),
                 "title": title.strip(),
-                "type": "Shared" if is_shared else "Station-Specific",
+                "type": track_type,
                 "play_count_total": play_count,
                 "play_count_30d": play_count_30d,
                 "play_count_24h": play_count_24h,
@@ -316,7 +327,7 @@ def generate_libraries():
         missing_csv_output = os.path.join(REPO_DIR, f"{abbr}_missing.csv")
         missing_tracks = []
         for song, meta in library_meta.items():
-            if not meta["shared"] and station_name not in meta["stations"]:
+            if meta["type"] == "Station-Specific" and station_name not in meta["stations"]:
                 if " - " in song:
                     artist, title = song.split(" - ", 1)
                 else:
