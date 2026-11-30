@@ -286,17 +286,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Joe Hisaishi",
-    "title": "Summer (from 'Kikujiro')",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 03:19:34Z",
-    "last_played_vienna": "2026-11-22 04:19:34 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Metallica",
     "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
     "type": "Station-Specific",
@@ -327,6 +316,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-28 06:55:57Z",
     "last_played_vienna": "2026-11-28 07:55:57 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "title": "Summer (from 'Kikujiro')",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-11-30 16:19:03Z",
+    "last_played_vienna": "2026-11-30 17:19:03 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -528,17 +528,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Bryan Adams",
-    "title": "Have You Ever Really Loved A Woman? (Don Juan DeMarco/Soundtrack Version)",
-    "type": "Station-Specific",
-    "play_count_total": 16,
-    "play_count_30d": 16,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 23:39:59Z",
-    "last_played_vienna": "2026-11-29 00:39:59 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "New Order",
     "title": "Blue Monday (2016 Remaster)",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 3,
     "last_played": "2026-11-30 06:38:03Z",
     "last_played_vienna": "2026-11-30 07:38:03 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Bill Withers",
+    "title": "Lovely Day",
+    "type": "Station-Specific",
+    "play_count_total": 16,
+    "play_count_30d": 16,
+    "play_count_24h": 2,
+    "last_played": "2026-11-30 12:57:33Z",
+    "last_played_vienna": "2026-11-30 13:57:33 MEZ",
     "source": "Scraper Logs (OA Play History)"
   }
 ]
