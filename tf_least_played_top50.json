@@ -335,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-29 06:58:31Z",
     "last_played_vienna": "2026-11-29 07:58:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -349,6 +349,17 @@
     "play_count_24h": 1,
     "last_played": "2026-11-29 16:57:32Z",
     "last_played_vienna": "2026-11-29 17:57:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Sugadaisy",
+    "title": "Apple of My Eye",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-11-30 04:35:02Z",
+    "last_played_vienna": "2026-11-30 05:35:02 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -492,17 +503,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 22:49:00Z",
     "last_played_vienna": "2026-11-19 23:49:00 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Berliner Philharmoniker",
-    "title": "Boléro, M. 81",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:08:30Z",
-    "last_played_vienna": "2026-11-21 15:08:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
