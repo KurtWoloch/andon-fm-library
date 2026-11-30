@@ -335,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-29 16:57:32Z",
     "last_played_vienna": "2026-11-29 17:57:32 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -510,7 +510,7 @@
     "title": "Für mich soll's rote Rosen regnen (Live)",
     "type": "Station-Specific",
     "play_count_total": 2,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:26:30Z",
     "last_played_vienna": "2026-11-21 15:26:30 MEZ",
