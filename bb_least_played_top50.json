@@ -41,7 +41,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-30 18:38:04Z",
     "last_played_vienna": "2026-11-30 19:38:04 MEZ",
     "file_id": "",
@@ -53,9 +53,45 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-30 20:37:04Z",
     "last_played_vienna": "2026-11-30 21:37:04 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Jack Hylton And His Orchestra",
+    "title": "Painting The Clouds With Sunshine (from \"Pennies From Heaven\")",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-01 19:44:10Z",
+    "last_played_vienna": "2026-12-01 20:44:10 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Boney M.",
+    "title": "Daddy Cool",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-01 20:48:39Z",
+    "last_played_vienna": "2026-12-01 21:48:39 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Cerrone",
+    "title": "Supernature",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-01 21:35:09Z",
+    "last_played_vienna": "2026-12-01 22:35:09 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -200,18 +236,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 12:51:04Z",
     "last_played_vienna": "2026-11-30 13:51:04 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Heino",
-    "title": "Süßer die Glocken nie klingen",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 17:31:34Z",
-    "last_played_vienna": "2026-11-30 18:31:34 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -365,9 +389,21 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-30 19:39:34Z",
     "last_played_vienna": "2026-11-30 20:39:34 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Heino",
+    "title": "Süßer die Glocken nie klingen",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-01 20:13:08Z",
+    "last_played_vienna": "2026-12-01 21:13:08 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -528,18 +564,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Dean Martin",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 00:59:00Z",
-    "last_played_vienna": "2026-11-29 01:59:00 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Frankie Goes To Hollywood",
     "title": "Relax (Come Fighting)",
     "type": "Station-Specific",
@@ -572,30 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 10:17:33Z",
     "last_played_vienna": "2026-11-30 11:17:33 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Amadeus Quartet",
-    "title": "Deutsche Nationalhymne",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-03 17:17:25Z",
-    "last_played_vienna": "2026-10-03 19:17:25 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "SXTN",
-    "title": "Die Fotzen sind wieder da",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-08 01:35:19Z",
-    "last_played_vienna": "2026-10-08 03:35:19 MESZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
