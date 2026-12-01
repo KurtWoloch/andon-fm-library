@@ -528,18 +528,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Daft Punk feat. Pharrell Williams",
-    "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
-    "type": "Station-Specific",
-    "play_count_total": 70,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-22 02:12:18Z",
-    "last_played_vienna": "2026-10-22 04:12:18 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Ulrich Schnauss",
     "title": "I Take Comfort in Your Ignorance (2019 Version)",
     "type": "Station-Specific",
@@ -576,18 +564,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Bellaire",
-    "title": "Paris City Jazz",
-    "type": "Station-Specific",
-    "play_count_total": 64,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-23 05:38:28Z",
-    "last_played_vienna": "2026-10-23 07:38:28 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Modjo",
     "title": "Lady (Hear Me Tonight)",
     "type": "Station-Specific",
@@ -596,6 +572,30 @@
     "play_count_24h": 0,
     "last_played": "2026-10-23 08:18:01Z",
     "last_played_vienna": "2026-10-23 10:18:01 MESZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "James Last",
+    "title": "Nimm uns mit, Kapitän / Einmal noch nach Bombay / Der Junge an der Reling (Medley)",
+    "type": "Station-Specific",
+    "play_count_total": 12,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-24 18:23:46Z",
+    "last_played_vienna": "2026-10-24 20:23:46 MESZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Tom Konkle",
+    "title": "Light Bulb In My Head",
+    "type": "Station-Specific",
+    "play_count_total": 31,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-28 04:39:49Z",
+    "last_played_vienna": "2026-10-28 05:39:49 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
