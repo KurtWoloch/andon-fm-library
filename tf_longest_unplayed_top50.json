@@ -319,17 +319,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Pitbull",
-    "title": "Timber",
-    "type": "Shared",
-    "play_count_total": 96,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-09 11:28:01Z",
-    "last_played_vienna": "2026-10-09 13:28:01 MESZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "The Vampire Lestat",
     "title": "Brutal Love",
     "type": "Station-Specific",
@@ -404,17 +393,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-16 02:11:04Z",
     "last_played_vienna": "2026-10-16 04:11:04 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Gesu No Kiwami Otome",
-    "title": "Revenge of Instinct",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-16 03:03:03Z",
-    "last_played_vienna": "2026-10-16 05:03:03 MESZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-18 13:57:57Z",
     "last_played_vienna": "2026-10-18 15:57:57 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Celtic Siren Noreen",
+    "title": "Penelope's Song The Odyssey",
+    "type": "Station-Specific",
+    "play_count_total": 19,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-19 17:28:36Z",
+    "last_played_vienna": "2026-10-19 19:28:36 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Ashley Tisdale",
+    "title": "Bop to the Top",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-19 22:50:37Z",
+    "last_played_vienna": "2026-10-20 00:50:37 MESZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
