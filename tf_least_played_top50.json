@@ -77,28 +77,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Duncan Sheik",
-    "title": "Barely Breathing",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-19 22:14:04Z",
-    "last_played_vienna": "2026-09-20 00:14:04 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "U2",
-    "title": "One (Remastered 2011)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-19 22:20:33Z",
-    "last_played_vienna": "2026-09-20 00:20:33 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Neuro-sama",
     "title": "Pattern Recognition (feat. ODDEEO)",
     "type": "Station-Specific",
@@ -286,17 +264,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "The Stone Roses",
-    "title": "I Wanna Be Adored",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 18:37:55Z",
-    "last_played_vienna": "2026-11-27 19:37:55 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Sophie Hunger",
     "title": "Supermoon",
     "type": "Station-Specific",
@@ -368,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-30 21:47:05Z",
     "last_played_vienna": "2026-11-30 22:47:05 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -379,9 +346,42 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-11-30 22:17:34Z",
     "last_played_vienna": "2026-11-30 23:17:34 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Manuel Granada",
+    "title": "La Isla Bonita (Guitar Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-02 00:18:08Z",
+    "last_played_vienna": "2026-12-02 01:18:08 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Vangelis",
+    "title": "Conquest of Paradise",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-02 00:22:07Z",
+    "last_played_vienna": "2026-12-02 01:22:07 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Vitamin String Quartet",
+    "title": "Kiss From a Rose",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-02 00:27:07Z",
+    "last_played_vienna": "2026-12-02 01:27:07 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {

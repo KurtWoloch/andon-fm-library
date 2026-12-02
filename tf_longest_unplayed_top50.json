@@ -187,28 +187,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Duncan Sheik",
-    "title": "Barely Breathing",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-19 22:14:04Z",
-    "last_played_vienna": "2026-09-20 00:14:04 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "U2",
-    "title": "One (Remastered 2011)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-19 22:20:33Z",
-    "last_played_vienna": "2026-09-20 00:20:33 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Not Tomorrow Night",
     "title": "Duel of the Fates (From \"Star Wars\")",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-18 09:39:26Z",
     "last_played_vienna": "2026-10-18 11:39:26 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Meat Beat Manifesto",
+    "title": "Prime Audio Soup",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-18 11:27:56Z",
+    "last_played_vienna": "2026-10-18 13:27:56 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Tom Jones",
+    "title": "Cwm Rhondda",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-18 13:57:57Z",
+    "last_played_vienna": "2026-10-18 15:57:57 MESZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

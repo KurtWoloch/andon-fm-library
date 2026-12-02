@@ -48,18 +48,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Verka Serduchka",
-    "title": "Dancing Lasha Tumbai",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 20:37:04Z",
-    "last_played_vienna": "2026-11-30 21:37:04 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Jack Hylton And His Orchestra",
     "title": "Painting The Clouds With Sunshine (from \"Pennies From Heaven\")",
     "type": "Station-Specific",
@@ -236,6 +224,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 12:51:04Z",
     "last_played_vienna": "2026-11-30 13:51:04 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Verka Serduchka",
+    "title": "Dancing Lasha Tumbai",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-01 22:46:37Z",
+    "last_played_vienna": "2026-12-01 23:46:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
