@@ -72,18 +72,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "AC/DC",
-    "title": "Highway to Hell",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-02 06:07:39Z",
-    "last_played_vienna": "2026-12-02 07:07:39 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Bing Crosby",
     "title": "White Christmas",
     "type": "Shared",
@@ -248,6 +236,18 @@
     "play_count_24h": 2,
     "last_played": "2026-12-02 08:22:05Z",
     "last_played_vienna": "2026-12-02 09:22:05 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "AC/DC",
+    "title": "Highway to Hell",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-02 13:57:06Z",
+    "last_played_vienna": "2026-12-02 14:57:06 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
