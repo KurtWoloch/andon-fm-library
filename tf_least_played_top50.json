@@ -99,17 +99,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Ballaké Sissoko",
-    "title": "Regret - À Kader Barry",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-20 17:20:13Z",
-    "last_played_vienna": "2026-10-20 19:20:13 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Squirrel Nut Zippers",
     "title": "Hell",
     "type": "Station-Specific",
@@ -393,6 +382,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-02 05:34:39Z",
     "last_played_vienna": "2026-12-02 06:34:39 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Elton John",
+    "title": "Electricity (Remastered)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-02 16:10:37Z",
+    "last_played_vienna": "2026-12-02 17:10:37 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
