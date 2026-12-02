@@ -300,18 +300,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Aerosmith",
-    "title": "Big Ten Inch Record",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-10 10:09:32Z",
-    "last_played_vienna": "2026-10-10 12:09:32 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -598,5 +586,17 @@
     "last_played_vienna": "2026-10-29 11:30:22 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Fleetwood Mac",
+    "title": "Go Your Own Way (2004 Remaster)",
+    "type": "Shared",
+    "play_count_total": 31,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-31 01:00:24Z",
+    "last_played_vienna": "2026-10-31 02:00:24 MEZ",
+    "file_id": "",
+    "source": "Shared Library"
   }
 ]

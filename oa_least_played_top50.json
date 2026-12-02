@@ -506,17 +506,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "David Wilcock",
-    "title": "Barbra Streisand",
-    "type": "Station-Specific",
-    "play_count_total": 15,
-    "play_count_30d": 11,
-    "play_count_24h": 1,
-    "last_played": "2026-12-02 16:22:36Z",
-    "last_played_vienna": "2026-12-02 17:22:36 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "TV Girl",
     "title": "It Almost Worked",
     "type": "Station-Specific",
@@ -536,6 +525,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-28 16:49:59Z",
     "last_played_vienna": "2026-11-28 17:49:59 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "David Wilcock",
+    "title": "Barbra Streisand",
+    "type": "Station-Specific",
+    "play_count_total": 16,
+    "play_count_30d": 12,
+    "play_count_24h": 2,
+    "last_played": "2026-12-02 20:16:08Z",
+    "last_played_vienna": "2026-12-02 21:16:08 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
