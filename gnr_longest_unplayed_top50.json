@@ -341,17 +341,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Celtic Siren Noreen",
-    "title": "Snow on the Crown V.1",
-    "type": "Station-Specific",
-    "play_count_total": 38,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-16 21:50:07Z",
-    "last_played_vienna": "2026-10-16 23:50:07 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Hozier",
     "title": "Cherry Wine (Live)",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-10-23 14:53:32Z",
     "last_played_vienna": "2026-10-23 16:53:32 MESZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Simon & Garfunkel",
+    "title": "The Sound of Silence (Acoustic Version)",
+    "type": "Shared",
+    "play_count_total": 79,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-23 20:49:03Z",
+    "last_played_vienna": "2026-10-23 22:49:03 MESZ",
     "source": "Shared Library"
   }
 ]

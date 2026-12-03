@@ -110,14 +110,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Crosby, Stills, Nash & Young",
-    "title": "Love the One You're With",
+    "artist": "Men I Trust",
+    "title": "Show Me How",
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-12 02:19:07Z",
-    "last_played_vienna": "2026-11-12 03:19:07 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 12:04:46Z",
+    "last_played_vienna": "2026-12-03 13:04:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -228,6 +228,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-12 11:12:42Z",
     "last_played_vienna": "2026-11-12 12:12:42 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Crosby, Stills, Nash & Young",
+    "title": "Love the One You're With",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 09:19:16Z",
+    "last_played_vienna": "2026-12-03 10:19:16 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -352,28 +363,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sugar Ray",
-    "title": "Fly",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 21:40:29Z",
-    "last_played_vienna": "2026-11-28 22:40:29 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Misch",
-    "title": "Movie",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 00:14:00Z",
-    "last_played_vienna": "2026-11-29 01:14:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Neuro-sama",
     "title": "LIFE",
     "type": "Station-Specific",
@@ -451,14 +440,25 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bebel Gilberto",
-    "title": "Sem Contenção",
+    "artist": "Tom Misch",
+    "title": "Movie",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 21:52:00Z",
-    "last_played_vienna": "2026-11-28 22:52:00 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 10:45:16Z",
+    "last_played_vienna": "2026-12-03 11:45:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sugar Ray",
+    "title": "Fly",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 11:45:46Z",
+    "last_played_vienna": "2026-12-03 12:45:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -539,14 +539,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "No Doubt",
-    "title": "Don't Speak",
+    "artist": "Måneskin",
+    "title": "VENT'ANNI",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 5,
+    "play_count_30d": 3,
     "play_count_24h": 0,
-    "last_played": "2026-11-28 22:44:59Z",
-    "last_played_vienna": "2026-11-28 23:44:59 MEZ",
+    "last_played": "2026-11-29 00:34:00Z",
+    "last_played_vienna": "2026-11-29 01:34:00 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
