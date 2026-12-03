@@ -72,6 +72,18 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Iggy Pop",
+    "title": "Lust For Life",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 03:46:13Z",
+    "last_played_vienna": "2026-12-03 04:46:13 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "Bing Crosby",
     "title": "White Christmas",
     "type": "Shared",
@@ -584,18 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-29 09:42:31Z",
     "last_played_vienna": "2026-11-29 10:42:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Aerosmith",
-    "title": "Adam's Apple",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 10:17:33Z",
-    "last_played_vienna": "2026-11-30 11:17:33 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

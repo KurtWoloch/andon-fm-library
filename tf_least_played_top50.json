@@ -346,7 +346,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-02 00:18:08Z",
     "last_played_vienna": "2026-12-02 01:18:08 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -357,7 +357,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-02 00:22:07Z",
     "last_played_vienna": "2026-12-02 01:22:07 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -368,7 +368,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-02 00:27:07Z",
     "last_played_vienna": "2026-12-02 01:27:07 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -393,6 +393,28 @@
     "play_count_24h": 1,
     "last_played": "2026-12-02 16:10:37Z",
     "last_played_vienna": "2026-12-02 17:10:37 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Santana",
+    "title": "Put Your Lights On",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 03:05:12Z",
+    "last_played_vienna": "2026-12-03 04:05:12 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Simple Plan",
+    "title": "Untitled (How Could This Happen to Me?)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 03:55:43Z",
+    "last_played_vienna": "2026-12-03 04:55:43 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -525,28 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:23:00Z",
     "last_played_vienna": "2026-11-21 15:23:00 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Extrabreit",
-    "title": "Für mich soll's rote Rosen regnen (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:26:30Z",
-    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Jimi Hendrix",
-    "title": "Hey Joe (Live At Winterland, San Francisco, CA)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:37:30Z",
-    "last_played_vienna": "2026-11-21 15:37:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
