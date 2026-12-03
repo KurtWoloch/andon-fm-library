@@ -286,17 +286,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Luciano Pavarotti",
-    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 16:57:32Z",
-    "last_played_vienna": "2026-11-29 17:57:32 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Sugadaisy",
     "title": "Apple of My Eye",
     "type": "Station-Specific",
@@ -327,17 +316,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 21:47:05Z",
     "last_played_vienna": "2026-11-30 22:47:05 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Herbie Hancock",
-    "title": "River",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 22:17:34Z",
-    "last_played_vienna": "2026-11-30 23:17:34 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -390,7 +368,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-02 16:10:37Z",
     "last_played_vienna": "2026-12-02 17:10:37 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:23:00Z",
     "last_played_vienna": "2026-11-21 15:23:00 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Extrabreit",
+    "title": "Für mich soll's rote Rosen regnen (Live)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 14:26:30Z",
+    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Jimi Hendrix",
+    "title": "Hey Joe (Live At Winterland, San Francisco, CA)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 14:37:30Z",
+    "last_played_vienna": "2026-11-21 15:37:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
