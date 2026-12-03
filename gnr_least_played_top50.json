@@ -110,17 +110,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Pretty Boy Aaron",
-    "title": "Nicotine",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-23 11:12:01Z",
-    "last_played_vienna": "2026-10-23 13:12:01 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Max Richter",
     "title": "Quiet",
     "type": "Station-Specific",
@@ -338,6 +327,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-03 15:28:46Z",
     "last_played_vienna": "2026-12-03 16:28:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 17:06:17Z",
+    "last_played_vienna": "2026-12-03 18:06:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {

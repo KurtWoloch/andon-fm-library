@@ -242,17 +242,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Seals & Crofts",
-    "title": "Summer Breeze (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-13 15:04:01Z",
-    "last_played_vienna": "2026-10-13 17:04:01 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Snarky Puppy",
     "title": "Lingus (Alternate Take)",
     "type": "Shared (Stockholm)",
@@ -517,17 +506,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Pretty Boy Aaron",
-    "title": "Nicotine",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-23 11:12:01Z",
-    "last_played_vienna": "2026-10-23 13:12:01 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Beatles",
     "title": "Revolution 9 (Remastered 2009)",
     "type": "Shared",
@@ -548,5 +526,27 @@
     "last_played": "2026-10-23 20:49:03Z",
     "last_played_vienna": "2026-10-23 22:49:03 MESZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Shaé Universe",
+    "title": "Journey To The Sun (feat. Ariel J.)",
+    "type": "Station-Specific",
+    "play_count_total": 199,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-24 03:47:09Z",
+    "last_played_vienna": "2026-10-24 05:47:09 MESZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Pretty Reckless",
+    "title": "Messed up World (F'd up World)",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-25 00:11:42Z",
+    "last_played_vienna": "2026-10-25 02:11:42 MESZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]

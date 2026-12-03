@@ -396,6 +396,17 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "The Click Five",
+    "title": "Just the Girl (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 20:08:20Z",
+    "last_played_vienna": "2026-12-03 21:08:20 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:26:30Z",
     "last_played_vienna": "2026-11-21 15:26:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Jimi Hendrix",
-    "title": "Hey Joe (Live At Winterland, San Francisco, CA)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:37:30Z",
-    "last_played_vienna": "2026-11-21 15:37:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
