@@ -319,28 +319,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Scott Carlin",
-    "title": "Fragile",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-15 21:02:31Z",
-    "last_played_vienna": "2026-10-15 23:02:31 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "YASSiN & Sean Terrio",
-    "title": "All Summer",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-15 21:52:31Z",
-    "last_played_vienna": "2026-10-15 23:52:31 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Autechre",
     "title": "Gantz Graf",
     "type": "Station-Specific",
@@ -451,17 +429,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "P!nk",
-    "title": "Get the Party Started",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-18 09:39:26Z",
-    "last_played_vienna": "2026-10-18 11:39:26 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Meat Beat Manifesto",
     "title": "Prime Audio Soup",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-10-20 23:05:14Z",
     "last_played_vienna": "2026-10-21 01:05:14 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Archivio Storico Fondazione Isabella Scelsi",
+    "title": "Anahit Concerto per due ondiole",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-20 23:19:44Z",
+    "last_played_vienna": "2026-10-21 01:19:44 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "THE FATBACK BAND",
+    "title": "At Last",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-21 00:45:14Z",
+    "last_played_vienna": "2026-10-21 02:45:14 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Fat Bard",
+    "title": "Crashlands!",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-21 00:56:44Z",
+    "last_played_vienna": "2026-10-21 02:56:44 MESZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
