@@ -363,17 +363,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Midge Ure",
-    "title": "If I Was",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 9,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 03:10:30Z",
-    "last_played_vienna": "2026-11-29 04:10:30 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Metallica",
     "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
     "type": "Station-Specific",
@@ -426,6 +415,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-25 07:58:17Z",
     "last_played_vienna": "2026-11-25 08:58:17 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Midge Ure",
+    "title": "If I Was",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 10,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 10:02:27Z",
+    "last_played_vienna": "2026-12-04 11:02:27 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {

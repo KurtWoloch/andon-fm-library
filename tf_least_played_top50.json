@@ -341,17 +341,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Vitamin String Quartet",
-    "title": "Kiss From a Rose",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-02 00:27:07Z",
-    "last_played_vienna": "2026-12-02 01:27:07 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Yuji Ohno Trio",
     "title": "Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version)",
     "type": "Station-Specific",
@@ -404,6 +393,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-03 20:08:20Z",
     "last_played_vienna": "2026-12-03 21:08:20 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Amy Winehouse",
+    "title": "I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 10:25:27Z",
+    "last_played_vienna": "2026-12-04 11:25:27 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
