@@ -209,17 +209,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Astrud Gilberto",
-    "title": "Água de Beber",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 23:12:52Z",
-    "last_played_vienna": "2026-10-30 00:12:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Yes",
     "title": "Total Mass Retain (Steven Wilson Edit)",
     "type": "Station-Specific",
@@ -228,17 +217,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-30 07:37:23Z",
     "last_played_vienna": "2026-10-30 08:37:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Antonio Carlos Jobim",
-    "title": "Triste",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-31 15:45:34Z",
-    "last_played_vienna": "2026-10-31 16:45:34 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -429,6 +407,28 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Antonio Carlos Jobim",
+    "title": "Triste",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 02:27:23Z",
+    "last_played_vienna": "2026-12-04 03:27:23 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Astrud Gilberto",
+    "title": "Água de Beber",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 02:35:23Z",
+    "last_played_vienna": "2026-12-04 03:35:23 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Videoclub",
     "title": "Mai",
     "type": "Station-Specific",
@@ -528,17 +528,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Michael Holm",
-    "title": "Barfuß im Regen",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-07 12:05:58Z",
-    "last_played_vienna": "2026-11-07 13:05:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "No Doubt",
     "title": "Don't Speak",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-03 11:41:16Z",
     "last_played_vienna": "2026-12-03 12:41:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Derek Trucks Band",
+    "title": "Maybe This Time",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 14:27:46Z",
+    "last_played_vienna": "2026-12-03 15:27:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

@@ -143,17 +143,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "The Roots",
-    "title": "You Got Me",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 2,
-    "last_played": "2026-12-03 16:44:46Z",
-    "last_played_vienna": "2026-12-03 17:44:46 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Midge Ure",
     "title": "Breathe (7\" Version)",
     "type": "Station-Specific",
@@ -184,6 +173,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-03 15:36:46Z",
     "last_played_vienna": "2026-12-03 16:36:46 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "The Roots",
+    "title": "You Got Me",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 02:10:51Z",
+    "last_played_vienna": "2026-12-04 03:10:51 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -235,7 +235,7 @@
     "title": "Last Christmas (Single Version)",
     "type": "Shared",
     "play_count_total": 5,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-11-06 19:53:56Z",
     "last_played_vienna": "2026-11-06 20:53:56 MEZ",
