@@ -55,105 +55,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Morcheeba",
-    "title": "The Sea",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:29:27Z",
-    "last_played_vienna": "2026-12-04 10:29:27 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "R.E.M.",
-    "title": "Nightswimming",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:35:28Z",
-    "last_played_vienna": "2026-12-04 10:35:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Moby",
-    "title": "Porcelain",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:45:28Z",
-    "last_played_vienna": "2026-12-04 10:45:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Lord Huron",
-    "title": "The Night We Met",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:49:28Z",
-    "last_played_vienna": "2026-12-04 10:49:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Mazzy Star",
-    "title": "Fade Into You",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:52:58Z",
-    "last_played_vienna": "2026-12-04 10:52:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rhye",
-    "title": "Open",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 09:57:57Z",
-    "last_played_vienna": "2026-12-04 10:57:57 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kavinsky",
-    "title": "Nightcall",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 10:03:58Z",
-    "last_played_vienna": "2026-12-04 11:03:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Daughter",
-    "title": "Youth",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 10:17:27Z",
-    "last_played_vienna": "2026-12-04 11:17:27 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Sharon Van Etten",
-    "title": "Seventeen",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 10:21:58Z",
-    "last_played_vienna": "2026-12-04 11:21:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Queen",
     "title": "Radio Ga Ga",
     "type": "Station-Specific",
@@ -173,17 +74,6 @@
     "play_count_24h": 0,
     "last_played": "2026-09-09 22:29:11Z",
     "last_played_vienna": "2026-09-10 00:29:11 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Max Richter",
-    "title": "Quiet",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-08 03:17:02Z",
-    "last_played_vienna": "2026-11-08 04:17:02 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -297,6 +187,105 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "R.E.M.",
+    "title": "Nightswimming",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:14:29Z",
+    "last_played_vienna": "2026-12-04 20:14:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Mazzy Star",
+    "title": "Fade Into You",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:25:29Z",
+    "last_played_vienna": "2026-12-04 20:25:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Lord Huron",
+    "title": "The Night We Met",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:30:30Z",
+    "last_played_vienna": "2026-12-04 20:30:30 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Morcheeba",
+    "title": "The Sea",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:33:59Z",
+    "last_played_vienna": "2026-12-04 20:33:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Moby",
+    "title": "Porcelain",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:39:59Z",
+    "last_played_vienna": "2026-12-04 20:39:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kavinsky",
+    "title": "Nightcall",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:43:59Z",
+    "last_played_vienna": "2026-12-04 20:43:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rhye",
+    "title": "Open",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:48:29Z",
+    "last_played_vienna": "2026-12-04 20:48:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 19:52:29Z",
+    "last_played_vienna": "2026-12-04 20:52:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-04 21:17:29Z",
+    "last_played_vienna": "2026-12-04 22:17:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Justice Der",
     "title": "She",
     "type": "Station-Specific",
@@ -404,6 +393,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-04 13:53:28Z",
     "last_played_vienna": "2026-12-04 14:53:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Max Richter",
+    "title": "Quiet",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 20:25:59Z",
+    "last_played_vienna": "2026-12-04 21:25:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {

@@ -209,17 +209,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Giles Holland",
-    "title": "Largo (Winter - The Four Seasons Op 8 No 4)",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-22 01:32:47Z",
-    "last_played_vienna": "2026-10-22 03:32:47 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Beatles",
     "title": "Revolution 9 (Remastered 2009)",
     "type": "Shared",
@@ -306,17 +295,6 @@
     "last_played": "2026-10-27 20:21:17Z",
     "last_played_vienna": "2026-10-27 21:21:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Queen",
-    "title": "Don't Stop Me Now (Remastered 2011)",
-    "type": "Shared",
-    "play_count_total": 301,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-28 01:04:48Z",
-    "last_played_vienna": "2026-10-28 02:04:48 MEZ",
-    "source": "Shared Library"
   },
   {
     "artist": "Ramin Djawadi",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-29 19:26:54Z",
     "last_played_vienna": "2026-10-29 20:26:54 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Wild Horses (Remastered 2009)",
+    "type": "Station-Specific",
+    "play_count_total": 16,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-29 20:07:23Z",
+    "last_played_vienna": "2026-10-29 21:07:23 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Let's Dance (2018 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 22,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-29 21:50:22Z",
+    "last_played_vienna": "2026-10-29 22:50:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
