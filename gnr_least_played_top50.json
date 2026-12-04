@@ -11,17 +11,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-05 06:07:04Z",
-    "last_played_vienna": "2026-10-05 08:07:04 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Frank Zander",
     "title": "Das war'n Zeiten (den Kudamm rauf)",
     "type": "Station-Specific",
@@ -198,6 +187,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Annie K.",
+    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 06:45:57Z",
+    "last_played_vienna": "2026-12-04 07:45:57 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Justice Der",
     "title": "She",
     "type": "Station-Specific",
@@ -206,28 +206,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-20 05:17:43Z",
     "last_played_vienna": "2026-10-20 07:17:43 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Yes",
-    "title": "Total Mass Retain (Steven Wilson Edit)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 07:37:23Z",
-    "last_played_vienna": "2026-10-30 08:37:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Solisti e Orchestre del Cinema Italiano",
-    "title": "Harmonica",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-04 07:41:22Z",
-    "last_played_vienna": "2026-11-04 08:41:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -429,36 +407,25 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Videoclub",
-    "title": "Mai",
+    "artist": "Solisti e Orchestre del Cinema Italiano",
+    "title": "Harmonica",
     "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-04 15:37:05Z",
-    "last_played_vienna": "2026-10-04 17:37:05 MESZ",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 06:12:56Z",
+    "last_played_vienna": "2026-12-04 07:12:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Nattalia Sarria",
-    "title": "Last Summer Whisper (From \"Anri\")",
+    "artist": "Yes",
+    "title": "Total Mass Retain (Steven Wilson Edit)",
     "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-21 11:21:45Z",
-    "last_played_vienna": "2026-10-21 13:21:45 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Vladimir Ashkenazy",
-    "title": "Ravel: Pavane pour une infante défunte, M. 19",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 19:49:53Z",
-    "last_played_vienna": "2026-10-29 20:49:53 MEZ",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-04 06:26:26Z",
+    "last_played_vienna": "2026-12-04 07:26:26 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -466,7 +433,7 @@
     "title": "Hyper Hyper",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-11-10 13:03:40Z",
     "last_played_vienna": "2026-11-10 14:03:40 MEZ",
@@ -547,6 +514,39 @@
     "play_count_24h": 1,
     "last_played": "2026-12-03 14:27:46Z",
     "last_played_vienna": "2026-12-03 15:27:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Måneskin",
+    "title": "VENT'ANNI",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 14:40:46Z",
+    "last_played_vienna": "2026-12-03 15:40:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "PJ Morton",
+    "title": "How Deep Is Your Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 15:41:16Z",
+    "last_played_vienna": "2026-12-03 16:41:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Fiona Apple",
+    "title": "Slow Like Honey",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-03 16:34:18Z",
+    "last_played_vienna": "2026-12-03 17:34:18 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
