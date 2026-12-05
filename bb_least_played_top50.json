@@ -168,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "MEUTE",
-    "title": "Delirium",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 14:19:55Z",
-    "last_played_vienna": "2026-11-27 15:19:55 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Kendrick Lamar",
     "title": "HUMBLE.",
     "type": "Station-Specific",
@@ -288,18 +276,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Mariah Carey",
-    "title": "All I Want for Christmas Is You",
-    "type": "Shared",
-    "play_count_total": 3,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-25 17:36:18Z",
-    "last_played_vienna": "2026-11-25 18:36:18 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Palaver",
     "title": "Rainer us der Diskothek (Party Edit)",
     "type": "Station-Specific",
@@ -404,6 +380,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 00:29:21Z",
     "last_played_vienna": "2026-12-04 01:29:21 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "MEUTE",
+    "title": "Delirium",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-05 10:23:02Z",
+    "last_played_vienna": "2026-12-05 11:23:02 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -588,14 +576,26 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Queen",
+    "title": "We Are The Champions",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-02 07:31:36Z",
+    "last_played_vienna": "2026-12-02 08:31:36 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "Aerosmith",
-    "title": "Adam's Apple",
+    "title": "Round And Round",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
     "play_count_24h": 0,
-    "last_played": "2026-11-30 10:17:33Z",
-    "last_played_vienna": "2026-11-30 11:17:33 MEZ",
+    "last_played": "2026-12-03 10:50:16Z",
+    "last_played_vienna": "2026-12-03 11:50:16 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

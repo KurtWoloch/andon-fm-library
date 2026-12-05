@@ -286,17 +286,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Air",
-    "title": "All I Need (feat. Beth Hirsch)",
-    "type": "Station-Specific",
-    "play_count_total": 22,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-27 20:21:17Z",
-    "last_played_vienna": "2026-10-27 21:21:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Ramin Djawadi",
     "title": "Exit Music (For a Film)",
     "type": "Station-Specific",
@@ -506,17 +495,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Rolling Stones",
-    "title": "Wild Horses (Remastered 2009)",
-    "type": "Station-Specific",
-    "play_count_total": 16,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 20:07:23Z",
-    "last_played_vienna": "2026-10-29 21:07:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "David Bowie",
     "title": "Let's Dance (2018 Remaster)",
     "type": "Station-Specific",
@@ -539,14 +517,36 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sade",
-    "title": "Is It a Crime (Remastered Version)",
+    "artist": "Stan Getz",
+    "title": "Corcovado (Quiet Nights Of Quiet Stars)",
     "type": "Station-Specific",
-    "play_count_total": 54,
+    "play_count_total": 9,
     "play_count_30d": 0,
     "play_count_24h": 0,
-    "last_played": "2026-10-29 23:56:22Z",
-    "last_played_vienna": "2026-10-30 00:56:22 MEZ",
+    "last_played": "2026-10-30 00:04:51Z",
+    "last_played_vienna": "2026-10-30 01:04:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Starman (2012 Remaster)",
+    "type": "Shared",
+    "play_count_total": 305,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 00:07:22Z",
+    "last_played_vienna": "2026-10-30 01:07:22 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Brain Damage (2023 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 14,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 00:35:52Z",
+    "last_played_vienna": "2026-10-30 01:35:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

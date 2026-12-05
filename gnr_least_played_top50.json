@@ -192,7 +192,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-04 19:25:29Z",
     "last_played_vienna": "2026-12-04 20:25:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -203,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-04 19:30:30Z",
     "last_played_vienna": "2026-12-04 20:30:30 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -214,7 +214,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-04 19:48:29Z",
     "last_played_vienna": "2026-12-04 20:48:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -225,7 +225,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-04 19:52:29Z",
     "last_played_vienna": "2026-12-04 20:52:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -236,7 +236,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-04 21:17:29Z",
     "last_played_vienna": "2026-12-04 22:17:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -363,23 +363,12 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Morcheeba",
-    "title": "The Sea",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 3,
-    "last_played": "2026-12-05 01:03:59Z",
-    "last_played_vienna": "2026-12-05 02:03:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Kavinsky",
     "title": "Nightcall",
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 3,
+    "play_count_24h": 2,
     "last_played": "2026-12-05 02:14:30Z",
     "last_played_vienna": "2026-12-05 03:14:30 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -506,25 +495,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Moby",
-    "title": "Porcelain",
+    "artist": "Morcheeba",
+    "title": "The Sea",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 4,
-    "last_played": "2026-12-05 04:18:00Z",
-    "last_played_vienna": "2026-12-05 05:18:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "R.E.M.",
-    "title": "Nightswimming",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 4,
-    "last_played": "2026-12-05 04:50:31Z",
-    "last_played_vienna": "2026-12-05 05:50:31 MEZ",
+    "play_count_24h": 3,
+    "last_played": "2026-12-05 09:46:32Z",
+    "last_played_vienna": "2026-12-05 10:46:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 11:37:46Z",
     "last_played_vienna": "2026-12-03 12:37:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Thin Lizzy",
+    "title": "The Boys Are Back In Town",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 13:19:46Z",
+    "last_played_vienna": "2026-12-03 14:19:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 13:43:17Z",
+    "last_played_vienna": "2026-12-03 14:43:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
