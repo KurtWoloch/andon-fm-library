@@ -187,17 +187,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "R.E.M.",
-    "title": "Nightswimming",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 2,
-    "last_played": "2026-12-04 19:14:29Z",
-    "last_played_vienna": "2026-12-04 20:14:29 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Mazzy Star",
     "title": "Fade Into You",
     "type": "Station-Specific",
@@ -217,39 +206,6 @@
     "play_count_24h": 2,
     "last_played": "2026-12-04 19:30:30Z",
     "last_played_vienna": "2026-12-04 20:30:30 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Morcheeba",
-    "title": "The Sea",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 2,
-    "last_played": "2026-12-04 19:33:59Z",
-    "last_played_vienna": "2026-12-04 20:33:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Moby",
-    "title": "Porcelain",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 2,
-    "last_played": "2026-12-04 19:39:59Z",
-    "last_played_vienna": "2026-12-04 20:39:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kavinsky",
-    "title": "Nightcall",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 2,
-    "last_played": "2026-12-04 19:43:59Z",
-    "last_played_vienna": "2026-12-04 20:43:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -407,6 +363,50 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Moby",
+    "title": "Porcelain",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 3,
+    "last_played": "2026-12-04 23:39:59Z",
+    "last_played_vienna": "2026-12-05 00:39:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Morcheeba",
+    "title": "The Sea",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 3,
+    "last_played": "2026-12-05 01:03:59Z",
+    "last_played_vienna": "2026-12-05 02:03:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Nightswimming",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 3,
+    "last_played": "2026-12-05 01:30:59Z",
+    "last_played_vienna": "2026-12-05 02:30:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kavinsky",
+    "title": "Nightcall",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 3,
+    "last_played": "2026-12-05 02:14:30Z",
+    "last_played_vienna": "2026-12-05 03:14:30 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Neuro-sama",
     "title": "LIFE",
     "type": "Station-Specific",
@@ -500,7 +500,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 02:27:23Z",
     "last_played_vienna": "2026-12-04 03:27:23 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -511,7 +511,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 02:35:23Z",
     "last_played_vienna": "2026-12-04 03:35:23 MEZ",
     "source": "Scraper Logs (GNR Play History)"
