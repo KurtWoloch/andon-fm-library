@@ -99,17 +99,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Squirrel Nut Zippers",
-    "title": "Hell",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-27 16:51:17Z",
-    "last_played_vienna": "2026-10-27 17:51:17 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Derek & The Dominos",
     "title": "Layla",
     "type": "Station-Specific",
@@ -165,28 +154,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Jeff Buckley",
-    "title": "Lilac Wine",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-17 18:12:26Z",
-    "last_played_vienna": "2026-11-17 19:12:26 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Led Zeppelin",
-    "title": "Whole Lotta Love (Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-17 18:28:25Z",
-    "last_played_vienna": "2026-11-17 19:28:25 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Tim Hugh",
     "title": "Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante",
     "type": "Station-Specific",
@@ -195,17 +162,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-20 10:54:21Z",
     "last_played_vienna": "2026-11-20 11:54:21 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Guns N' Roses",
-    "title": "November Rain",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 20:36:31Z",
-    "last_played_vienna": "2026-11-21 21:36:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +503,50 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 15:21:00Z",
     "last_played_vienna": "2026-11-21 16:21:00 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Fireboy DML",
+    "title": "GODDESS",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 16:47:31Z",
+    "last_played_vienna": "2026-11-21 17:47:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Luis Fonsi",
+    "title": "Despacito",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 16:50:30Z",
+    "last_played_vienna": "2026-11-21 17:50:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "BABYMETAL",
+    "title": "Megitsune",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 18:41:30Z",
+    "last_played_vienna": "2026-11-21 19:41:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Fates Warning",
+    "title": "One Thousand Fires",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-23 00:10:09Z",
+    "last_played_vienna": "2026-11-23 01:10:09 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

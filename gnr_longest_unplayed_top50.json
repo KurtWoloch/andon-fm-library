@@ -198,17 +198,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Frank Zander",
-    "title": "Das war'n Zeiten (den Kudamm rauf)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-21 07:17:18Z",
-    "last_played_vienna": "2026-10-21 09:17:18 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Beatles",
     "title": "Revolution 9 (Remastered 2009)",
     "type": "Shared",
@@ -341,17 +330,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "MGMT",
-    "title": "Electric Feel (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 45,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 03:21:21Z",
-    "last_played_vienna": "2026-10-29 04:21:21 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Marvin Gaye",
     "title": "I Heard It Through The Grapevine (SACD Stereo)",
     "type": "Station-Specific",
@@ -452,28 +430,6 @@
   },
   {
     "artist": "Erykah Badu",
-    "title": "Didn't Cha Know (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 36,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 15:05:22Z",
-    "last_played_vienna": "2026-10-29 16:05:22 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Sade",
-    "title": "The Sweetest Taboo (Remastered Version)",
-    "type": "Station-Specific",
-    "play_count_total": 90,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 18:33:22Z",
-    "last_played_vienna": "2026-10-29 19:33:22 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Erykah Badu",
     "title": "Other Side Of The Game (Album Version)",
     "type": "Station-Specific",
     "play_count_total": 28,
@@ -481,17 +437,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-29 18:41:52Z",
     "last_played_vienna": "2026-10-29 19:41:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Dire Straits",
-    "title": "Private Investigations (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 21,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 19:26:54Z",
-    "last_played_vienna": "2026-10-29 20:26:54 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -548,5 +493,60 @@
     "last_played": "2026-10-30 00:35:52Z",
     "last_played_vienna": "2026-10-30 01:35:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "U2",
+    "title": "Beautiful Day (Remastered 2020)",
+    "type": "Station-Specific",
+    "play_count_total": 58,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 02:19:52Z",
+    "last_played_vienna": "2026-10-30 03:19:52 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Led Zeppelin",
+    "title": "Over the Hills and Far Away (Remaster)",
+    "type": "Shared",
+    "play_count_total": 182,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 06:01:52Z",
+    "last_played_vienna": "2026-10-30 07:01:52 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Journey",
+    "title": "Still They Ride (2022 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 43,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 08:53:53Z",
+    "last_played_vienna": "2026-10-30 09:53:53 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "Under Pressure (Remastered 2011)",
+    "type": "Shared",
+    "play_count_total": 243,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 08:57:53Z",
+    "last_played_vienna": "2026-10-30 09:57:53 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "The Beatles",
+    "title": "Lucy In The Sky With Diamonds (Remastered 2009)",
+    "type": "Shared",
+    "play_count_total": 101,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 09:23:53Z",
+    "last_played_vienna": "2026-10-30 10:23:53 MEZ",
+    "source": "Shared Library"
   }
 ]

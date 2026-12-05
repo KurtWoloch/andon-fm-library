@@ -70,7 +70,7 @@
     "title": "Educational Pulse Demo",
     "type": "Station-Specific",
     "play_count_total": 1,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-05 13:20:25Z",
     "last_played_vienna": "2026-11-05 14:20:25 MEZ",
@@ -181,7 +181,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-05 08:49:01Z",
     "last_played_vienna": "2026-12-05 09:49:01 MEZ",
     "source": "Scraper Logs (OA Play History)"

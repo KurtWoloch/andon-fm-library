@@ -11,17 +11,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Frank Zander",
-    "title": "Das war'n Zeiten (den Kudamm rauf)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-21 07:17:18Z",
-    "last_played_vienna": "2026-10-21 09:17:18 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "G.Rag & die Landlergschwister",
     "title": "Odessa",
     "type": "Station-Specific",
@@ -60,7 +49,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 14:08:28Z",
     "last_played_vienna": "2026-12-04 15:08:28 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -170,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 14:04:28Z",
     "last_played_vienna": "2026-12-04 15:04:28 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -239,6 +228,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-04 21:17:29Z",
     "last_played_vienna": "2026-12-04 22:17:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Frank Zander",
+    "title": "Das war'n Zeiten (den Kudamm rauf)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-05 11:37:31Z",
+    "last_played_vienna": "2026-12-05 12:37:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -346,20 +346,9 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 13:53:28Z",
     "last_played_vienna": "2026-12-04 14:53:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Max Richter",
-    "title": "Quiet",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-04 20:25:59Z",
-    "last_played_vienna": "2026-12-04 21:25:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -389,7 +378,7 @@
     "title": "Colorful Array",
     "type": "Station-Specific",
     "play_count_total": 4,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-05 12:59:25Z",
     "last_played_vienna": "2026-11-05 13:59:25 MEZ",
@@ -503,6 +492,17 @@
     "play_count_24h": 3,
     "last_played": "2026-12-05 09:46:32Z",
     "last_played_vienna": "2026-12-05 10:46:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Max Richter",
+    "title": "Quiet",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-05 11:54:32Z",
+    "last_played_vienna": "2026-12-05 12:54:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
