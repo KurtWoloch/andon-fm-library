@@ -159,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 06:45:57Z",
     "last_played_vienna": "2026-12-04 07:45:57 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -363,17 +363,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Moby",
-    "title": "Porcelain",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 3,
-    "last_played": "2026-12-04 23:39:59Z",
-    "last_played_vienna": "2026-12-05 00:39:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Morcheeba",
     "title": "The Sea",
     "type": "Station-Specific",
@@ -382,17 +371,6 @@
     "play_count_24h": 3,
     "last_played": "2026-12-05 01:03:59Z",
     "last_played_vienna": "2026-12-05 02:03:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "R.E.M.",
-    "title": "Nightswimming",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 3,
-    "last_played": "2026-12-05 01:30:59Z",
-    "last_played_vienna": "2026-12-05 02:30:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -426,17 +404,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-05 12:59:25Z",
     "last_played_vienna": "2026-11-05 13:59:25 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "John Coltrane",
-    "title": "Equinox",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-18 11:32:57Z",
-    "last_played_vienna": "2026-11-18 12:32:57 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -522,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 06:12:56Z",
     "last_played_vienna": "2026-12-04 07:12:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -533,9 +500,31 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-04 06:26:26Z",
     "last_played_vienna": "2026-12-04 07:26:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Moby",
+    "title": "Porcelain",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 4,
+    "last_played": "2026-12-05 04:18:00Z",
+    "last_played_vienna": "2026-12-05 05:18:00 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Nightswimming",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 4,
+    "last_played": "2026-12-05 04:50:31Z",
+    "last_played_vienna": "2026-12-05 05:50:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 13:03:40Z",
     "last_played_vienna": "2026-11-10 14:03:40 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bebel Gilberto",
+    "title": "Sem Contenção",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 11:37:46Z",
+    "last_played_vienna": "2026-12-03 12:37:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
