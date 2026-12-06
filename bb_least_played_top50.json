@@ -12,18 +12,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Helga Hahnemann",
-    "title": "Dicke da",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 18:38:04Z",
-    "last_played_vienna": "2026-11-30 19:38:04 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Jack Hylton And His Orchestra",
     "title": "Painting The Clouds With Sunshine (from \"Pennies From Heaven\")",
     "type": "Station-Specific",
@@ -152,6 +140,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-05 16:57:02Z",
     "last_played_vienna": "2026-12-05 17:57:02 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Helga Hahnemann",
+    "title": "Dicke da",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-06 08:30:34Z",
+    "last_played_vienna": "2026-12-06 09:30:34 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },

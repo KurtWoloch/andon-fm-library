@@ -165,17 +165,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Radiohead",
-    "title": "Everything In Its Right Place",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-05 08:49:01Z",
-    "last_played_vienna": "2026-12-05 09:49:01 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "OneRepublic",
     "title": "All The Right Moves",
     "type": "Station-Specific",
@@ -217,6 +206,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-05 16:55:31Z",
     "last_played_vienna": "2026-12-05 17:55:31 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Radiohead",
+    "title": "Everything In Its Right Place",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-06 05:02:33Z",
+    "last_played_vienna": "2026-12-06 06:02:33 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -308,17 +308,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "The Roots",
-    "title": "You Got Me",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 6,
-    "play_count_24h": 2,
-    "last_played": "2026-12-05 20:36:32Z",
-    "last_played_vienna": "2026-12-05 21:36:32 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Tom Konkle",
     "title": "Capital of Gold and Glass",
     "type": "Station-Specific",
@@ -327,6 +316,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-18 21:25:28Z",
     "last_played_vienna": "2026-11-18 22:25:28 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "The Roots",
+    "title": "You Got Me",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 7,
+    "play_count_24h": 2,
+    "last_played": "2026-12-06 08:41:04Z",
+    "last_played_vienna": "2026-12-06 09:41:04 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {

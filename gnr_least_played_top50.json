@@ -385,17 +385,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Neuro-sama",
-    "title": "Colorful Array",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-05 12:59:25Z",
-    "last_played_vienna": "2026-11-05 13:59:25 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tom Misch",
     "title": "Movie",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 13:43:17Z",
     "last_played_vienna": "2026-12-03 14:43:17 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Yussef Dayes",
+    "title": "Gelato",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:44:46Z",
+    "last_played_vienna": "2026-12-03 16:44:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
