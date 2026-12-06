@@ -312,24 +312,12 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Kendrick Lamar",
-    "title": "HUMBLE.",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 16:22:32Z",
-    "last_played_vienna": "2026-12-05 17:22:32 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Aerosmith",
     "title": "You See Me Crying",
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-05 17:20:32Z",
     "last_played_vienna": "2026-12-05 18:20:32 MEZ",
     "file_id": "",
@@ -509,7 +497,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-05 18:32:04Z",
     "last_played_vienna": "2026-12-05 19:32:04 MEZ",
     "file_id": "",
@@ -526,6 +514,18 @@
     "last_played_vienna": "2026-12-06 13:24:05 MEZ",
     "file_id": "",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Kendrick Lamar",
+    "title": "HUMBLE.",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-06 20:01:06Z",
+    "last_played_vienna": "2026-12-06 21:01:06 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
   },
   {
     "artist": "Amadeus Quartet",

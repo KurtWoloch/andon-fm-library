@@ -187,17 +187,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "RAYE",
-    "title": "Click Clack Symphony. (feat. Hans Zimmer)",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-27 11:43:17Z",
-    "last_played_vienna": "2026-10-27 12:43:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tracy Chapman",
     "title": "Fast Car (2015 Remaster)",
     "type": "Shared",
@@ -407,17 +396,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Whitney Houston",
-    "title": "I Wanna Dance with Somebody (Who Loves Me)",
-    "type": "Station-Specific",
-    "play_count_total": 53,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 16:19:26Z",
-    "last_played_vienna": "2026-10-30 17:19:26 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Radiohead",
     "title": "Weird Fishes / Arpeggi",
     "type": "Shared",
@@ -460,17 +438,6 @@
     "last_played": "2026-11-02 04:12:40Z",
     "last_played_vienna": "2026-11-02 05:12:40 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Måneskin",
-    "title": "Torna a casa",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-02 11:46:12Z",
-    "last_played_vienna": "2026-11-02 12:46:12 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Herbie Hancock",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-11-06 13:32:56Z",
     "last_played_vienna": "2026-11-06 14:32:56 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "RAYE",
+    "title": "Life Boat.",
+    "type": "Station-Specific",
+    "play_count_total": 21,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-06 23:32:26Z",
+    "last_played_vienna": "2026-11-07 00:32:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "RAYE",
+    "title": "Winter Woman.",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-07 03:50:26Z",
+    "last_played_vienna": "2026-11-07 04:50:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "David Garrett",
+    "title": "Smells Like Teen Spirit",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-07 09:07:56Z",
+    "last_played_vienna": "2026-11-07 10:07:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
