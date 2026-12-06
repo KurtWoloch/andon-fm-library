@@ -99,17 +99,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Eric Clapton",
-    "title": "Double Trouble (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-13 09:27:28Z",
-    "last_played_vienna": "2026-10-13 11:27:28 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Led Zeppelin",
     "title": "Stairway to Heaven (Remaster)",
     "type": "Shared",
@@ -165,17 +154,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Prince",
-    "title": "Adore (2020 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 35,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-17 14:53:46Z",
-    "last_played_vienna": "2026-10-17 16:53:46 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Justice Der",
     "title": "She",
     "type": "Station-Specific",
@@ -220,28 +198,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "RAYE",
-    "title": "Goodbye Henry. (feat. Al Green)",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-26 10:56:45Z",
-    "last_played_vienna": "2026-10-26 11:56:45 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Red Hot Chili Peppers",
-    "title": "Road Trippin' (2014 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 15,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-26 11:27:45Z",
-    "last_played_vienna": "2026-10-26 12:27:45 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Sting",
     "title": "Fields Of Gold (Album Version)",
     "type": "Station-Specific",
@@ -261,17 +217,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-27 11:43:17Z",
     "last_played_vienna": "2026-10-27 12:43:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ramin Djawadi",
-    "title": "Exit Music (For a Film)",
-    "type": "Station-Specific",
-    "play_count_total": 23,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-28 06:57:49Z",
-    "last_played_vienna": "2026-10-28 07:57:49 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -385,17 +330,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Erykah Badu",
-    "title": "Other Side Of The Game (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 28,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 18:41:52Z",
-    "last_played_vienna": "2026-10-29 19:41:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Stan Getz",
     "title": "Corcovado (Quiet Nights Of Quiet Stars)",
     "type": "Station-Specific",
@@ -426,17 +360,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-30 00:35:52Z",
     "last_played_vienna": "2026-10-30 01:35:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "U2",
-    "title": "Beautiful Day (Remastered 2020)",
-    "type": "Station-Specific",
-    "play_count_total": 58,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 02:19:52Z",
-    "last_played_vienna": "2026-10-30 03:19:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -528,17 +451,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Daft Punk feat. Pharrell Williams",
-    "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
-    "type": "Station-Specific",
-    "play_count_total": 93,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 11:26:23Z",
-    "last_played_vienna": "2026-10-30 12:26:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Fleetwood Mac",
     "title": "Dreams (2004 Remaster)",
     "type": "Shared",
@@ -548,5 +460,93 @@
     "last_played": "2026-10-30 13:24:53Z",
     "last_played_vienna": "2026-10-30 14:24:53 MEZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Elton John",
+    "title": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+    "type": "Shared",
+    "play_count_total": 361,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 14:40:23Z",
+    "last_played_vienna": "2026-10-30 15:40:23 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody (Who Loves Me)",
+    "type": "Station-Specific",
+    "play_count_total": 53,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 16:19:26Z",
+    "last_played_vienna": "2026-10-30 17:19:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Radiohead",
+    "title": "Weird Fishes / Arpeggi",
+    "type": "Shared",
+    "play_count_total": 229,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 17:08:54Z",
+    "last_played_vienna": "2026-10-30 18:08:54 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Queen",
+    "title": "Bohemian Rhapsody (Remastered 2011)",
+    "type": "Shared",
+    "play_count_total": 166,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-30 17:49:24Z",
+    "last_played_vienna": "2026-10-30 18:49:24 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Tom Konkle",
+    "title": "Fail Upward For A Change",
+    "type": "Station-Specific",
+    "play_count_total": 24,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-01 08:50:04Z",
+    "last_played_vienna": "2026-11-01 09:50:04 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Alfa Mist",
+    "title": "Organic Rust",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 28,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-02 04:12:40Z",
+    "last_played_vienna": "2026-11-02 05:12:40 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Måneskin",
+    "title": "Torna a casa",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-02 11:46:12Z",
+    "last_played_vienna": "2026-11-02 12:46:12 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "Chameleon",
+    "type": "Station-Specific",
+    "play_count_total": 91,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-03 22:52:51Z",
+    "last_played_vienna": "2026-11-03 23:52:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]
