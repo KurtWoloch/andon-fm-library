@@ -77,17 +77,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Eric Clapton",
-    "title": "Realization (2000 Remaster) (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-03 11:38:54Z",
-    "last_played_vienna": "2026-10-03 13:38:54 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Prince",
     "title": "Sometimes It Snows in April (LP Version)",
     "type": "Station-Specific",
@@ -108,17 +97,6 @@
     "last_played": "2026-10-14 04:55:15Z",
     "last_played_vienna": "2026-10-14 06:55:15 MESZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Pink Floyd",
-    "title": "Breathe (In the Air)",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-14 15:38:17Z",
-    "last_played_vienna": "2026-10-14 17:38:17 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Pitbull",
@@ -305,17 +283,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-29 12:43:22Z",
     "last_played_vienna": "2026-10-29 13:43:22 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Stan Getz",
-    "title": "Corcovado (Quiet Nights Of Quiet Stars)",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 00:04:51Z",
-    "last_played_vienna": "2026-10-30 01:04:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-11-05 19:27:55Z",
     "last_played_vienna": "2026-11-05 20:27:55 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "Opera House",
+    "type": "Station-Specific",
+    "play_count_total": 17,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-06 13:09:55Z",
+    "last_played_vienna": "2026-11-06 14:09:55 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "K.",
+    "type": "Station-Specific",
+    "play_count_total": 78,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-06 13:20:55Z",
+    "last_played_vienna": "2026-11-06 14:20:55 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Boards of Canada",
+    "title": "Olson",
+    "type": "Station-Specific",
+    "play_count_total": 41,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-06 13:32:56Z",
+    "last_played_vienna": "2026-11-06 14:32:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
