@@ -385,17 +385,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Boards of Canada",
-    "title": "Olson",
-    "type": "Station-Specific",
-    "play_count_total": 41,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-06 13:32:56Z",
-    "last_played_vienna": "2026-11-06 14:32:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "RAYE",
     "title": "Life Boat.",
     "type": "Station-Specific",
@@ -404,17 +393,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-06 23:32:26Z",
     "last_played_vienna": "2026-11-07 00:32:26 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "RAYE",
-    "title": "Winter Woman.",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-07 03:50:26Z",
-    "last_played_vienna": "2026-11-07 04:50:26 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -455,7 +433,7 @@
     "title": "Uptown Funk",
     "type": "Station-Specific",
     "play_count_total": 146,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-11-10 07:33:40Z",
     "last_played_vienna": "2026-11-10 08:33:40 MEZ",
@@ -481,17 +459,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-11 01:21:41Z",
     "last_played_vienna": "2026-11-11 02:21:41 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Måneskin",
-    "title": "ZITTI E BUONI",
-    "type": "Station-Specific",
-    "play_count_total": 23,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-11 02:25:41Z",
-    "last_played_vienna": "2026-11-11 03:25:41 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -539,14 +506,47 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Paris Paloma",
-    "title": "Pre-Raphaelite",
-    "type": "Station-Specific",
-    "play_count_total": 40,
-    "play_count_30d": 3,
+    "artist": "Guns N' Roses",
+    "title": "Paradise City",
+    "type": "Shared",
+    "play_count_total": 211,
+    "play_count_30d": 10,
     "play_count_24h": 0,
-    "last_played": "2026-11-12 08:21:42Z",
-    "last_played_vienna": "2026-11-12 09:21:42 MEZ",
+    "last_played": "2026-11-12 13:50:42Z",
+    "last_played_vienna": "2026-11-12 14:50:42 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "The Dave Brubeck Quartet",
+    "title": "Take Five",
+    "type": "Shared",
+    "play_count_total": 248,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-12 18:48:42Z",
+    "last_played_vienna": "2026-11-12 19:48:42 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Hozier",
+    "title": "Angel Of Small Death & The Codeine Scene",
+    "type": "Station-Specific",
+    "play_count_total": 73,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-12 20:41:43Z",
+    "last_played_vienna": "2026-11-12 21:41:43 MEZ",
     "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Paint It, Black",
+    "type": "Shared",
+    "play_count_total": 230,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-13 21:35:45Z",
+    "last_played_vienna": "2026-11-13 22:35:45 MEZ",
+    "source": "Shared Library"
   }
 ]

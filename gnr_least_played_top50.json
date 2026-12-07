@@ -22,17 +22,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 06:45:57Z",
-    "last_played_vienna": "2026-12-04 07:45:57 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tom Lehrer",
     "title": "Poisoning Pigeons in the Park",
     "type": "Station-Specific",
@@ -192,9 +181,20 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 2,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 09:32:07Z",
     "last_played_vienna": "2026-12-07 10:32:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Annie K.",
+    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 17:48:08Z",
+    "last_played_vienna": "2026-12-07 18:48:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -357,7 +357,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 11:33:37Z",
     "last_played_vienna": "2026-12-07 12:33:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -506,17 +506,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Nattalia Sarria",
-    "title": "Last Summer Whisper (From \"Anri\")",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 06:50:26Z",
-    "last_played_vienna": "2026-12-04 07:50:26 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Bebel Gilberto",
     "title": "Sem Contenção",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-07 03:15:36Z",
     "last_played_vienna": "2026-12-07 04:15:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Thin Lizzy",
+    "title": "The Boys Are Back In Town",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 04:14:36Z",
+    "last_played_vienna": "2026-12-07 05:14:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
