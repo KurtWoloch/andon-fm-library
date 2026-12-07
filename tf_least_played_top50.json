@@ -231,17 +231,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Vangelis",
-    "title": "Conquest of Paradise",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-02 00:22:07Z",
-    "last_played_vienna": "2026-12-02 01:22:07 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Yuji Ohno Trio",
     "title": "Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version)",
     "type": "Station-Specific",
@@ -261,17 +250,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-02 16:10:37Z",
     "last_played_vienna": "2026-12-02 17:10:37 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Santana",
-    "title": "Put Your Lights On",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 03:05:12Z",
-    "last_played_vienna": "2026-12-03 04:05:12 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-11-29 16:22:32Z",
     "last_played_vienna": "2026-11-29 17:22:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "P!nk",
+    "title": "Raise Your Glass",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-29 18:59:04Z",
+    "last_played_vienna": "2026-11-29 19:59:04 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "P!nk",
+    "title": "Who Knew (Main Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-29 19:02:32Z",
+    "last_played_vienna": "2026-11-29 20:02:32 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

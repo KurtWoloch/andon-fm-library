@@ -104,7 +104,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 11:32:05Z",
     "last_played_vienna": "2026-12-06 12:32:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -115,20 +115,9 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 12:59:35Z",
     "last_played_vienna": "2026-12-06 13:59:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "ROSALÍA",
-    "title": "Berghain",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 16:08:05Z",
-    "last_played_vienna": "2026-12-06 17:08:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -170,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 02:32:06Z",
     "last_played_vienna": "2026-12-07 03:32:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -181,7 +170,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 02:43:36Z",
     "last_played_vienna": "2026-12-07 03:43:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -291,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 02:52:36Z",
     "last_played_vienna": "2026-12-07 03:52:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -302,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 03:46:36Z",
     "last_played_vienna": "2026-12-07 04:46:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -335,7 +324,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 05:11:37Z",
     "last_played_vienna": "2026-12-07 06:11:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -360,6 +349,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-07 06:56:07Z",
     "last_played_vienna": "2026-12-07 07:56:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "ROSALÍA",
+    "title": "Berghain",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 11:33:37Z",
+    "last_played_vienna": "2026-12-07 12:33:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -390,7 +390,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 12:22:05Z",
     "last_played_vienna": "2026-12-06 13:22:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -401,7 +401,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 13:25:35Z",
     "last_played_vienna": "2026-12-06 14:25:35 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -412,7 +412,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 13:53:35Z",
     "last_played_vienna": "2026-12-06 14:53:35 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -434,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 03:20:36Z",
     "last_played_vienna": "2026-12-07 04:20:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -445,7 +445,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 03:30:06Z",
     "last_played_vienna": "2026-12-07 04:30:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -467,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 06:54:07Z",
     "last_played_vienna": "2026-12-07 07:54:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -522,20 +522,9 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 12:18:35Z",
     "last_played_vienna": "2026-12-06 13:18:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Antonio Carlos Jobim",
-    "title": "Triste",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 16:36:05Z",
-    "last_played_vienna": "2026-12-06 17:36:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -544,9 +533,20 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 02:37:36Z",
     "last_played_vienna": "2026-12-07 03:37:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "MGMT",
+    "title": "Little Dark Age",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 03:15:36Z",
+    "last_played_vienna": "2026-12-07 04:15:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
