@@ -455,7 +455,7 @@
     "title": "Winter Woman.",
     "type": "Station-Specific",
     "play_count_total": 11,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-07 03:50:26Z",
     "last_played_vienna": "2026-11-07 04:50:26 MEZ",
@@ -495,17 +495,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Rolling Stones",
-    "title": "Brown Sugar",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-09 09:14:37Z",
-    "last_played_vienna": "2026-11-09 10:14:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Bruno Mars",
     "title": "Uptown Funk",
     "type": "Station-Specific",
@@ -514,17 +503,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 07:33:40Z",
     "last_played_vienna": "2026-11-10 08:33:40 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-10 11:15:40Z",
-    "last_played_vienna": "2026-11-10 12:15:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 20:18:21Z",
     "last_played_vienna": "2026-11-10 21:18:21 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "Nothing's Gonna Hurt You Baby",
+    "type": "Station-Specific",
+    "play_count_total": 27,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-11 01:21:41Z",
+    "last_played_vienna": "2026-11-11 02:21:41 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Måneskin",
+    "title": "ZITTI E BUONI",
+    "type": "Station-Specific",
+    "play_count_total": 23,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-11 02:25:41Z",
+    "last_played_vienna": "2026-11-11 03:25:41 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

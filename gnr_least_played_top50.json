@@ -11,25 +11,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Rolling Stones",
-    "title": "Brown Sugar",
+    "artist": "Serge Clivio",
+    "title": "Your Love Is King",
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-09 09:14:37Z",
-    "last_played_vienna": "2026-11-09 10:14:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Anyma",
-    "title": "Beautiful",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 13:33:46Z",
-    "last_played_vienna": "2026-12-03 14:33:46 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 04:48:36Z",
+    "last_played_vienna": "2026-12-07 05:48:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -77,50 +66,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Phil Collins",
-    "title": "In the Air Tonight (2015 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 09:37:34Z",
-    "last_played_vienna": "2026-12-06 10:37:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Santana",
-    "title": "Oye Como Va",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 09:43:04Z",
-    "last_played_vienna": "2026-12-06 10:43:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Queen",
-    "title": "Radio Ga Ga",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:21:34Z",
-    "last_played_vienna": "2026-12-06 11:21:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Men I Trust",
-    "title": "Show Me How",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:33:05Z",
-    "last_played_vienna": "2026-12-06 11:33:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Eric Clapton",
     "title": "Realization (2000 Remaster) (Album Version)",
     "type": "Station-Specific",
@@ -129,6 +74,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-06 14:59:05Z",
     "last_played_vienna": "2026-12-06 15:59:05 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Brown Sugar",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 04:26:36Z",
+    "last_played_vienna": "2026-12-07 05:26:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -143,17 +99,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-10 11:15:40Z",
-    "last_played_vienna": "2026-11-10 12:15:40 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "GoGo Penguin",
     "title": "Atomised",
     "type": "Station-Specific",
@@ -162,17 +107,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-12 09:14:12Z",
     "last_played_vienna": "2026-11-12 10:14:12 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Fleet Foxes",
-    "title": "Mykonos",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 12:30:46Z",
-    "last_played_vienna": "2026-12-03 13:30:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -198,83 +132,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sharon Van Etten",
-    "title": "Seventeen",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 09:47:34Z",
-    "last_played_vienna": "2026-12-06 10:47:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Daughter",
-    "title": "Youth",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 09:52:04Z",
-    "last_played_vienna": "2026-12-06 10:52:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rhye",
-    "title": "Open",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:01:04Z",
-    "last_played_vienna": "2026-12-06 11:01:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Mazzy Star",
-    "title": "Fade Into You",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:04:35Z",
-    "last_played_vienna": "2026-12-06 11:04:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Lord Huron",
-    "title": "The Night We Met",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:09:35Z",
-    "last_played_vienna": "2026-12-06 11:09:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Crosby, Stills, Nash & Young",
-    "title": "Love the One You're With",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:42:05Z",
-    "last_played_vienna": "2026-12-06 11:42:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kali Uchis",
-    "title": "Loner",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 11:22:34Z",
-    "last_played_vienna": "2026-12-06 12:22:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Swan Dive",
     "title": "Butterfly Come Home",
     "type": "Station-Specific",
@@ -283,17 +140,6 @@
     "play_count_24h": 1,
     "last_played": "2026-12-06 11:32:05Z",
     "last_played_vienna": "2026-12-06 12:32:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Stevie Wonder",
-    "title": "Superstition (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 12:07:35Z",
-    "last_played_vienna": "2026-12-06 13:07:35 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -330,6 +176,61 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight (2015 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 01:47:36Z",
+    "last_played_vienna": "2026-12-07 02:47:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Santana",
+    "title": "Oye Como Va",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 01:53:36Z",
+    "last_played_vienna": "2026-12-07 02:53:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "Radio Ga Ga",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:32:06Z",
+    "last_played_vienna": "2026-12-07 03:32:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Men I Trust",
+    "title": "Show Me How",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:43:36Z",
+    "last_played_vienna": "2026-12-07 03:43:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Anyma",
+    "title": "Beautiful",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 04:40:36Z",
+    "last_played_vienna": "2026-12-07 05:40:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Neuro-sama",
     "title": "LIFE",
     "type": "Station-Specific",
@@ -338,17 +239,6 @@
     "play_count_24h": 0,
     "last_played": "2026-09-09 23:34:13Z",
     "last_played_vienna": "2026-09-10 01:34:13 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Misch",
-    "title": "Movie",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 10:45:16Z",
-    "last_played_vienna": "2026-12-03 11:45:16 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -396,39 +286,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Kavinsky",
-    "title": "Nightcall",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 09:56:35Z",
-    "last_played_vienna": "2026-12-06 10:56:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tracy Chapman",
-    "title": "All That You Have Is Your Soul",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 11:02:05Z",
-    "last_played_vienna": "2026-12-06 12:02:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Hapa",
-    "title": "Haleakala",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 11:11:34Z",
-    "last_played_vienna": "2026-12-06 12:11:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Pretty Boy Aaron",
     "title": "Nicotine",
     "type": "Station-Specific",
@@ -440,6 +297,116 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 01:57:36Z",
+    "last_played_vienna": "2026-12-07 02:57:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:02:06Z",
+    "last_played_vienna": "2026-12-07 03:02:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rhye",
+    "title": "Open",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:11:05Z",
+    "last_played_vienna": "2026-12-07 03:11:05 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Mazzy Star",
+    "title": "Fade Into You",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:14:36Z",
+    "last_played_vienna": "2026-12-07 03:14:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Lord Huron",
+    "title": "The Night We Met",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:20:06Z",
+    "last_played_vienna": "2026-12-07 03:20:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Crosby, Stills, Nash & Young",
+    "title": "Love the One You're With",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:52:36Z",
+    "last_played_vienna": "2026-12-07 03:52:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kali Uchis",
+    "title": "Loner",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 03:46:36Z",
+    "last_played_vienna": "2026-12-07 04:46:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Mykonos",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 03:56:06Z",
+    "last_played_vienna": "2026-12-07 04:56:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Freedom Now",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 04:10:36Z",
+    "last_played_vienna": "2026-12-07 05:10:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Stevie Wonder",
+    "title": "Superstition (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 05:11:37Z",
+    "last_played_vienna": "2026-12-07 06:11:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Scooter",
     "title": "Hyper Hyper",
     "type": "Station-Specific",
@@ -448,28 +415,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 13:03:40Z",
     "last_played_vienna": "2026-11-10 14:03:40 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Thin Lizzy",
-    "title": "The Boys Are Back In Town",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 13:19:46Z",
-    "last_played_vienna": "2026-12-03 14:19:46 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ben Howard",
-    "title": "Only Love",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 13:43:17Z",
-    "last_played_vienna": "2026-12-03 14:43:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -506,28 +451,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Morcheeba",
-    "title": "The Sea",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:27:34Z",
-    "last_played_vienna": "2026-12-06 11:27:34 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "MGMT",
-    "title": "Little Dark Age",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 1,
-    "last_played": "2026-12-06 10:57:04Z",
-    "last_played_vienna": "2026-12-06 11:57:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Sugar Ray",
     "title": "Fly",
     "type": "Station-Specific",
@@ -547,6 +470,83 @@
     "play_count_24h": 1,
     "last_played": "2026-12-06 13:25:35Z",
     "last_played_vienna": "2026-12-06 14:25:35 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Still Loving You (2011 Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-06 13:53:35Z",
+    "last_played_vienna": "2026-12-06 14:53:35 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kavinsky",
+    "title": "Nightcall",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 02:06:36Z",
+    "last_played_vienna": "2026-12-07 03:06:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "All That You Have Is Your Soul",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 03:20:36Z",
+    "last_played_vienna": "2026-12-07 04:20:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Hapa",
+    "title": "Haleakala",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 2,
+    "last_played": "2026-12-07 03:30:06Z",
+    "last_played_vienna": "2026-12-07 04:30:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Misch",
+    "title": "Movie",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 05:31:37Z",
+    "last_played_vienna": "2026-12-07 06:31:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "PJ Morton",
+    "title": "How Deep Is Your Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:41:16Z",
+    "last_played_vienna": "2026-12-03 16:41:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Nattalia Sarria",
+    "title": "Last Summer Whisper (From \"Anri\")",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 06:50:26Z",
+    "last_played_vienna": "2026-12-04 07:50:26 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
