@@ -110,17 +110,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Justice Der",
-    "title": "She",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-20 05:17:43Z",
-    "last_played_vienna": "2026-10-20 07:17:43 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Beatles",
     "title": "Revolution 9 (Remastered 2009)",
     "type": "Shared",
@@ -429,17 +418,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bruno Mars",
-    "title": "Uptown Funk",
-    "type": "Station-Specific",
-    "play_count_total": 146,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-10 07:33:40Z",
-    "last_played_vienna": "2026-11-10 08:33:40 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Arctic Monkeys",
     "title": "Fake Tales Of San Francisco",
     "type": "Station-Specific",
@@ -459,28 +437,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-11 01:21:41Z",
     "last_played_vienna": "2026-11-11 02:21:41 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Aphex Twin",
-    "title": "Avril 14th",
-    "type": "Station-Specific",
-    "play_count_total": 95,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-11 03:05:41Z",
-    "last_played_vienna": "2026-11-11 04:05:41 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Billie Eilish",
-    "title": "bad guy",
-    "type": "Station-Specific",
-    "play_count_total": 119,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-11 13:37:42Z",
-    "last_played_vienna": "2026-11-11 14:37:42 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -528,17 +484,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Hozier",
-    "title": "Angel Of Small Death & The Codeine Scene",
-    "type": "Station-Specific",
-    "play_count_total": 73,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-12 20:41:43Z",
-    "last_played_vienna": "2026-11-12 21:41:43 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Rolling Stones",
     "title": "Paint It, Black",
     "type": "Shared",
@@ -548,5 +493,60 @@
     "last_played": "2026-11-13 21:35:45Z",
     "last_played_vienna": "2026-11-13 22:35:45 MEZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Ramin Djawadi",
+    "title": "Dr. Ford",
+    "type": "Station-Specific",
+    "play_count_total": 40,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-11-14 04:10:16Z",
+    "last_played_vienna": "2026-11-14 05:10:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Street Fighting Man",
+    "type": "Shared",
+    "play_count_total": 75,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-16 08:40:51Z",
+    "last_played_vienna": "2026-11-16 09:40:51 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Face to Face",
+    "type": "Station-Specific",
+    "play_count_total": 43,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-11-18 20:23:28Z",
+    "last_played_vienna": "2026-11-18 21:23:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tycho",
+    "title": "Dive",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 450,
+    "play_count_30d": 45,
+    "play_count_24h": 0,
+    "last_played": "2026-11-20 12:08:52Z",
+    "last_played_vienna": "2026-11-20 13:08:52 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Toto",
+    "title": "Hold the Line",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 10:24:30Z",
+    "last_played_vienna": "2026-11-21 11:24:30 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]

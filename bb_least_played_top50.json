@@ -36,6 +36,30 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Pat Benatar",
+    "title": "Love Is A Battlefield",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 22:31:08Z",
+    "last_played_vienna": "2026-12-07 23:31:08 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Bachman-Turner Overdrive",
+    "title": "You Ain't Seen Nothing Yet",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 22:37:38Z",
+    "last_played_vienna": "2026-12-07 23:37:38 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -104,18 +128,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 13:55:02Z",
     "last_played_vienna": "2026-12-05 14:55:02 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Alex Warren",
-    "title": "FEVER DREAM",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 16:19:33Z",
-    "last_played_vienna": "2026-12-05 17:19:33 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -308,6 +320,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-07 16:04:08Z",
     "last_played_vienna": "2026-12-07 17:04:08 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Alex Warren",
+    "title": "FEVER DREAM",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-07 21:36:08Z",
+    "last_played_vienna": "2026-12-07 22:36:08 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -572,30 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 10:17:31Z",
     "last_played_vienna": "2026-12-05 11:17:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Aerosmith",
-    "title": "Round And Round",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 12:39:31Z",
-    "last_played_vienna": "2026-12-05 13:39:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "AYLIVA",
-    "title": "Renn!",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 14:14:02Z",
-    "last_played_vienna": "2026-12-05 15:14:02 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
