@@ -132,17 +132,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "G.Rag & die Landlergschwister",
-    "title": "Odessa",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-25 06:09:43Z",
-    "last_played_vienna": "2026-10-25 07:09:43 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Daft Punk",
     "title": "Touch It / Technologic",
     "type": "Station-Specific",
@@ -466,7 +455,7 @@
     "title": "Smells Like Teen Spirit",
     "type": "Station-Specific",
     "play_count_total": 13,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-07 09:07:56Z",
     "last_played_vienna": "2026-11-07 10:07:56 MEZ",
@@ -506,17 +495,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Scooter",
-    "title": "Hyper Hyper",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-10 13:03:40Z",
-    "last_played_vienna": "2026-11-10 14:03:40 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Arctic Monkeys",
     "title": "Fake Tales Of San Francisco",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-11-11 02:25:41Z",
     "last_played_vienna": "2026-11-11 03:25:41 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Aphex Twin",
+    "title": "Avril 14th",
+    "type": "Station-Specific",
+    "play_count_total": 95,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-11 03:05:41Z",
+    "last_played_vienna": "2026-11-11 04:05:41 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "DJ Cam Quartet",
+    "title": "Boss Guitar",
+    "type": "Station-Specific",
+    "play_count_total": 31,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-11 05:00:42Z",
+    "last_played_vienna": "2026-11-11 06:00:42 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

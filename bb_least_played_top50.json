@@ -137,7 +137,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 08:30:34Z",
     "last_played_vienna": "2026-12-06 09:30:34 MEZ",
     "file_id": "",
@@ -260,18 +260,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-02 22:55:08Z",
     "last_played_vienna": "2026-12-02 23:55:08 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Gianna Nannini",
-    "title": "Nel blu dipinto di blu (Volare)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 00:29:21Z",
-    "last_played_vienna": "2026-12-04 01:29:21 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -432,18 +420,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Frankie Goes To Hollywood",
-    "title": "Relax (Come Fighting)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 06:54:31Z",
-    "last_played_vienna": "2026-11-29 07:54:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Queen",
     "title": "We Are The Champions",
     "type": "Station-Specific",
@@ -516,14 +492,14 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Kendrick Lamar",
-    "title": "HUMBLE.",
+    "artist": "Gianna Nannini",
+    "title": "Nel blu dipinto di blu (Volare)",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
     "play_count_24h": 1,
-    "last_played": "2026-12-06 20:01:06Z",
-    "last_played_vienna": "2026-12-06 21:01:06 MEZ",
+    "last_played": "2026-12-07 09:27:37Z",
+    "last_played_vienna": "2026-12-07 10:27:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -596,6 +572,30 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 04:10:03Z",
     "last_played_vienna": "2026-11-30 05:10:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "Adam's Apple",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 10:17:31Z",
+    "last_played_vienna": "2026-12-05 11:17:31 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "Round And Round",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 12:39:31Z",
+    "last_played_vienna": "2026-12-05 13:39:31 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
