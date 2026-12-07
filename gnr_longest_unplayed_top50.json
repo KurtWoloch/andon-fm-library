@@ -23,17 +23,6 @@
   },
   {
     "artist": "Neuro-sama",
-    "title": "NEVER",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-09 22:29:11Z",
-    "last_played_vienna": "2026-09-10 00:29:11 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Neuro-sama",
     "title": "LIFE",
     "type": "Station-Specific",
     "play_count_total": 4,
@@ -121,17 +110,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Hozier",
-    "title": "Cherry Wine (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 70,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-17 13:54:15Z",
-    "last_played_vienna": "2026-10-17 15:54:15 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Justice Der",
     "title": "She",
     "type": "Station-Specific",
@@ -185,17 +163,6 @@
     "last_played": "2026-10-27 04:27:16Z",
     "last_played_vienna": "2026-10-27 05:27:16 MEZ",
     "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tracy Chapman",
-    "title": "Fast Car (2015 Remaster)",
-    "type": "Shared",
-    "play_count_total": 161,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-28 13:04:20Z",
-    "last_played_vienna": "2026-10-28 14:04:20 MEZ",
-    "source": "Shared Library"
   },
   {
     "artist": "Eric Clapton",
@@ -319,17 +286,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "The Beatles",
-    "title": "Lucy In The Sky With Diamonds (Remastered 2009)",
-    "type": "Shared",
-    "play_count_total": 101,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 09:23:53Z",
-    "last_played_vienna": "2026-10-30 10:23:53 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "The Clash",
     "title": "Should I Stay or Should I Go (Remastered)",
     "type": "Shared",
@@ -339,17 +295,6 @@
     "last_played": "2026-10-30 09:30:23Z",
     "last_played_vienna": "2026-10-30 10:30:23 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "The Beach Boys",
-    "title": "Surfin' U.S.A. (Stereo)",
-    "type": "Station-Specific",
-    "play_count_total": 30,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 09:47:23Z",
-    "last_played_vienna": "2026-10-30 10:47:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Daft Punk feat. Pharrell Williams",
@@ -415,28 +360,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-30 17:49:24Z",
     "last_played_vienna": "2026-10-30 18:49:24 MEZ",
-    "source": "Shared Library"
-  },
-  {
-    "artist": "Tom Konkle",
-    "title": "Fail Upward For A Change",
-    "type": "Station-Specific",
-    "play_count_total": 24,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-01 08:50:04Z",
-    "last_played_vienna": "2026-11-01 09:50:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Alfa Mist",
-    "title": "Organic Rust",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 28,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-02 04:12:40Z",
-    "last_played_vienna": "2026-11-02 05:12:40 MEZ",
     "source": "Shared Library"
   },
   {
@@ -521,7 +444,7 @@
     "title": "Life Boat.",
     "type": "Station-Specific",
     "play_count_total": 21,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-06 23:32:26Z",
     "last_played_vienna": "2026-11-07 00:32:26 MEZ",
@@ -547,6 +470,83 @@
     "play_count_24h": 0,
     "last_played": "2026-11-07 09:07:56Z",
     "last_played_vienna": "2026-11-07 10:07:56 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "Apocalypse",
+    "type": "Station-Specific",
+    "play_count_total": 118,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-07 10:19:57Z",
+    "last_played_vienna": "2026-11-07 11:19:57 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Miles Davis",
+    "title": "Ahmad's Blues",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-09 05:40:07Z",
+    "last_played_vienna": "2026-11-09 06:40:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Brown Sugar",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-09 09:14:37Z",
+    "last_played_vienna": "2026-11-09 10:14:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bruno Mars",
+    "title": "Uptown Funk",
+    "type": "Station-Specific",
+    "play_count_total": 146,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-11-10 07:33:40Z",
+    "last_played_vienna": "2026-11-10 08:33:40 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Freedom Now",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-10 11:15:40Z",
+    "last_played_vienna": "2026-11-10 12:15:40 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Scooter",
+    "title": "Hyper Hyper",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-10 13:03:40Z",
+    "last_played_vienna": "2026-11-10 14:03:40 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Arctic Monkeys",
+    "title": "Fake Tales Of San Francisco",
+    "type": "Station-Specific",
+    "play_count_total": 30,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-10 20:18:21Z",
+    "last_played_vienna": "2026-11-10 21:18:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
