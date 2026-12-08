@@ -275,17 +275,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Tom Konkle",
-    "title": "Fail Upward For A Change",
-    "type": "Station-Specific",
-    "play_count_total": 19,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-25 21:13:19Z",
-    "last_played_vienna": "2026-09-25 23:13:19 MESZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "The Constellation",
     "title": "Midnight Burger Run (Radio Edit)",
     "type": "Station-Specific",
@@ -429,17 +418,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Bruno Mars",
-    "title": "Gorilla",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 27,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-20 10:22:13Z",
-    "last_played_vienna": "2026-10-20 12:22:13 MESZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Galimatias",
     "title": "Sly",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-11-07 22:01:27Z",
     "last_played_vienna": "2026-11-07 23:01:27 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Zeal & Ardor",
+    "title": "Götterdämmerung",
+    "type": "Station-Specific",
+    "play_count_total": 40,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-11 21:07:43Z",
+    "last_played_vienna": "2026-11-11 22:07:43 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Swan Dive",
+    "title": "You Are My Superstar",
+    "type": "Station-Specific",
+    "play_count_total": 61,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-13 22:35:14Z",
+    "last_played_vienna": "2026-11-13 23:35:14 MEZ",
     "source": "Scraper Logs (OA Play History)"
   }
 ]

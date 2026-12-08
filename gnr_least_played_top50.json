@@ -104,20 +104,9 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-06 23:00:05Z",
     "last_played_vienna": "2026-12-07 00:00:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Phil Collins",
-    "title": "In the Air Tonight (2015 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-07 01:47:36Z",
-    "last_played_vienna": "2026-12-07 02:47:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -126,7 +115,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 01:53:36Z",
     "last_played_vienna": "2026-12-07 02:53:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -137,7 +126,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:32:06Z",
     "last_played_vienna": "2026-12-07 03:32:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -148,7 +137,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:43:36Z",
     "last_played_vienna": "2026-12-07 03:43:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -214,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 01:57:36Z",
     "last_played_vienna": "2026-12-07 02:57:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -225,7 +214,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:02:06Z",
     "last_played_vienna": "2026-12-07 03:02:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -236,7 +225,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:11:05Z",
     "last_played_vienna": "2026-12-07 03:11:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -247,7 +236,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:14:36Z",
     "last_played_vienna": "2026-12-07 03:14:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -258,7 +247,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:20:06Z",
     "last_played_vienna": "2026-12-07 03:20:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -269,7 +258,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:52:36Z",
     "last_played_vienna": "2026-12-07 03:52:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -363,6 +352,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight (2015 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-08 02:41:09Z",
+    "last_played_vienna": "2026-12-08 03:41:09 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "John Coltrane",
     "title": "Equinox",
     "type": "Station-Specific",
@@ -389,7 +389,7 @@
     "title": "Fly",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 5,
+    "play_count_30d": 4,
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:22:05Z",
     "last_played_vienna": "2026-12-06 13:22:05 MEZ",
@@ -423,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:06:36Z",
     "last_played_vienna": "2026-12-07 03:06:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -455,7 +455,7 @@
     "title": "Movie",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 5,
+    "play_count_30d": 4,
     "play_count_24h": 1,
     "last_played": "2026-12-07 05:31:37Z",
     "last_played_vienna": "2026-12-07 06:31:37 MEZ",
@@ -510,7 +510,7 @@
     "title": "Sem Contenção",
     "type": "Station-Specific",
     "play_count_total": 6,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:18:35Z",
     "last_played_vienna": "2026-12-06 13:18:35 MEZ",
@@ -522,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 02:37:36Z",
     "last_played_vienna": "2026-12-07 03:37:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
