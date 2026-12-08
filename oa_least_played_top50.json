@@ -77,17 +77,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "LCD Soundsystem",
-    "title": "All My Friends",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 01:34:38Z",
-    "last_played_vienna": "2026-12-08 02:34:38 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Benetti House Bar",
     "title": "The Constellation",
     "type": "Station-Specific",
@@ -137,9 +126,20 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 08:33:07Z",
     "last_played_vienna": "2026-12-07 09:33:07 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "LCD Soundsystem",
+    "title": "All My Friends",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-08 07:43:41Z",
+    "last_played_vienna": "2026-12-08 08:43:41 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -159,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 07:57:07Z",
     "last_played_vienna": "2026-12-07 08:57:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -291,7 +291,7 @@
     "type": "Shared",
     "play_count_total": 6,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 07:26:36Z",
     "last_played_vienna": "2026-12-07 08:26:36 MEZ",
     "source": "Shared Library"
@@ -302,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 08:21:37Z",
     "last_played_vienna": "2026-12-07 09:21:37 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -368,7 +368,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 10:52:07Z",
     "last_played_vienna": "2026-12-07 11:52:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -467,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 13,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 10:45:07Z",
     "last_played_vienna": "2026-12-07 11:45:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -522,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 15,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 09:14:37Z",
     "last_played_vienna": "2026-12-07 10:14:37 MEZ",
     "source": "Scraper Logs (OA Play History)"
