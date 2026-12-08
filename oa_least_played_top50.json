@@ -214,7 +214,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:55:06Z",
     "last_played_vienna": "2026-12-07 05:55:06 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -236,7 +236,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 20:16:37Z",
     "last_played_vienna": "2026-12-07 21:16:37 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -324,7 +324,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:12:36Z",
     "last_played_vienna": "2026-12-07 05:12:36 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -335,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 11:57:07Z",
     "last_played_vienna": "2026-12-07 12:57:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -379,7 +379,7 @@
     "type": "Station-Specific",
     "play_count_total": 10,
     "play_count_30d": 10,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-08 00:31:08Z",
     "last_played_vienna": "2026-12-08 01:31:08 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -412,20 +412,9 @@
     "type": "Station-Specific",
     "play_count_total": 11,
     "play_count_30d": 6,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-07 22:51:07Z",
     "last_played_vienna": "2026-12-07 23:51:07 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "Metallica",
-    "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 14:25:04Z",
-    "last_played_vienna": "2026-12-06 15:25:04 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -434,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 12,
     "play_count_30d": 11,
-    "play_count_24h": 2,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 06:22:07Z",
     "last_played_vienna": "2026-12-07 07:22:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -481,6 +470,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-07 10:45:07Z",
     "last_played_vienna": "2026-12-07 11:45:07 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-08 05:01:39Z",
+    "last_played_vienna": "2026-12-08 06:01:39 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {

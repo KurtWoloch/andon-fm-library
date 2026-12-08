@@ -5,7 +5,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:48:36Z",
     "last_played_vienna": "2026-12-07 05:48:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -49,7 +49,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:26:36Z",
     "last_played_vienna": "2026-12-07 05:26:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -148,7 +148,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:40:36Z",
     "last_played_vienna": "2026-12-07 05:40:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -191,7 +191,7 @@
     "title": "Quiet",
     "type": "Station-Specific",
     "play_count_total": 4,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-05 11:54:32Z",
     "last_played_vienna": "2026-12-05 12:54:32 MEZ",
@@ -269,7 +269,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 03:46:36Z",
     "last_played_vienna": "2026-12-07 04:46:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -280,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 03:56:06Z",
     "last_played_vienna": "2026-12-07 04:56:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -291,20 +291,9 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:10:36Z",
     "last_played_vienna": "2026-12-07 05:10:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Stevie Wonder",
-    "title": "Superstition (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-07 05:11:37Z",
-    "last_played_vienna": "2026-12-07 06:11:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -313,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 05:46:07Z",
     "last_played_vienna": "2026-12-07 06:46:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -324,7 +313,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 06:56:07Z",
     "last_played_vienna": "2026-12-07 07:56:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -360,17 +349,6 @@
     "play_count_24h": 1,
     "last_played": "2026-12-08 02:41:09Z",
     "last_played_vienna": "2026-12-08 03:41:09 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "John Coltrane",
-    "title": "Equinox",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 06:40:31Z",
-    "last_played_vienna": "2026-12-05 07:40:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -434,7 +412,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 03:20:36Z",
     "last_played_vienna": "2026-12-07 04:20:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -445,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 03:30:06Z",
     "last_played_vienna": "2026-12-07 04:30:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -456,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 05:31:37Z",
     "last_played_vienna": "2026-12-07 06:31:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -467,7 +445,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 06:54:07Z",
     "last_played_vienna": "2026-12-07 07:54:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -478,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 07:05:06Z",
     "last_played_vienna": "2026-12-07 08:05:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -503,6 +481,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-07 08:42:37Z",
     "last_played_vienna": "2026-12-07 09:42:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Stevie Wonder",
+    "title": "Superstition (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-08 05:31:39Z",
+    "last_played_vienna": "2026-12-08 06:31:39 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -533,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 03:15:36Z",
     "last_played_vienna": "2026-12-07 04:15:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -544,9 +533,20 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 04:14:36Z",
     "last_played_vienna": "2026-12-07 05:14:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:07:37Z",
+    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
