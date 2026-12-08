@@ -429,17 +429,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Luis Fonsi",
-    "title": "Despacito",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 16:50:30Z",
-    "last_played_vienna": "2026-11-21 17:50:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "BABYMETAL",
     "title": "Megitsune",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 15:37:34Z",
     "last_played_vienna": "2026-11-30 16:37:34 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Luciano Pavarotti",
+    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:36:46Z",
+    "last_played_vienna": "2026-12-03 16:36:46 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
