@@ -280,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 22:45:38Z",
     "last_played_vienna": "2026-12-07 23:45:38 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -291,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 22:49:08Z",
     "last_played_vienna": "2026-12-07 23:49:08 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -382,17 +382,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "EMF",
-    "title": "Unbelievable",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:23:00Z",
-    "last_played_vienna": "2026-11-21 15:23:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 15:36:46Z",
     "last_played_vienna": "2026-12-03 16:36:46 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "River",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:41:16Z",
+    "last_played_vienna": "2026-12-03 16:41:16 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

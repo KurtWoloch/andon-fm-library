@@ -66,39 +66,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Stevie Wonder",
-    "title": "Superstition (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 17:27:41Z",
-    "last_played_vienna": "2026-12-08 18:27:41 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "Herbie Hancock",
-    "title": "Chameleon",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 17:36:41Z",
-    "last_played_vienna": "2026-12-08 18:36:41 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "The White Stripes",
-    "title": "Seven Nation Army",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 19:31:12Z",
-    "last_played_vienna": "2026-12-08 20:31:12 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Benetti House Bar",
     "title": "The Constellation",
     "type": "Station-Specific",
@@ -173,6 +140,39 @@
     "play_count_24h": 2,
     "last_played": "2026-12-08 20:01:12Z",
     "last_played_vienna": "2026-12-08 21:01:12 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Stevie Wonder",
+    "title": "Superstition (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-08 21:06:11Z",
+    "last_played_vienna": "2026-12-08 22:06:11 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "Chameleon",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-08 21:20:41Z",
+    "last_played_vienna": "2026-12-08 22:20:41 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "The White Stripes",
+    "title": "Seven Nation Army",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-08 21:57:41Z",
+    "last_played_vienna": "2026-12-08 22:57:41 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -269,7 +269,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 20:16:37Z",
     "last_played_vienna": "2026-12-07 21:16:37 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -434,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 11,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-07 22:51:07Z",
     "last_played_vienna": "2026-12-07 23:51:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -533,7 +533,7 @@
     "type": "Station-Specific",
     "play_count_total": 14,
     "play_count_30d": 13,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-08 00:03:38Z",
     "last_played_vienna": "2026-12-08 01:03:38 MEZ",
     "source": "Scraper Logs (OA Play History)"

@@ -528,18 +528,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "The National",
-    "title": "About Today (2021 Remaster)",
-    "type": "Shared",
-    "play_count_total": 331,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 00:03:01Z",
-    "last_played_vienna": "2026-11-22 01:03:01 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Yellow Magic Orchestra",
     "title": "RYDEEN (2018 Bob Ludwig Remastering)",
     "type": "Shared",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-22 05:15:37Z",
     "last_played_vienna": "2026-11-22 06:15:37 MEZ",
+    "file_id": "",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+    "title": "Sweet Dreams (Are Made of This) [2018 Remastered]",
+    "type": "Shared",
+    "play_count_total": 93,
+    "play_count_30d": 10,
+    "play_count_24h": 0,
+    "last_played": "2026-11-22 08:37:39Z",
+    "last_played_vienna": "2026-11-22 09:37:39 MEZ",
     "file_id": "",
     "source": "Shared Library"
   }

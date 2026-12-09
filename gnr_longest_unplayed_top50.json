@@ -279,7 +279,7 @@
     "title": "Fake Tales Of San Francisco",
     "type": "Station-Specific",
     "play_count_total": 30,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-11-10 20:18:21Z",
     "last_played_vienna": "2026-11-10 21:18:21 MEZ",
@@ -352,17 +352,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bill Withers",
-    "title": "Ain't No Sunshine (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 80,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 03:26:57Z",
-    "last_played_vienna": "2026-11-28 04:26:57 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Claude Debussy",
     "title": "Clair de Lune: I",
     "type": "Station-Specific",
@@ -378,7 +367,7 @@
     "title": "Lonely Soul",
     "type": "Station-Specific",
     "play_count_total": 48,
-    "play_count_30d": 23,
+    "play_count_30d": 22,
     "play_count_24h": 0,
     "last_played": "2026-11-28 11:31:58Z",
     "last_played_vienna": "2026-11-28 12:31:58 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 13:51:47Z",
     "last_played_vienna": "2026-12-03 14:51:47 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bobby Caldwell",
+    "title": "What You Won't Do for Love",
+    "type": "Station-Specific",
+    "play_count_total": 15,
+    "play_count_30d": 12,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 14:22:46Z",
+    "last_played_vienna": "2026-12-03 15:22:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
