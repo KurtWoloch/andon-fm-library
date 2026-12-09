@@ -121,28 +121,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "LCD Soundsystem",
-    "title": "All My Friends",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 07:43:41Z",
-    "last_played_vienna": "2026-12-08 08:43:41 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "Silversun Pickups",
-    "title": "Lazy Eye",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-08 20:01:12Z",
-    "last_played_vienna": "2026-12-08 21:01:12 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Stevie Wonder",
     "title": "Superstition (Album Version)",
     "type": "Station-Specific",
@@ -195,6 +173,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 07:57:07Z",
     "last_played_vienna": "2026-12-07 08:57:07 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Silversun Pickups",
+    "title": "Lazy Eye",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-09 08:09:05Z",
+    "last_played_vienna": "2026-12-09 09:09:05 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "LCD Soundsystem",
+    "title": "All My Friends",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-09 08:15:36Z",
+    "last_played_vienna": "2026-12-09 09:15:36 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -319,17 +319,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Wham!",
-    "title": "Last Christmas (Single Version)",
-    "type": "Shared",
-    "play_count_total": 6,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 07:26:36Z",
-    "last_played_vienna": "2026-12-07 08:26:36 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Zara Larsson",
     "title": "Midnight Sun",
     "type": "Station-Specific",
@@ -372,6 +361,17 @@
     "last_played": "2026-12-07 11:57:07Z",
     "last_played_vienna": "2026-12-07 12:57:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas (Single Version)",
+    "type": "Shared",
+    "play_count_total": 7,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-09 06:06:05Z",
+    "last_played_vienna": "2026-12-09 07:06:05 MEZ",
+    "source": "Shared Library"
   },
   {
     "artist": "Bon Jovi",
@@ -511,7 +511,7 @@
     "type": "Station-Specific",
     "play_count_total": 13,
     "play_count_30d": 8,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-08 05:01:39Z",
     "last_played_vienna": "2026-12-08 06:01:39 MEZ",
     "source": "Scraper Logs (OA Play History)"

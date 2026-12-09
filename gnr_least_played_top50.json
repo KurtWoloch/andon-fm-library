@@ -16,7 +16,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-08 07:40:40Z",
     "last_played_vienna": "2026-12-08 08:40:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -411,7 +411,7 @@
     "title": "Let's Spend The Night Together",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-06 13:25:35Z",
     "last_played_vienna": "2026-12-06 14:25:35 MEZ",
@@ -522,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-08 05:31:39Z",
     "last_played_vienna": "2026-12-08 06:31:39 MEZ",
     "source": "Scraper Logs (GNR Play History)"
