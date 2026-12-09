@@ -187,17 +187,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "LCD Soundsystem",
-    "title": "All My Friends",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-09 08:15:36Z",
-    "last_played_vienna": "2026-12-09 09:15:36 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "OneRepublic",
     "title": "All The Right Moves",
     "type": "Station-Specific",
@@ -250,6 +239,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:55:06Z",
     "last_played_vienna": "2026-12-07 05:55:06 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "LCD Soundsystem",
+    "title": "All My Friends",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-09 14:14:37Z",
+    "last_played_vienna": "2026-12-09 15:14:37 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -456,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 12,
     "play_count_30d": 12,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-09 10:16:36Z",
     "last_played_vienna": "2026-12-09 11:16:36 MEZ",
     "source": "Scraper Logs (OA Play History)"
