@@ -275,17 +275,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tycho",
-    "title": "Dive",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 450,
-    "play_count_30d": 44,
-    "play_count_24h": 0,
-    "last_played": "2026-11-20 12:08:52Z",
-    "last_played_vienna": "2026-11-20 13:08:52 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Toto",
     "title": "Hold the Line",
     "type": "Station-Specific",
@@ -312,7 +301,7 @@
     "title": "Lonely Soul",
     "type": "Station-Specific",
     "play_count_total": 48,
-    "play_count_30d": 21,
+    "play_count_30d": 20,
     "play_count_24h": 0,
     "last_played": "2026-11-28 11:31:58Z",
     "last_played_vienna": "2026-11-28 12:31:58 MEZ",
@@ -356,7 +345,7 @@
     "title": "Kyoki",
     "type": "Station-Specific",
     "play_count_total": 66,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-11-30 05:06:03Z",
     "last_played_vienna": "2026-11-30 06:06:03 MEZ",
@@ -411,7 +400,7 @@
     "title": "Breathe",
     "type": "Station-Specific",
     "play_count_total": 86,
-    "play_count_30d": 20,
+    "play_count_30d": 19,
     "play_count_24h": 0,
     "last_played": "2026-12-01 08:43:06Z",
     "last_played_vienna": "2026-12-01 09:43:06 MEZ",
@@ -455,7 +444,7 @@
     "title": "Nucleus",
     "type": "Station-Specific",
     "play_count_total": 103,
-    "play_count_30d": 12,
+    "play_count_30d": 11,
     "play_count_24h": 0,
     "last_played": "2026-12-03 10:12:46Z",
     "last_played_vienna": "2026-12-03 11:12:46 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 00:16:50Z",
     "last_played_vienna": "2026-12-04 01:16:50 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "RAYE",
+    "title": "Nightingale Lane.",
+    "type": "Station-Specific",
+    "play_count_total": 84,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 00:22:50Z",
+    "last_played_vienna": "2026-12-04 01:22:50 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
