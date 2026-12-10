@@ -99,17 +99,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sade",
-    "title": "By Your Side (Remastered Version)",
-    "type": "Station-Specific",
-    "play_count_total": 72,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-29 09:23:23Z",
-    "last_played_vienna": "2026-10-29 10:23:23 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Daft Punk feat. Pharrell Williams",
     "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
     "type": "Station-Specific",
@@ -422,7 +411,7 @@
     "title": "November Rain",
     "type": "Station-Specific",
     "play_count_total": 32,
-    "play_count_30d": 28,
+    "play_count_30d": 27,
     "play_count_24h": 0,
     "last_played": "2026-12-03 08:43:15Z",
     "last_played_vienna": "2026-12-03 09:43:15 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 02:29:23Z",
     "last_played_vienna": "2026-12-04 03:29:23 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Shaé Universe",
+    "title": "Journey To The Sun (feat. Ariel J.)",
+    "type": "Station-Specific",
+    "play_count_total": 200,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 02:53:23Z",
+    "last_played_vienna": "2026-12-04 03:53:23 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
