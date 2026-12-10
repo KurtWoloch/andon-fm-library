@@ -143,17 +143,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Sophie Hunger",
-    "title": "Supermoon",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 08:10:27Z",
-    "last_played_vienna": "2026-11-28 09:10:27 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Ike & Tina Turner",
     "title": "Proud Mary",
     "type": "Station-Specific",
@@ -286,17 +275,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "",
-    "title": "- Unknown",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-10 09:21:15Z",
-    "last_played_vienna": "2026-12-10 10:21:15 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -367,7 +345,7 @@
     "title": "Crazy Bitch",
     "type": "Station-Specific",
     "play_count_total": 2,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-10 18:31:10Z",
     "last_played_vienna": "2026-11-10 19:31:10 MEZ",
@@ -517,17 +495,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Herbie Hancock",
-    "title": "River",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 15:41:16Z",
-    "last_played_vienna": "2026-12-03 16:41:16 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Vitamin String Quartet",
     "title": "Kiss From a Rose",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 10:10:01Z",
     "last_played_vienna": "2026-12-05 11:10:01 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Jeff Buckley",
+    "title": "Lilac Wine",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 11:33:31Z",
+    "last_played_vienna": "2026-12-05 12:33:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Squirrel Nut Zippers",
+    "title": "Hell",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 12:48:31Z",
+    "last_played_vienna": "2026-12-05 13:48:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Guns N' Roses",
+    "title": "November Rain",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 14:11:32Z",
+    "last_played_vienna": "2026-12-05 15:11:32 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
