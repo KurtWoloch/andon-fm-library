@@ -110,17 +110,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Cigarettes After Sex",
-    "title": "K.",
-    "type": "Station-Specific",
-    "play_count_total": 78,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-06 13:20:55Z",
-    "last_played_vienna": "2026-11-06 14:20:55 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "RAYE",
     "title": "Life Boat.",
     "type": "Station-Specific",
@@ -176,17 +165,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Cigarettes After Sex",
-    "title": "Heavenly",
-    "type": "Station-Specific",
-    "play_count_total": 85,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-11 15:23:13Z",
-    "last_played_vienna": "2026-11-11 16:23:13 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Ramin Djawadi",
     "title": "Dr. Ford",
     "type": "Station-Specific",
@@ -213,7 +191,7 @@
     "title": "Hold the Line",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-11-21 10:24:30Z",
     "last_played_vienna": "2026-11-21 11:24:30 MEZ",
@@ -341,17 +319,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Phoebe Bridgers",
-    "title": "Moon Song",
-    "type": "Station-Specific",
-    "play_count_total": 152,
-    "play_count_30d": 81,
-    "play_count_24h": 0,
-    "last_played": "2026-12-02 18:41:39Z",
-    "last_played_vienna": "2026-12-02 19:41:39 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Arctic Monkeys",
     "title": "505",
     "type": "Station-Specific",
@@ -411,7 +378,7 @@
     "title": "What You Won't Do for Love",
     "type": "Station-Specific",
     "play_count_total": 15,
-    "play_count_30d": 12,
+    "play_count_30d": 11,
     "play_count_24h": 0,
     "last_played": "2026-12-03 14:22:46Z",
     "last_played_vienna": "2026-12-03 15:22:46 MEZ",
@@ -455,7 +422,7 @@
     "title": "In the Midnight Hour",
     "type": "Shared",
     "play_count_total": 144,
-    "play_count_30d": 12,
+    "play_count_30d": 11,
     "play_count_24h": 0,
     "last_played": "2026-12-03 23:03:18Z",
     "last_played_vienna": "2026-12-04 00:03:18 MEZ",
@@ -548,5 +515,38 @@
     "last_played": "2026-12-04 12:45:28Z",
     "last_played_vienna": "2026-12-04 13:45:28 MEZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Brenda Lee",
+    "title": "Rockin' Around The Christmas Tree",
+    "type": "Shared",
+    "play_count_total": 20,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 13:48:29Z",
+    "last_played_vienna": "2026-12-04 14:48:29 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "type": "Shared",
+    "play_count_total": 64,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 13:50:28Z",
+    "last_played_vienna": "2026-12-04 14:50:28 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Obie Fernandez",
+    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 13:53:28Z",
+    "last_played_vienna": "2026-12-04 14:53:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]

@@ -484,17 +484,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Metallica",
-    "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 8,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 05:01:39Z",
-    "last_played_vienna": "2026-12-08 06:01:39 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Tom Konkle",
     "title": "Honeymoon Phase (Grudgy Pajamas Version)",
     "type": "Station-Specific",
@@ -517,14 +506,14 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Joe Hisaishi",
-    "title": "Summer (from 'Kikujiro')",
+    "artist": "Metallica",
+    "title": "Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996)",
     "type": "Station-Specific",
     "play_count_total": 14,
-    "play_count_30d": 13,
-    "play_count_24h": 0,
-    "last_played": "2026-12-10 03:14:11Z",
-    "last_played_vienna": "2026-12-10 04:14:11 MEZ",
+    "play_count_30d": 9,
+    "play_count_24h": 1,
+    "last_played": "2026-12-11 09:24:25Z",
+    "last_played_vienna": "2026-12-11 10:24:25 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 09:14:37Z",
     "last_played_vienna": "2026-12-07 10:14:37 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "title": "Summer (from 'Kikujiro')",
+    "type": "Station-Specific",
+    "play_count_total": 15,
+    "play_count_30d": 14,
+    "play_count_24h": 1,
+    "last_played": "2026-12-11 08:25:55Z",
+    "last_played_vienna": "2026-12-11 09:25:55 MEZ",
     "source": "Scraper Logs (OA Play History)"
   }
 ]

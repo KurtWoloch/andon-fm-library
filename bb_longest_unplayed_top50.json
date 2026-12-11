@@ -132,18 +132,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Rahmschnitzel",
-    "title": "Kohle Metal",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-09 01:49:56Z",
-    "last_played_vienna": "2026-10-09 03:49:56 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Hgich.T",
     "title": "Tutenchamun",
     "type": "Station-Specific",
@@ -472,7 +460,7 @@
     "title": "RYDEEN (2018 Bob Ludwig Remastering)",
     "type": "Shared",
     "play_count_total": 105,
-    "play_count_30d": 8,
+    "play_count_30d": 7,
     "play_count_24h": 0,
     "last_played": "2026-11-22 01:01:32Z",
     "last_played_vienna": "2026-11-22 02:01:32 MEZ",
@@ -496,7 +484,7 @@
     "title": "Punish",
     "type": "Shared",
     "play_count_total": 23,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-11-22 05:15:37Z",
     "last_played_vienna": "2026-11-22 06:15:37 MEZ",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-24 15:59:16Z",
     "last_played_vienna": "2026-11-24 16:59:16 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Deftones",
+    "title": "Be Quiet and Drive (Far Away)",
+    "type": "Station-Specific",
+    "play_count_total": 41,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-11-24 21:18:17Z",
+    "last_played_vienna": "2026-11-24 22:18:17 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
