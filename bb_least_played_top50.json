@@ -144,18 +144,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Pat Benatar",
-    "title": "Love Is A Battlefield",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-10 03:49:42Z",
-    "last_played_vienna": "2026-12-10 04:49:42 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "K.I.Z",
     "title": "Ich bin Adolf Hitler",
     "type": "Station-Specific",
@@ -288,14 +276,14 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Iggy Pop",
-    "title": "Lust For Life",
+    "artist": "Pat Benatar",
+    "title": "Love Is A Battlefield",
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 01:28:38Z",
-    "last_played_vienna": "2026-12-08 02:28:38 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-11 18:14:56Z",
+    "last_played_vienna": "2026-12-11 19:14:56 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -420,18 +408,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Aerosmith",
-    "title": "Uncle Salty",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 18:32:04Z",
-    "last_played_vienna": "2026-12-05 19:32:04 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Bing Crosby",
     "title": "White Christmas",
     "type": "Shared",
@@ -476,6 +452,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-11 08:46:25Z",
     "last_played_vienna": "2026-12-11 09:46:25 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Iggy Pop",
+    "title": "Lust For Life",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-11 19:16:56Z",
+    "last_played_vienna": "2026-12-11 20:16:56 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 18:47:03Z",
     "last_played_vienna": "2026-12-05 19:47:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Cheryl Lynn",
+    "title": "Got to Be Real (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-09 15:03:07Z",
+    "last_played_vienna": "2026-12-09 16:03:07 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
