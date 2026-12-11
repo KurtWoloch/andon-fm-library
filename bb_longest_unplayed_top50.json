@@ -484,24 +484,12 @@
     "title": "Piano Sonata No. 14 in C-Sharp Minor, Op. 27, No. 2, \"Moonlight\" - I. Adagio sostenuto",
     "type": "Shared",
     "play_count_total": 23,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-11-22 05:01:37Z",
     "last_played_vienna": "2026-11-22 06:01:37 MEZ",
     "file_id": "",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Celtic Siren Noreen",
-    "title": "Penelope's Song The Odyssey",
-    "type": "Station-Specific",
-    "play_count_total": 25,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 05:07:37Z",
-    "last_played_vienna": "2026-11-22 06:07:37 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
   },
   {
     "artist": "Ethel Cain",
@@ -580,7 +568,7 @@
     "title": "Sakura",
     "type": "Station-Specific",
     "play_count_total": 24,
-    "play_count_30d": 9,
+    "play_count_30d": 8,
     "play_count_24h": 0,
     "last_played": "2026-11-24 15:41:16Z",
     "last_played_vienna": "2026-11-24 16:41:16 MEZ",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-24 15:47:47Z",
     "last_played_vienna": "2026-11-24 16:47:47 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daniel K Universe",
+    "title": "Isolation",
+    "type": "Station-Specific",
+    "play_count_total": 148,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-11-24 15:59:16Z",
+    "last_played_vienna": "2026-11-24 16:59:16 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
