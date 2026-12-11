@@ -203,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-10 14:44:15Z",
     "last_played_vienna": "2026-12-10 15:44:15 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -236,20 +236,9 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-10 14:35:15Z",
     "last_played_vienna": "2026-12-10 15:35:15 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "Stevie Wonder",
-    "title": "Superstition (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 1,
-    "last_played": "2026-12-10 19:01:46Z",
-    "last_played_vienna": "2026-12-10 20:01:46 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -319,6 +308,17 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
+    "artist": "Stevie Wonder",
+    "title": "Superstition (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 2,
+    "last_played": "2026-12-11 12:04:55Z",
+    "last_played_vienna": "2026-12-11 13:04:55 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
     "artist": "Tom Konkle",
     "title": "Capital of Gold and Glass",
     "type": "Station-Specific",
@@ -346,7 +346,7 @@
     "type": "Shared",
     "play_count_total": 8,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-10 12:54:15Z",
     "last_played_vienna": "2026-12-10 13:54:15 MEZ",
     "source": "Shared Library"
