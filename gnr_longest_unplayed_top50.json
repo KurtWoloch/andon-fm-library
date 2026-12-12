@@ -77,17 +77,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Daft Punk feat. Pharrell Williams",
-    "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
-    "type": "Station-Specific",
-    "play_count_total": 75,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-30 09:53:53Z",
-    "last_played_vienna": "2026-10-30 10:53:53 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Herbie Hancock",
     "title": "Chameleon",
     "type": "Station-Specific",
@@ -143,17 +132,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Arctic Monkeys",
-    "title": "Fake Tales Of San Francisco",
-    "type": "Station-Specific",
-    "play_count_total": 30,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-10 20:18:21Z",
-    "last_played_vienna": "2026-11-10 21:18:21 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Cigarettes After Sex",
     "title": "Nothing's Gonna Hurt You Baby",
     "type": "Station-Specific",
@@ -195,17 +173,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 10:24:30Z",
     "last_played_vienna": "2026-11-21 11:24:30 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Claude Debussy",
-    "title": "Clair de Lune: I",
-    "type": "Station-Specific",
-    "play_count_total": 19,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 09:41:58Z",
-    "last_played_vienna": "2026-11-28 10:41:58 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -316,17 +283,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-01 08:43:06Z",
     "last_played_vienna": "2026-12-01 09:43:06 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Arctic Monkeys",
-    "title": "505",
-    "type": "Station-Specific",
-    "play_count_total": 40,
-    "play_count_30d": 12,
-    "play_count_24h": 0,
-    "last_played": "2026-12-02 20:22:40Z",
-    "last_played_vienna": "2026-12-02 21:22:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +503,50 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 13:53:28Z",
     "last_played_vienna": "2026-12-04 14:53:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Lehrer",
+    "title": "Poisoning Pigeons in the Park",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 14:04:28Z",
+    "last_played_vienna": "2026-12-04 15:04:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "RAYE",
+    "title": "WHERE IS MY HUSBAND!",
+    "type": "Station-Specific",
+    "play_count_total": 20,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 16:31:28Z",
+    "last_played_vienna": "2026-12-04 17:31:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Vanessa-mae",
+    "title": "Storm",
+    "type": "Station-Specific",
+    "play_count_total": 25,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 20:50:29Z",
+    "last_played_vienna": "2026-12-04 21:50:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Vanessa-mae",
+    "title": "Toccata and Fugue in D Minor",
+    "type": "Station-Specific",
+    "play_count_total": 32,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 20:53:59Z",
+    "last_played_vienna": "2026-12-04 21:53:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

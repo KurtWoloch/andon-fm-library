@@ -308,17 +308,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Herbie Hancock",
-    "title": "Chameleon",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 1,
-    "last_played": "2026-12-11 16:15:55Z",
-    "last_played_vienna": "2026-12-11 17:15:55 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "LCD Soundsystem",
     "title": "All My Friends",
     "type": "Station-Specific",
@@ -335,9 +324,20 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-12 00:08:22Z",
     "last_played_vienna": "2026-12-12 01:08:22 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "Chameleon",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 2,
+    "last_played": "2026-12-12 11:09:27Z",
+    "last_played_vienna": "2026-12-12 12:09:27 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -499,7 +499,7 @@
     "title": "If I Was",
     "type": "Station-Specific",
     "play_count_total": 14,
-    "play_count_30d": 13,
+    "play_count_30d": 12,
     "play_count_24h": 0,
     "last_played": "2026-12-08 00:03:38Z",
     "last_played_vienna": "2026-12-08 01:03:38 MEZ",
@@ -511,7 +511,7 @@
     "type": "Station-Specific",
     "play_count_total": 14,
     "play_count_30d": 9,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-11 09:24:25Z",
     "last_played_vienna": "2026-12-11 10:24:25 MEZ",
     "source": "Scraper Logs (OA Play History)"
