@@ -264,17 +264,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Ramin Djawadi",
-    "title": "Paint It, Black",
-    "type": "Station-Specific",
-    "play_count_total": 29,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-01 08:37:07Z",
-    "last_played_vienna": "2026-12-01 09:37:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Alfa Mist, Kaya Thomas-Dyke",
     "title": "Breathe",
     "type": "Station-Specific",
@@ -367,7 +356,7 @@
     "title": "The Ruby and The Pearl",
     "type": "Station-Specific",
     "play_count_total": 46,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-12-03 17:48:48Z",
     "last_played_vienna": "2026-12-03 18:48:48 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 20:53:59Z",
     "last_played_vienna": "2026-12-04 21:53:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Vanessa-mae",
+    "title": "Bach Street Prelude",
+    "type": "Station-Specific",
+    "play_count_total": 33,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 21:01:59Z",
+    "last_played_vienna": "2026-12-04 22:01:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
