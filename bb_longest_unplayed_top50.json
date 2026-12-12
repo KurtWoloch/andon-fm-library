@@ -264,18 +264,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "David Eisley",
-    "title": "Sweet Victory",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-19 16:11:35Z",
-    "last_played_vienna": "2026-10-19 18:11:35 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Die vier Belcantos",
     "title": "Gib acht auf dein Herz, Margarete",
     "type": "Station-Specific",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-11-25 05:01:47Z",
     "last_played_vienna": "2026-11-25 06:01:47 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Alien Ant Farm",
+    "title": "Smooth Criminal",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-25 07:12:17Z",
+    "last_played_vienna": "2026-11-25 08:12:17 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

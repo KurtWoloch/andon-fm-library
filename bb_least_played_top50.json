@@ -36,18 +36,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Bershy",
-    "title": "Radio",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 03:54:39Z",
-    "last_played_vienna": "2026-12-08 04:54:39 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -140,6 +128,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-08 20:37:46Z",
     "last_played_vienna": "2026-12-08 21:37:46 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Bershy",
+    "title": "Radio",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:43:26Z",
+    "last_played_vienna": "2026-12-12 09:43:26 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -324,18 +324,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "David Eisley",
-    "title": "Sweet Victory",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-19 16:11:35Z",
-    "last_played_vienna": "2026-10-19 18:11:35 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Ulrich Schnauss",
     "title": "I Take Comfort in Your Ignorance (2019 Version)",
     "type": "Station-Specific",
@@ -401,7 +389,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-11 08:43:55Z",
     "last_played_vienna": "2026-12-11 09:43:55 MEZ",
     "file_id": "",
@@ -413,7 +401,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-11 08:46:25Z",
     "last_played_vienna": "2026-12-11 09:46:25 MEZ",
     "file_id": "",
@@ -504,18 +492,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Ruffiction",
-    "title": "Wenn ich will (I’m DMA Remix)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-25 14:50:18Z",
-    "last_played_vienna": "2026-11-25 15:50:18 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Die Lochis",
     "title": "Durchgehend Online",
     "type": "Station-Specific",
@@ -598,5 +574,29 @@
     "last_played_vienna": "2026-12-11 11:58:26 MEZ",
     "file_id": "",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "Uncle Salty",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-11 17:53:09Z",
+    "last_played_vienna": "2026-12-11 18:53:09 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "David Eisley",
+    "title": "Sweet Victory",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 05:48:23Z",
+    "last_played_vienna": "2026-12-12 06:48:23 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
   }
 ]

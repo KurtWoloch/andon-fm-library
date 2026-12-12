@@ -121,17 +121,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Santana",
-    "title": "Oye Como Va",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 01:53:36Z",
-    "last_played_vienna": "2026-12-07 02:53:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Queen",
     "title": "Radio Ga Ga",
     "type": "Station-Specific",
@@ -206,50 +195,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 11:54:32Z",
     "last_played_vienna": "2026-12-05 12:54:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Sharon Van Etten",
-    "title": "Seventeen",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 01:57:36Z",
-    "last_played_vienna": "2026-12-07 02:57:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Daughter",
-    "title": "Youth",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 02:02:06Z",
-    "last_played_vienna": "2026-12-07 03:02:06 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rhye",
-    "title": "Open",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 02:11:05Z",
-    "last_played_vienna": "2026-12-07 03:11:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Mazzy Star",
-    "title": "Fade Into You",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 02:14:36Z",
-    "last_played_vienna": "2026-12-07 03:14:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -352,14 +297,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Phil Collins",
-    "title": "In the Air Tonight (2015 Remaster)",
+    "artist": "Santana",
+    "title": "Oye Como Va",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 02:41:09Z",
-    "last_played_vienna": "2026-12-08 03:41:09 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 09:06:57Z",
+    "last_played_vienna": "2026-12-12 10:06:57 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -495,14 +440,58 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Neuro-sama",
-    "title": "NEVER",
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight (2015 Remaster)",
     "type": "Station-Specific",
     "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-11 04:23:53Z",
-    "last_played_vienna": "2026-12-11 05:23:53 MEZ",
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:41:56Z",
+    "last_played_vienna": "2026-12-12 09:41:56 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rhye",
+    "title": "Open",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:45:26Z",
+    "last_played_vienna": "2026-12-12 09:45:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:48:56Z",
+    "last_played_vienna": "2026-12-12 09:48:56 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:53:26Z",
+    "last_played_vienna": "2026-12-12 09:53:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Mazzy Star",
+    "title": "Fade Into You",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-12 08:57:56Z",
+    "last_played_vienna": "2026-12-12 09:57:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:14:36Z",
     "last_played_vienna": "2026-12-07 05:14:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:07:37Z",
+    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
