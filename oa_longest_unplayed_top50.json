@@ -506,17 +506,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Zeal & Ardor",
-    "title": "Götterdämmerung",
-    "type": "Station-Specific",
-    "play_count_total": 40,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-11 21:07:43Z",
-    "last_played_vienna": "2026-11-11 22:07:43 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Swan Dive",
     "title": "You Are My Superstar",
     "type": "Station-Specific",
@@ -543,10 +532,21 @@
     "title": "People Suck [Explicit]",
     "type": "Shared",
     "play_count_total": 47,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-11-17 07:26:24Z",
     "last_played_vienna": "2026-11-17 08:26:24 MEZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "Powerwolf",
+    "title": "Army of the Night",
+    "type": "Station-Specific",
+    "play_count_total": 110,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-11-17 10:49:54Z",
+    "last_played_vienna": "2026-11-17 11:49:54 MEZ",
+    "source": "Scraper Logs (OA Play History)"
   }
 ]
