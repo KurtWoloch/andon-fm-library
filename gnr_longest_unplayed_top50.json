@@ -275,17 +275,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Giles Holland",
-    "title": "Largo (Winter - The Four Seasons Op 8 No 4)",
-    "type": "Station-Specific",
-    "play_count_total": 14,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 21:31:00Z",
-    "last_played_vienna": "2026-12-04 22:31:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Vladimir Ashkenazy",
     "title": "Ravel: Pavane pour une infante défunte, M. 19",
     "type": "Station-Specific",
@@ -301,7 +290,7 @@
     "title": "Autumn Leaves",
     "type": "Station-Specific",
     "play_count_total": 187,
-    "play_count_30d": 79,
+    "play_count_30d": 78,
     "play_count_24h": 0,
     "last_played": "2026-12-05 06:21:31Z",
     "last_played_vienna": "2026-12-05 07:21:31 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:22:05Z",
     "last_played_vienna": "2026-12-06 13:22:05 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "THE GOO GOO DOLLS",
+    "title": "Iris",
+    "type": "Station-Specific",
+    "play_count_total": 23,
+    "play_count_30d": 20,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 12:26:05Z",
+    "last_played_vienna": "2026-12-06 13:26:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

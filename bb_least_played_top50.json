@@ -96,18 +96,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Bachman-Turner Overdrive",
-    "title": "You Ain't Seen Nothing Yet",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 20:37:46Z",
-    "last_played_vienna": "2026-12-08 21:37:46 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Bershy",
     "title": "Radio",
     "type": "Station-Specific",
@@ -209,9 +197,21 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-12 19:08:00Z",
     "last_played_vienna": "2026-12-12 20:08:00 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Bachman-Turner Overdrive",
+    "title": "You Ain't Seen Nothing Yet",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-13 15:49:37Z",
+    "last_played_vienna": "2026-12-13 16:49:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -492,18 +492,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Aerosmith",
-    "title": "Adam's Apple",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 10:17:31Z",
-    "last_played_vienna": "2026-12-05 11:17:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Megadeth",
     "title": "Tipping Point",
     "type": "Shared",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-10-05 13:45:42Z",
     "last_played_vienna": "2026-10-05 15:45:42 MESZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Solistenvereinigung des Deutschlandsenders",
+    "title": "Auferstanden aus Ruinen (Die Deutsche Nationalhymne der DDR)",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-10 05:29:02Z",
+    "last_played_vienna": "2026-10-10 07:29:02 MESZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
