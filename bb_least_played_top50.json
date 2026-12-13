@@ -156,18 +156,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Sido",
-    "title": "Weihnachtssong",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 22:15:05Z",
-    "last_played_vienna": "2026-11-29 23:15:05 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "The Motors",
     "title": "Airport",
     "type": "Station-Specific",
@@ -348,18 +336,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Bing Crosby",
-    "title": "White Christmas",
-    "type": "Shared",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-10 03:18:12Z",
-    "last_played_vienna": "2026-12-10 04:18:12 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Rahmschnitzel",
     "title": "Kohle Metal",
     "type": "Station-Specific",
@@ -425,7 +401,7 @@
     "type": "Shared",
     "play_count_total": 4,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-12 03:52:53Z",
     "last_played_vienna": "2026-12-12 04:52:53 MEZ",
     "file_id": "",
@@ -440,6 +416,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-12 11:42:58Z",
     "last_played_vienna": "2026-12-12 12:42:58 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Sido",
+    "title": "Weihnachtssong",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-13 03:15:04Z",
+    "last_played_vienna": "2026-12-13 04:15:04 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -528,18 +516,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Mariah Carey",
-    "title": "All I Want for Christmas Is You",
-    "type": "Shared",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 18:17:03Z",
-    "last_played_vienna": "2026-12-05 19:17:03 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Romuvos",
     "title": "Romuvan Dainas",
     "type": "Station-Specific",
@@ -581,7 +557,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-12 05:48:23Z",
     "last_played_vienna": "2026-12-12 06:48:23 MEZ",
     "file_id": "",
@@ -596,6 +572,30 @@
     "play_count_24h": 1,
     "last_played": "2026-12-12 23:46:31Z",
     "last_played_vienna": "2026-12-13 00:46:31 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "type": "Shared",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-13 05:52:06Z",
+    "last_played_vienna": "2026-12-13 06:52:06 MEZ",
+    "file_id": "",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Hans Tanz",
+    "title": "Sie menstruiert",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-05 13:45:42Z",
+    "last_played_vienna": "2026-10-05 15:45:42 MESZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
