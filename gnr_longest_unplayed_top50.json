@@ -66,28 +66,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "RAYE",
-    "title": "Life Boat.",
-    "type": "Station-Specific",
-    "play_count_total": 21,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-06 23:32:26Z",
-    "last_played_vienna": "2026-11-07 00:32:26 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "David Garrett",
-    "title": "Smells Like Teen Spirit",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-07 09:07:56Z",
-    "last_played_vienna": "2026-11-07 10:07:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "Ahmad's Blues",
     "type": "Station-Specific",
@@ -202,7 +180,7 @@
     "title": "The Ruby and The Pearl",
     "type": "Station-Specific",
     "play_count_total": 46,
-    "play_count_30d": 5,
+    "play_count_30d": 4,
     "play_count_24h": 0,
     "last_played": "2026-12-03 17:48:48Z",
     "last_played_vienna": "2026-12-03 18:48:48 MEZ",
@@ -218,28 +196,6 @@
     "last_played": "2026-12-03 23:03:18Z",
     "last_played_vienna": "2026-12-04 00:03:18 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "David Garrett",
-    "title": "Bitter Sweet Symphony",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 00:16:50Z",
-    "last_played_vienna": "2026-12-04 01:16:50 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "RAYE",
-    "title": "Nightingale Lane.",
-    "type": "Station-Specific",
-    "play_count_total": 84,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 00:22:50Z",
-    "last_played_vienna": "2026-12-04 01:22:50 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Neuro-sama",
@@ -330,50 +286,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "RAYE",
-    "title": "WHERE IS MY HUSBAND!",
-    "type": "Station-Specific",
-    "play_count_total": 20,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 16:31:28Z",
-    "last_played_vienna": "2026-12-04 17:31:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Vanessa-mae",
-    "title": "Storm",
-    "type": "Station-Specific",
-    "play_count_total": 25,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 20:50:29Z",
-    "last_played_vienna": "2026-12-04 21:50:29 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Vanessa-mae",
-    "title": "Toccata and Fugue in D Minor",
-    "type": "Station-Specific",
-    "play_count_total": 32,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 20:53:59Z",
-    "last_played_vienna": "2026-12-04 21:53:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Vanessa-mae",
-    "title": "Bach Street Prelude",
-    "type": "Station-Specific",
-    "play_count_total": 33,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 21:01:59Z",
-    "last_played_vienna": "2026-12-04 22:01:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Giles Holland",
     "title": "Largo (Winter - The Four Seasons Op 8 No 4)",
     "type": "Station-Specific",
@@ -415,28 +327,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 06:33:01Z",
     "last_played_vienna": "2026-12-05 07:33:01 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Lemon Jelly",
-    "title": "Ramblin' Man",
-    "type": "Station-Specific",
-    "play_count_total": 68,
-    "play_count_30d": 11,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 09:29:02Z",
-    "last_played_vienna": "2026-12-05 10:29:02 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ashra",
-    "title": "Sunrain",
-    "type": "Station-Specific",
-    "play_count_total": 114,
-    "play_count_30d": 40,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 10:05:01Z",
-    "last_played_vienna": "2026-12-05 11:05:01 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -548,5 +438,115 @@
     "last_played": "2026-12-05 19:33:33Z",
     "last_played_vienna": "2026-12-05 20:33:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sade",
+    "title": "Cherish the Day (Remastered Version)",
+    "type": "Station-Specific",
+    "play_count_total": 136,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 19:38:32Z",
+    "last_played_vienna": "2026-12-05 20:38:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Yussef Kamaal",
+    "title": "Strings of Light",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 76,
+    "play_count_30d": 13,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 19:45:02Z",
+    "last_played_vienna": "2026-12-05 20:45:02 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "Sweet",
+    "type": "Station-Specific",
+    "play_count_total": 14,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 22:35:02Z",
+    "last_played_vienna": "2026-12-05 23:35:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Welcome to the Machine",
+    "type": "Station-Specific",
+    "play_count_total": 43,
+    "play_count_30d": 29,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 23:16:32Z",
+    "last_played_vienna": "2026-12-06 00:16:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Lynyrd Skynyrd",
+    "title": "Free Bird",
+    "type": "Station-Specific",
+    "play_count_total": 99,
+    "play_count_30d": 72,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 23:52:03Z",
+    "last_played_vienna": "2026-12-06 00:52:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Derek & The Dominos",
+    "title": "Layla",
+    "type": "Station-Specific",
+    "play_count_total": 86,
+    "play_count_30d": 41,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 01:00:33Z",
+    "last_played_vienna": "2026-12-06 02:00:33 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Four Tet",
+    "title": "Lush",
+    "type": "Station-Specific",
+    "play_count_total": 138,
+    "play_count_30d": 42,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 02:51:03Z",
+    "last_played_vienna": "2026-12-06 03:51:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Floating Points",
+    "title": "LesAlpx",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 250,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 08:57:34Z",
+    "last_played_vienna": "2026-12-06 09:57:34 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "White Winter Hymnal",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 28,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 09:02:04Z",
+    "last_played_vienna": "2026-12-06 10:02:04 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Bruno Mars",
+    "title": "Gorilla",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 28,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 09:11:34Z",
+    "last_played_vienna": "2026-12-06 10:11:34 MEZ",
+    "source": "Shared Library"
   }
 ]

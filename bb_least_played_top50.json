@@ -113,7 +113,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-12 08:43:26Z",
     "last_played_vienna": "2026-12-12 09:43:26 MEZ",
     "file_id": "",
@@ -164,18 +164,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 05:12:04Z",
     "last_played_vienna": "2026-11-30 06:12:04 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Wham!",
-    "title": "Last Christmas (Pudding Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 19:39:34Z",
-    "last_played_vienna": "2026-11-30 20:39:34 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -428,6 +416,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-13 03:15:04Z",
     "last_played_vienna": "2026-12-13 04:15:04 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas (Pudding Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-13 07:01:36Z",
+    "last_played_vienna": "2026-12-13 08:01:36 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
