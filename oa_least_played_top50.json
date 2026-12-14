@@ -357,7 +357,7 @@
     "type": "Shared",
     "play_count_total": 10,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-13 13:21:36Z",
     "last_played_vienna": "2026-12-13 14:21:36 MEZ",
     "source": "Shared Library"
@@ -396,17 +396,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Herbie Hancock",
-    "title": "Chameleon",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 11,
-    "play_count_24h": 2,
-    "last_played": "2026-12-13 19:36:07Z",
-    "last_played_vienna": "2026-12-13 20:36:07 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Stevie Wonder",
     "title": "Superstition (Album Version)",
     "type": "Station-Specific",
@@ -426,6 +415,17 @@
     "play_count_24h": 2,
     "last_played": "2026-12-14 03:27:41Z",
     "last_played_vienna": "2026-12-14 04:27:41 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "Chameleon",
+    "type": "Station-Specific",
+    "play_count_total": 12,
+    "play_count_30d": 12,
+    "play_count_24h": 2,
+    "last_played": "2026-12-14 12:02:15Z",
+    "last_played_vienna": "2026-12-14 13:02:15 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
