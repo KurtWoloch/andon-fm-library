@@ -1,16 +1,5 @@
 [
   {
-    "artist": "Ramin Djawadi",
-    "title": "Heart-Shaped Box (Piano)",
-    "type": "Station-Specific",
-    "play_count_total": 33,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-09-16 04:28:34Z",
-    "last_played_vienna": "2026-09-16 06:28:34 MESZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Cigarettes After Sex",
     "title": "Young & Dumb",
     "type": "Station-Specific",
@@ -85,17 +74,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-11 01:21:41Z",
     "last_played_vienna": "2026-11-11 02:21:41 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ramin Djawadi",
-    "title": "Dr. Ford",
-    "type": "Station-Specific",
-    "play_count_total": 40,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-14 04:10:16Z",
-    "last_played_vienna": "2026-11-14 05:10:16 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -290,7 +268,7 @@
     "title": "Autumn Leaves",
     "type": "Station-Specific",
     "play_count_total": 187,
-    "play_count_30d": 78,
+    "play_count_30d": 77,
     "play_count_24h": 0,
     "last_played": "2026-12-05 06:21:31Z",
     "last_played_vienna": "2026-12-05 07:21:31 MEZ",
@@ -305,17 +283,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 06:33:01Z",
     "last_played_vienna": "2026-12-05 07:33:01 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ramin Djawadi",
-    "title": "Sweetwater",
-    "type": "Station-Specific",
-    "play_count_total": 26,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 10:12:31Z",
-    "last_played_vienna": "2026-12-05 11:12:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -389,7 +356,7 @@
     "title": "All Blues",
     "type": "Station-Specific",
     "play_count_total": 182,
-    "play_count_30d": 60,
+    "play_count_30d": 59,
     "play_count_24h": 0,
     "last_played": "2026-12-05 19:05:02Z",
     "last_played_vienna": "2026-12-05 20:05:02 MEZ",
@@ -466,7 +433,7 @@
     "title": "Layla",
     "type": "Station-Specific",
     "play_count_total": 86,
-    "play_count_30d": 41,
+    "play_count_30d": 40,
     "play_count_24h": 0,
     "last_played": "2026-12-06 01:00:33Z",
     "last_played_vienna": "2026-12-06 02:00:33 MEZ",
@@ -492,17 +459,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-06 09:02:04Z",
     "last_played_vienna": "2026-12-06 10:02:04 MEZ",
-    "source": "Shared Library"
-  },
-  {
-    "artist": "Bruno Mars",
-    "title": "Gorilla",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 28,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 09:11:34Z",
-    "last_played_vienna": "2026-12-06 10:11:34 MEZ",
     "source": "Shared Library"
   },
   {
@@ -543,10 +499,54 @@
     "title": "Iris",
     "type": "Station-Specific",
     "play_count_total": 23,
-    "play_count_30d": 20,
+    "play_count_30d": 19,
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:26:05Z",
     "last_played_vienna": "2026-12-06 13:26:05 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tricky",
+    "title": "Aftermath",
+    "type": "Station-Specific",
+    "play_count_total": 41,
+    "play_count_30d": 36,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 12:31:05Z",
+    "last_played_vienna": "2026-12-06 13:31:05 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Nirvana",
+    "title": "Come As You Are",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 12:51:35Z",
+    "last_played_vienna": "2026-12-06 13:51:35 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Chris Rea",
+    "title": "The Road to Hell, Pt. 1 & 2",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 12:59:35Z",
+    "last_played_vienna": "2026-12-06 13:59:35 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Let's Spend The Night Together",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 13:25:35Z",
+    "last_played_vienna": "2026-12-06 14:25:35 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
