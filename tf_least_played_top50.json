@@ -264,6 +264,39 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-14 17:21:16Z",
+    "last_played_vienna": "2026-12-14 18:21:16 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Bobby Helms",
+    "title": "Jingle Bell Rock",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-14 17:24:46Z",
+    "last_played_vienna": "2026-12-14 18:24:46 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Vince Guaraldi Trio",
+    "title": "Christmas Time Is Here (Instrumental)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-14 17:26:46Z",
+    "last_played_vienna": "2026-12-14 18:26:46 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -514,39 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 14:11:32Z",
     "last_played_vienna": "2026-12-05 15:11:32 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Simple Plan",
-    "title": "Untitled (How Could This Happen to Me?)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 00:20:03Z",
-    "last_played_vienna": "2026-12-06 01:20:03 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "FINNEAS",
-    "title": "My Moon My Man (Amazon Music Original)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 01:31:05Z",
-    "last_played_vienna": "2026-12-07 02:31:05 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Kate Bush",
-    "title": "The Song Of Solomon (2018 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 09:29:07Z",
-    "last_played_vienna": "2026-12-07 10:29:07 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
