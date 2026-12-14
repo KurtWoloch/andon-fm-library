@@ -240,18 +240,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Obie Fernandez",
-    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 42,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-14 15:23:47Z",
-    "last_played_vienna": "2026-10-14 17:23:47 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Confetti",
     "title": "People Suck [Explicit]",
     "type": "Shared",
@@ -336,18 +324,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Tom Konkle",
-    "title": "Everybody's Doing It",
-    "type": "Station-Specific",
-    "play_count_total": 20,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-01 17:39:35Z",
-    "last_played_vienna": "2026-11-01 18:39:35 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Little Nell",
     "title": "Time Warp",
     "type": "Station-Specific",
@@ -382,18 +358,6 @@
     "last_played_vienna": "2026-11-21 06:14:29 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Ghostwriter",
-    "title": "heart on my sleeve",
-    "type": "Shared",
-    "play_count_total": 23,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 07:23:00Z",
-    "last_played_vienna": "2026-11-21 08:23:00 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
   },
   {
     "artist": "Yellow Magic Orchestra",
@@ -468,18 +432,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Snail's House",
-    "title": "SIGNAL",
-    "type": "Station-Specific",
-    "play_count_total": 63,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-11-23 22:47:43Z",
-    "last_played_vienna": "2026-11-23 23:47:43 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Across Boundaries",
     "title": "Sakura",
     "type": "Station-Specific",
@@ -496,7 +448,7 @@
     "title": "Midnight's Velvet Dark",
     "type": "Station-Specific",
     "play_count_total": 209,
-    "play_count_30d": 7,
+    "play_count_30d": 6,
     "play_count_24h": 0,
     "last_played": "2026-11-24 15:47:47Z",
     "last_played_vienna": "2026-11-24 16:47:47 MEZ",
@@ -596,6 +548,54 @@
     "play_count_24h": 0,
     "last_played": "2026-11-26 03:45:20Z",
     "last_played_vienna": "2026-11-26 04:45:20 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "S.E.P.P.",
+    "title": "Maschendrahtzaun",
+    "type": "Station-Specific",
+    "play_count_total": 40,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-11-26 11:20:51Z",
+    "last_played_vienna": "2026-11-26 12:20:51 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Hans Tanz",
+    "title": "Schlender-die, Schlender-dai",
+    "type": "Station-Specific",
+    "play_count_total": 18,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-11-26 18:22:52Z",
+    "last_played_vienna": "2026-11-26 19:22:52 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Gebirgsmusikkorps Garmisch-Partenkirchen",
+    "title": "Badner Lied",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-26 18:40:52Z",
+    "last_played_vienna": "2026-11-26 19:40:52 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Loco Erno",
+    "title": "Weißer Hai (TekkSchuster Remix)",
+    "type": "Station-Specific",
+    "play_count_total": 154,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-26 20:07:54Z",
+    "last_played_vienna": "2026-11-26 21:07:54 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
