@@ -168,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Pat Benatar",
-    "title": "Love Is A Battlefield",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-11 18:14:56Z",
-    "last_played_vienna": "2026-12-11 19:14:56 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Heino",
     "title": "Stille Nacht, heilige Nacht",
     "type": "Station-Specific",
@@ -389,7 +377,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-13 21:59:38Z",
     "last_played_vienna": "2026-12-13 22:59:38 MEZ",
     "file_id": "",
@@ -404,6 +392,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-14 07:36:15Z",
     "last_played_vienna": "2026-12-14 08:36:15 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Pat Benatar",
+    "title": "Love Is A Battlefield",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-14 22:05:17Z",
+    "last_played_vienna": "2026-12-14 23:05:17 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
