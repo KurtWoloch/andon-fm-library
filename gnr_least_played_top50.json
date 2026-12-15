@@ -143,17 +143,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Grimes",
-    "title": "Oblivion",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 00:49:52Z",
-    "last_played_vienna": "2026-12-12 01:49:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Billy Joel",
     "title": "Vienna (Album Version)",
     "type": "Station-Specific",
@@ -162,17 +151,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-13 17:30:37Z",
     "last_played_vienna": "2026-12-13 18:30:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rush",
-    "title": "YYZ",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-13 17:43:07Z",
-    "last_played_vienna": "2026-12-13 18:43:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -283,6 +261,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-12 09:34:26Z",
     "last_played_vienna": "2026-12-12 10:34:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rush",
+    "title": "YYZ",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-15 02:37:51Z",
+    "last_played_vienna": "2026-12-15 03:37:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Grimes",
+    "title": "Oblivion",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-15 02:42:21Z",
+    "last_played_vienna": "2026-12-15 03:42:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
