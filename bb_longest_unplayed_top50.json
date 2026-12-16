@@ -132,18 +132,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "The Beatles",
-    "title": "Revolution 9 (Remastered 2009)",
-    "type": "Shared",
-    "play_count_total": 19,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-10 04:22:31Z",
-    "last_played_vienna": "2026-10-10 06:22:31 MESZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Pepper Coyote",
     "title": "No Cock Like Horse Cock",
     "type": "Station-Specific",
@@ -396,18 +384,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Deftones",
-    "title": "Be Quiet and Drive (Far Away)",
-    "type": "Station-Specific",
-    "play_count_total": 41,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-24 21:18:17Z",
-    "last_played_vienna": "2026-11-24 22:18:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Pro Arte Kammerorchester München",
     "title": "Herz und Mund und Tat und Leben, BWV 147: Jesus bleibet meine Freude (Chor) (Orchestral Version by Kurt Redel)",
     "type": "Station-Specific",
@@ -444,18 +420,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "XS Project",
-    "title": "Bochka Bass Kolbaser",
-    "type": "Station-Specific",
-    "play_count_total": 145,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-26 03:45:20Z",
-    "last_played_vienna": "2026-11-26 04:45:20 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "S.E.P.P.",
     "title": "Maschendrahtzaun",
     "type": "Station-Specific",
@@ -480,18 +444,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "102 Boyz",
-    "title": "Bier",
-    "type": "Station-Specific",
-    "play_count_total": 53,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 16:53:55Z",
-    "last_played_vienna": "2026-11-27 17:53:55 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Radio-Symphonie-Orchester Berlin",
     "title": "Radetzky-Marsch, Op.228 - Radetzky-Marsch, Op. 228",
     "type": "Station-Specific",
@@ -512,18 +464,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-27 18:39:56Z",
     "last_played_vienna": "2026-11-27 19:39:56 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Michael Gees",
-    "title": "49 Deutsche Volkslieder - 40. Ich weiß mir’n Maidlein hübsch und fein",
-    "type": "Station-Specific",
-    "play_count_total": 50,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-27 18:41:56Z",
-    "last_played_vienna": "2026-11-27 19:41:56 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -576,26 +516,86 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Die Lochis",
-    "title": "Durchgehend Online",
+    "artist": "Lil' Kleine",
+    "title": "Stoff und Schnaps",
     "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 1,
+    "play_count_total": 22,
+    "play_count_30d": 3,
     "play_count_24h": 0,
-    "last_played": "2026-11-28 09:04:58Z",
-    "last_played_vienna": "2026-11-28 10:04:58 MEZ",
+    "last_played": "2026-11-28 09:28:28Z",
+    "last_played_vienna": "2026-11-28 10:28:28 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Slash",
-    "title": "Born Under a Bad Sign (Live at the S.E.R.P.E.N.T. Festival)",
+    "artist": "Jan Böhmermann & Maik vom LKA",
+    "title": "Es gibt keine Nazis in Sachsen",
     "type": "Station-Specific",
-    "play_count_total": 9,
+    "play_count_total": 12,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-28 09:31:28Z",
+    "last_played_vienna": "2026-11-28 10:31:28 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Schillah",
+    "title": "Megan",
+    "type": "Station-Specific",
+    "play_count_total": 6,
     "play_count_30d": 2,
     "play_count_24h": 0,
-    "last_played": "2026-11-28 09:15:28Z",
-    "last_played_vienna": "2026-11-28 10:15:28 MEZ",
+    "last_played": "2026-11-28 13:53:59Z",
+    "last_played_vienna": "2026-11-28 14:53:59 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Palaver",
+    "title": "Rainer us der Diskothek (Party Edit)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-11-28 17:37:29Z",
+    "last_played_vienna": "2026-11-28 18:37:29 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "DJ TÖRKE",
+    "title": "WEISSER REDBULL (Lil Texas Remix)",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-28 18:43:31Z",
+    "last_played_vienna": "2026-11-28 19:43:31 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Peter Wackel",
+    "title": "Ich verkaufe meinen Körper",
+    "type": "Station-Specific",
+    "play_count_total": 12,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-11-29 07:50:31Z",
+    "last_played_vienna": "2026-11-29 08:50:31 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Tobee",
+    "title": "Wer Banknoten nachmacht (Xtreme Sound Party Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 27,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-11-29 08:20:31Z",
+    "last_played_vienna": "2026-11-29 09:20:31 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
