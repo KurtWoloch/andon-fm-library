@@ -209,17 +209,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Maccabeats",
-    "title": "Candlelight",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 22:45:38Z",
-    "last_played_vienna": "2026-12-07 23:45:38 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Six13",
     "title": "Chanukah (Shake It Off)",
     "type": "Station-Specific",
@@ -239,61 +228,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-11 15:48:26Z",
     "last_played_vienna": "2026-12-11 16:48:26 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Nat King Cole",
-    "title": "The Christmas Song (Merry Christmas To You)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 17:21:16Z",
-    "last_played_vienna": "2026-12-14 18:21:16 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Bobby Helms",
-    "title": "Jingle Bell Rock",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 17:24:46Z",
-    "last_played_vienna": "2026-12-14 18:24:46 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Vince Guaraldi Trio",
-    "title": "Christmas Time Is Here (Instrumental)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 17:26:46Z",
-    "last_played_vienna": "2026-12-14 18:26:46 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Ella Fitzgerald",
-    "title": "Sleigh Ride",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 18:08:46Z",
-    "last_played_vienna": "2026-12-14 19:08:46 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Dean Martin",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 18:12:16Z",
-    "last_played_vienna": "2026-12-14 19:12:16 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -335,9 +269,20 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-15 19:27:28Z",
     "last_played_vienna": "2026-12-15 20:27:28 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Iron Maiden",
+    "title": "Dance Of Death",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 20:43:38Z",
+    "last_played_vienna": "2026-12-16 21:43:38 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -488,7 +433,7 @@
     "title": "Barcarola - J. Offenbach (La Vita È Bella)",
     "type": "Station-Specific",
     "play_count_total": 2,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-11-24 14:09:45Z",
     "last_played_vienna": "2026-11-24 15:09:45 MEZ",
@@ -547,6 +492,61 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 15:37:34Z",
     "last_played_vienna": "2026-11-30 16:37:34 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Luciano Pavarotti",
+    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:36:46Z",
+    "last_played_vienna": "2026-12-03 16:36:46 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Vitamin String Quartet",
+    "title": "Kiss From a Rose",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 12:17:28Z",
+    "last_played_vienna": "2026-12-04 13:17:28 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Squirrel Nut Zippers",
+    "title": "Hell",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 12:48:31Z",
+    "last_played_vienna": "2026-12-05 13:48:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Guns N' Roses",
+    "title": "November Rain",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-05 14:11:32Z",
+    "last_played_vienna": "2026-12-05 15:11:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Simple Plan",
+    "title": "Untitled (How Could This Happen to Me?)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-06 00:20:03Z",
+    "last_played_vienna": "2026-12-06 01:20:03 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
