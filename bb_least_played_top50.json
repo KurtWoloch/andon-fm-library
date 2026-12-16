@@ -1,17 +1,5 @@
 [
   {
-    "artist": "Hit Tunes Karaoke",
-    "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 14:09:03Z",
-    "last_played_vienna": "2026-11-29 15:09:03 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Jack Hylton And His Orchestra",
     "title": "Painting The Clouds With Sunshine (from \"Pennies From Heaven\")",
     "type": "Station-Specific",
@@ -108,6 +96,54 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Lukas Der Rapper",
+    "title": "Paluten geht in Rente <3",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 12:47:37Z",
+    "last_played_vienna": "2026-12-16 13:47:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Clay K Slider",
+    "title": "Mayonaka no Door/Stay With Me",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 14:50:37Z",
+    "last_played_vienna": "2026-12-16 15:50:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Akin Yai",
+    "title": "Feather",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 15:07:08Z",
+    "last_played_vienna": "2026-12-16 16:07:08 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "YOASOBI",
+    "title": "Idol",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 15:10:07Z",
+    "last_played_vienna": "2026-12-16 16:10:07 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -132,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Musikkorps 6 Der Bundeswehr Mit Chor",
-    "title": "Westerwald - Ein Schifflein Sah Ich Fahren",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 11:31:31Z",
-    "last_played_vienna": "2026-11-29 12:31:31 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Boney M.",
     "title": "Daddy Cool",
     "type": "Station-Specific",
@@ -164,6 +188,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-02 13:57:06Z",
     "last_played_vienna": "2026-12-02 14:57:06 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Hit Tunes Karaoke",
+    "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 13:56:37Z",
+    "last_played_vienna": "2026-12-16 14:56:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -224,6 +260,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-16 06:49:36Z",
     "last_played_vienna": "2026-12-16 07:49:36 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Musikkorps 6 Der Bundeswehr Mit Chor",
+    "title": "Westerwald - Ein Schifflein Sah Ich Fahren",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 13:27:37Z",
+    "last_played_vienna": "2026-12-16 14:27:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -377,7 +425,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-15 14:36:28Z",
     "last_played_vienna": "2026-12-15 15:36:28 MEZ",
     "file_id": "",
@@ -392,18 +440,6 @@
     "play_count_24h": 1,
     "last_played": "2026-12-15 19:44:30Z",
     "last_played_vienna": "2026-12-15 20:44:30 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Amadeus Quartet",
-    "title": "Deutsche Nationalhymne",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-03 17:17:25Z",
-    "last_played_vienna": "2026-10-03 19:17:25 MESZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -552,30 +588,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Solistenvereinigung des Deutschlandsenders",
-    "title": "Auferstanden aus Ruinen (Die Deutsche Nationalhymne der DDR)",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-10 05:29:02Z",
-    "last_played_vienna": "2026-10-10 07:29:02 MESZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Schillah",
-    "title": "Megan",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-28 13:53:59Z",
-    "last_played_vienna": "2026-11-28 14:53:59 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Nina Simone",
     "title": "Sinnerman (Sofi Tukker Remix)",
     "type": "Station-Specific",
@@ -584,18 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 04:04:32Z",
     "last_played_vienna": "2026-11-30 05:04:32 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Ruffiction",
-    "title": "Wenn ich will (I’m DMA Remix)",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 08:19:25Z",
-    "last_played_vienna": "2026-12-12 09:19:25 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
