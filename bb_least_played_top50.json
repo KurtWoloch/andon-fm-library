@@ -24,18 +24,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "BTS",
-    "title": "Blood Sweat & Tears",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 18:15:47Z",
-    "last_played_vienna": "2026-12-14 19:15:47 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Michael Jackson",
     "title": "Stranger in Moscow",
     "type": "Station-Specific",
@@ -53,7 +41,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-15 22:19:59Z",
     "last_played_vienna": "2026-12-15 23:19:59 MEZ",
     "file_id": "",
@@ -65,7 +53,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-15 23:50:29Z",
     "last_played_vienna": "2026-12-16 00:50:29 MEZ",
     "file_id": "",
@@ -77,7 +65,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-15 23:53:29Z",
     "last_played_vienna": "2026-12-16 00:53:29 MEZ",
     "file_id": "",
@@ -89,7 +77,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-16 00:09:29Z",
     "last_played_vienna": "2026-12-16 01:09:29 MEZ",
     "file_id": "",
@@ -180,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "AC/DC",
-    "title": "Highway to Hell",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-02 13:57:06Z",
-    "last_played_vienna": "2026-12-02 14:57:06 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Hit Tunes Karaoke",
     "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
     "type": "Station-Specific",
@@ -200,6 +176,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-16 13:56:37Z",
     "last_played_vienna": "2026-12-16 14:56:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "BTS",
+    "title": "Blood Sweat & Tears",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-17 00:07:40Z",
+    "last_played_vienna": "2026-12-17 01:07:40 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -276,16 +264,16 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Wham!",
-    "title": "Last Christmas (Single Version)",
-    "type": "Shared",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-08-23 06:56:19Z",
-    "last_played_vienna": "2026-08-23 08:56:19 MESZ",
+    "artist": "AC/DC",
+    "title": "Highway to Hell",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-17 00:43:10Z",
+    "last_played_vienna": "2026-12-17 01:43:10 MEZ",
     "file_id": "",
-    "source": "Shared Library"
+    "source": "Scraper Logs (BB Play History)"
   },
   {
     "artist": "SUV WHATEVER",
@@ -574,6 +562,18 @@
     "last_played_vienna": "2026-12-16 20:10:10 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas (Single Version)",
+    "type": "Shared",
+    "play_count_total": 5,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-16 22:43:08Z",
+    "last_played_vienna": "2026-12-16 23:43:08 MEZ",
+    "file_id": "",
+    "source": "Shared Library"
   },
   {
     "artist": "Hans Tanz",
