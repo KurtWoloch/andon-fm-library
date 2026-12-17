@@ -55,6 +55,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Nine Inch Nails",
+    "title": "Head Like A Hole (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-17 16:13:46Z",
+    "last_played_vienna": "2026-12-17 17:13:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Bruce Kaphan",
     "title": "Dorothy's Adobe (feat. T. Bruce Bowers, Jeffrey Potter & Kent Darnielle)",
     "type": "Station-Specific",
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:14:36Z",
     "last_played_vienna": "2026-12-07 05:14:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ben Howard",
-    "title": "Only Love",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 05:07:37Z",
-    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
