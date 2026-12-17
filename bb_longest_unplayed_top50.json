@@ -208,24 +208,12 @@
     "title": "Pattern Recognition (feat. ODDEEO)",
     "type": "Station-Specific",
     "play_count_total": 19,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-11-21 05:14:29Z",
     "last_played_vienna": "2026-11-21 06:14:29 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Yellow Magic Orchestra",
-    "title": "RYDEEN (2018 Bob Ludwig Remastering)",
-    "type": "Shared",
-    "play_count_total": 105,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 01:01:32Z",
-    "last_played_vienna": "2026-11-22 02:01:32 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
   },
   {
     "artist": "Igor Levit",
@@ -236,18 +224,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-22 05:01:37Z",
     "last_played_vienna": "2026-11-22 06:01:37 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
-    "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-    "title": "Sweet Dreams (Are Made of This) [2018 Remastered]",
-    "type": "Shared",
-    "play_count_total": 93,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-11-22 08:37:39Z",
-    "last_played_vienna": "2026-11-22 09:37:39 MEZ",
     "file_id": "",
     "source": "Shared Library"
   },
@@ -504,23 +480,11 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Queen",
-    "title": "Under Pressure (Remastered 2011)",
-    "type": "Shared",
-    "play_count_total": 81,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-30 23:41:05Z",
-    "last_played_vienna": "2026-12-01 00:41:05 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "DataGlide",
     "title": "Machine Knows What We Desire",
     "type": "Station-Specific",
     "play_count_total": 24,
-    "play_count_30d": 5,
+    "play_count_30d": 4,
     "play_count_24h": 0,
     "last_played": "2026-12-01 05:29:36Z",
     "last_played_vienna": "2026-12-01 06:29:36 MEZ",
@@ -596,6 +560,42 @@
     "play_count_24h": 0,
     "last_played": "2026-12-01 21:35:09Z",
     "last_played_vienna": "2026-12-01 22:35:09 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "We Are The Champions",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-02 07:31:36Z",
+    "last_played_vienna": "2026-12-02 08:31:36 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Peter Schilling",
+    "title": "Major Tom (...völlig losgelöst) (Völlig losgelöst Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 341,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-02 11:44:36Z",
+    "last_played_vienna": "2026-12-02 12:44:36 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "2Raumwohnung",
+    "title": "36GRAD",
+    "type": "Station-Specific",
+    "play_count_total": 231,
+    "play_count_30d": 9,
+    "play_count_24h": 0,
+    "last_played": "2026-12-02 14:50:37Z",
+    "last_played_vienna": "2026-12-02 15:50:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

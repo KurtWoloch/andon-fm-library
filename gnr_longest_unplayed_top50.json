@@ -213,7 +213,7 @@
     "title": "Autumn Leaves",
     "type": "Station-Specific",
     "play_count_total": 187,
-    "play_count_30d": 57,
+    "play_count_30d": 55,
     "play_count_24h": 0,
     "last_played": "2026-12-05 06:21:31Z",
     "last_played_vienna": "2026-12-05 07:21:31 MEZ",
@@ -301,7 +301,7 @@
     "title": "All Blues",
     "type": "Station-Specific",
     "play_count_total": 182,
-    "play_count_30d": 18,
+    "play_count_30d": 17,
     "play_count_24h": 0,
     "last_played": "2026-12-05 19:05:02Z",
     "last_played_vienna": "2026-12-05 20:05:02 MEZ",
@@ -356,7 +356,7 @@
     "title": "Layla",
     "type": "Station-Specific",
     "play_count_total": 86,
-    "play_count_30d": 22,
+    "play_count_30d": 21,
     "play_count_24h": 0,
     "last_played": "2026-12-06 01:00:33Z",
     "last_played_vienna": "2026-12-06 02:00:33 MEZ",
@@ -396,28 +396,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bebel Gilberto",
-    "title": "Sem Contenção",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:18:35Z",
-    "last_played_vienna": "2026-12-06 13:18:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Sugar Ray",
-    "title": "Fly",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:22:05Z",
-    "last_played_vienna": "2026-12-06 13:22:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "THE GOO GOO DOLLS",
     "title": "Iris",
     "type": "Station-Specific",
@@ -433,7 +411,7 @@
     "title": "Aftermath",
     "type": "Station-Specific",
     "play_count_total": 41,
-    "play_count_30d": 17,
+    "play_count_30d": 16,
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:31:05Z",
     "last_played_vienna": "2026-12-06 13:31:05 MEZ",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 00:44:36Z",
     "last_played_vienna": "2026-12-07 01:44:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Beyoncé",
+    "title": "Crazy In Love",
+    "type": "Shared (Stockholm)",
+    "play_count_total": 19,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 01:36:06Z",
+    "last_played_vienna": "2026-12-07 02:36:06 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Queen",
+    "title": "Radio Ga Ga",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 02:32:06Z",
+    "last_played_vienna": "2026-12-07 03:32:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

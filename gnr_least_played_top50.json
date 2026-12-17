@@ -55,17 +55,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Ozzy Osbourne",
-    "title": "Crazy Train",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-16 11:32:07Z",
-    "last_played_vienna": "2026-12-16 12:32:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Bruce Kaphan",
     "title": "Dorothy's Adobe (feat. T. Bruce Bowers, Jeffrey Potter & Kent Darnielle)",
     "type": "Station-Specific",
@@ -118,6 +107,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 09:49:37Z",
     "last_played_vienna": "2026-12-07 10:49:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ozzy Osbourne",
+    "title": "Crazy Train",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-17 03:25:44Z",
+    "last_played_vienna": "2026-12-17 04:25:44 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -341,17 +341,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sugar Ray",
-    "title": "Fly",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:22:05Z",
-    "last_played_vienna": "2026-12-06 13:22:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Rolling Stones",
     "title": "Let's Spend The Night Together",
     "type": "Station-Specific",
@@ -528,17 +517,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bebel Gilberto",
-    "title": "Sem Contenção",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:18:35Z",
-    "last_played_vienna": "2026-12-06 13:18:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "MGMT",
     "title": "Little Dark Age",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:15:36Z",
     "last_played_vienna": "2026-12-07 04:15:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Thin Lizzy",
+    "title": "The Boys Are Back In Town",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:14:36Z",
+    "last_played_vienna": "2026-12-07 05:14:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:07:37Z",
+    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
