@@ -89,7 +89,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-16 12:47:37Z",
     "last_played_vienna": "2026-12-16 13:47:37 MEZ",
     "file_id": "",
@@ -204,6 +204,18 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "City",
+    "title": "Am Fenster",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-17 12:47:16Z",
+    "last_played_vienna": "2026-12-17 13:47:16 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -233,7 +245,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-16 13:56:37Z",
     "last_played_vienna": "2026-12-16 14:56:37 MEZ",
     "file_id": "",
@@ -305,7 +317,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-16 13:27:37Z",
     "last_played_vienna": "2026-12-16 14:27:37 MEZ",
     "file_id": "",
@@ -584,18 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-16 02:08:02Z",
     "last_played_vienna": "2026-12-16 03:08:02 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Sido",
-    "title": "Weihnachtssong",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 02:30:32Z",
-    "last_played_vienna": "2026-12-16 03:30:32 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
