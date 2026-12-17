@@ -280,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-16 20:43:38Z",
     "last_played_vienna": "2026-12-16 21:43:38 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -316,6 +316,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-17 09:38:15Z",
     "last_played_vienna": "2026-12-17 10:38:15 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Andra Day",
+    "title": "Carol of the Bells",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-17 21:21:17Z",
+    "last_played_vienna": "2026-12-17 22:21:17 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 15:36:46Z",
     "last_played_vienna": "2026-12-03 16:36:46 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Vitamin String Quartet",
-    "title": "Kiss From a Rose",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 12:17:28Z",
-    "last_played_vienna": "2026-12-04 13:17:28 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
