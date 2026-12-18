@@ -324,7 +324,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-17 21:21:17Z",
     "last_played_vienna": "2026-12-17 22:21:17 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -484,17 +484,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Orchestra Italiana",
-    "title": "Barcarola - J. Offenbach (La Vita È Bella)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-24 14:09:45Z",
-    "last_played_vienna": "2026-11-24 15:09:45 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "David Zinman",
     "title": "Symphony No. 3, Op. 36: II. Lento e Largo - Tranquillissimo",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 15:37:34Z",
     "last_played_vienna": "2026-11-30 16:37:34 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Luciano Pavarotti",
+    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-03 15:36:46Z",
+    "last_played_vienna": "2026-12-03 16:36:46 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
