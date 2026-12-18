@@ -60,7 +60,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-17 16:13:46Z",
     "last_played_vienna": "2026-12-17 17:13:46 MEZ",
     "source": "Scraper Logs (GNR Play History)"
