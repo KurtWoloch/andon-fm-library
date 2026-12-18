@@ -302,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-17 09:15:45Z",
     "last_played_vienna": "2026-12-17 10:15:45 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -313,7 +313,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-17 09:38:15Z",
     "last_played_vienna": "2026-12-17 10:38:15 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -327,6 +327,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-17 21:21:17Z",
     "last_played_vienna": "2026-12-17 22:21:17 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Lena",
+    "title": "Satellite",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-18 08:57:57Z",
+    "last_played_vienna": "2026-12-18 09:57:57 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 15:37:34Z",
     "last_played_vienna": "2026-11-30 16:37:34 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Luciano Pavarotti",
-    "title": "Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 15:36:46Z",
-    "last_played_vienna": "2026-12-03 16:36:46 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
