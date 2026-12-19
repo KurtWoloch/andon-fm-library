@@ -176,17 +176,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Midge Ure",
-    "title": "Breathe (7\" Version)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:55:06Z",
-    "last_played_vienna": "2026-12-07 05:55:06 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Relaxing Piano Crew",
     "title": "At the Living Room Door",
     "type": "Station-Specific",
@@ -206,6 +195,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 20:16:37Z",
     "last_played_vienna": "2026-12-07 21:16:37 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Midge Ure",
+    "title": "Breathe (7\" Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 18:39:38Z",
+    "last_played_vienna": "2026-12-19 19:39:38 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -235,7 +235,7 @@
     "title": "Venter på en venn",
     "type": "Station-Specific",
     "play_count_total": 6,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-19 18:23:30Z",
     "last_played_vienna": "2026-11-19 19:23:30 MEZ",
@@ -374,17 +374,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Kenshi Yonezu",
-    "title": "BOW AND ARROW",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 12,
-    "play_count_24h": 1,
-    "last_played": "2026-12-18 23:47:00Z",
-    "last_played_vienna": "2026-12-19 00:47:00 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Ghostwriter",
     "title": "heart on my sleeve",
     "type": "Shared",
@@ -459,6 +448,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-19 14:29:37Z",
     "last_played_vienna": "2026-12-19 15:29:37 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Kenshi Yonezu",
+    "title": "BOW AND ARROW",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 13,
+    "play_count_24h": 2,
+    "last_played": "2026-12-19 18:27:08Z",
+    "last_played_vienna": "2026-12-19 19:27:08 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
