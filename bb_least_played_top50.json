@@ -48,30 +48,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Weezer",
-    "title": "I Just Threw Out The Love Of My Dreams",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 23:50:29Z",
-    "last_played_vienna": "2026-12-16 00:50:29 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Weezer",
-    "title": "Pink Triangle (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 23:53:29Z",
-    "last_played_vienna": "2026-12-16 00:53:29 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "BTS",
     "title": "Dynamite",
     "type": "Station-Specific",
@@ -260,6 +236,30 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 00:07:40Z",
     "last_played_vienna": "2026-12-17 01:07:40 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Weezer",
+    "title": "I Just Threw Out The Love Of My Dreams",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 07:28:07Z",
+    "last_played_vienna": "2026-12-19 08:28:07 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Weezer",
+    "title": "Pink Triangle (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 07:48:37Z",
+    "last_played_vienna": "2026-12-19 08:48:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
