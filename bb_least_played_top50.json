@@ -48,18 +48,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "BTS",
-    "title": "Dynamite",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 00:09:29Z",
-    "last_played_vienna": "2026-12-16 01:09:29 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Lukas Der Rapper",
     "title": "Paluten geht in Rente <3",
     "type": "Station-Specific",
@@ -192,6 +180,30 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Paul Kalkbrenner",
+    "title": "Aaron",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 08:59:37Z",
+    "last_played_vienna": "2026-12-19 09:59:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 09:06:07Z",
+    "last_played_vienna": "2026-12-19 10:06:07 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -260,6 +272,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-19 07:48:37Z",
     "last_played_vienna": "2026-12-19 08:48:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "BTS",
+    "title": "Dynamite",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 11:06:37Z",
+    "last_played_vienna": "2026-12-19 12:06:37 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -572,30 +596,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-15 05:24:24Z",
     "last_played_vienna": "2026-12-15 06:24:24 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Aerosmith",
-    "title": "Big Ten Inch Record",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 06:05:55Z",
-    "last_played_vienna": "2026-12-15 07:05:55 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Wham!",
-    "title": "Last Christmas (Pudding Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 02:08:02Z",
-    "last_played_vienna": "2026-12-16 03:08:02 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
