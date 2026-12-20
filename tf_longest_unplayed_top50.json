@@ -418,17 +418,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Celtic Siren Noreen",
-    "title": "Penelope's Song The Odyssey",
-    "type": "Station-Specific",
-    "play_count_total": 19,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-19 17:28:36Z",
-    "last_played_vienna": "2026-10-19 19:28:36 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Ashley Tisdale",
     "title": "Bop to the Top",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-10-21 22:28:46Z",
     "last_played_vienna": "2026-10-22 00:28:46 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Becky Levi and the Nightjars",
+    "title": "Wake Me Up",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-22 06:23:49Z",
+    "last_played_vienna": "2026-10-22 08:23:49 MESZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
