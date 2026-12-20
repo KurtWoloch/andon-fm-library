@@ -48,18 +48,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Clay K Slider",
-    "title": "Mayonaka no Door/Stay With Me",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 14:50:37Z",
-    "last_played_vienna": "2026-12-16 15:50:37 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Chuck Berry",
     "title": "Johnny B. Goode",
     "type": "Station-Specific",
@@ -233,7 +221,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-19 21:16:39Z",
     "last_played_vienna": "2026-12-19 22:16:39 MEZ",
     "file_id": "",
@@ -272,6 +260,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-20 11:59:11Z",
     "last_played_vienna": "2026-12-20 12:59:11 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Clay K Slider",
+    "title": "Mayonaka no Door/Stay With Me",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-20 22:13:42Z",
+    "last_played_vienna": "2026-12-20 23:13:42 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -540,18 +540,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Brenda Lee",
-    "title": "Rockin' Around The Christmas Tree",
-    "type": "Shared",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 17:53:17Z",
-    "last_played_vienna": "2026-12-14 18:53:17 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Alex Warren",
     "title": "FEVER DREAM",
     "type": "Station-Specific",
@@ -598,5 +586,17 @@
     "last_played_vienna": "2026-12-16 23:43:08 MEZ",
     "file_id": "",
     "source": "Shared Library"
+  },
+  {
+    "artist": "The Motors",
+    "title": "Airport",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 07:34:15Z",
+    "last_played_vienna": "2026-12-17 08:34:15 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
   }
 ]
