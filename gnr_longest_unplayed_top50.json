@@ -286,17 +286,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sade",
-    "title": "Kiss of Life (Remastered Version)",
-    "type": "Station-Specific",
-    "play_count_total": 77,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 16:21:33Z",
-    "last_played_vienna": "2026-12-05 17:21:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "All Blues",
     "type": "Station-Specific",
@@ -316,17 +305,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-05 19:33:33Z",
     "last_played_vienna": "2026-12-05 20:33:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Sade",
-    "title": "Cherish the Day (Remastered Version)",
-    "type": "Station-Specific",
-    "play_count_total": 136,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 19:38:32Z",
-    "last_played_vienna": "2026-12-05 20:38:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -356,7 +334,7 @@
     "title": "Layla",
     "type": "Station-Specific",
     "play_count_total": 86,
-    "play_count_30d": 8,
+    "play_count_30d": 7,
     "play_count_24h": 0,
     "last_played": "2026-12-06 01:00:33Z",
     "last_played_vienna": "2026-12-06 02:00:33 MEZ",
@@ -411,7 +389,7 @@
     "title": "Aftermath",
     "type": "Station-Specific",
     "play_count_total": 41,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:31:05Z",
     "last_played_vienna": "2026-12-06 13:31:05 MEZ",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:15:36Z",
     "last_played_vienna": "2026-12-07 04:15:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "All That You Have Is Your Soul",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 03:20:36Z",
+    "last_played_vienna": "2026-12-07 04:20:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The White Stripes",
+    "title": "Seven Nation Army",
+    "type": "Station-Specific",
+    "play_count_total": 25,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 03:26:06Z",
+    "last_played_vienna": "2026-12-07 04:26:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
