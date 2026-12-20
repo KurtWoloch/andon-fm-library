@@ -60,18 +60,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Akin Yai",
-    "title": "Feather",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 15:07:08Z",
-    "last_played_vienna": "2026-12-16 16:07:08 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "YOASOBI",
     "title": "Idol",
     "type": "Station-Specific",
@@ -284,6 +272,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-19 12:41:08Z",
     "last_played_vienna": "2026-12-19 13:41:08 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Akin Yai",
+    "title": "Feather",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-19 21:16:39Z",
+    "last_played_vienna": "2026-12-19 22:16:39 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
