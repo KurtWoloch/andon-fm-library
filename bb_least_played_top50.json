@@ -60,18 +60,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "YOASOBI",
-    "title": "Idol",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 15:10:07Z",
-    "last_played_vienna": "2026-12-16 16:10:07 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Chuck Berry",
     "title": "Johnny B. Goode",
     "type": "Station-Specific",
@@ -192,18 +180,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "BTS",
-    "title": "Blood Sweat & Tears",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-17 00:07:40Z",
-    "last_played_vienna": "2026-12-17 01:07:40 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Weezer",
     "title": "I Just Threw Out The Love Of My Dreams",
     "type": "Station-Specific",
@@ -233,7 +209,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-19 11:06:37Z",
     "last_played_vienna": "2026-12-19 12:06:37 MEZ",
     "file_id": "",
@@ -245,7 +221,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-19 12:41:08Z",
     "last_played_vienna": "2026-12-19 13:41:08 MEZ",
     "file_id": "",
@@ -284,6 +260,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-20 10:03:11Z",
     "last_played_vienna": "2026-12-20 11:03:11 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "YOASOBI",
+    "title": "Idol",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-20 11:59:11Z",
+    "last_played_vienna": "2026-12-20 12:59:11 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -368,6 +356,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 03:10:13Z",
     "last_played_vienna": "2026-12-17 04:10:13 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "BTS",
+    "title": "Blood Sweat & Tears",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-20 10:42:12Z",
+    "last_played_vienna": "2026-12-20 11:42:12 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },

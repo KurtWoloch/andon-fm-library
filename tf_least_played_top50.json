@@ -264,17 +264,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Frizzy P & Mr Cole",
-    "title": "Christmas Time",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 19:27:28Z",
-    "last_played_vienna": "2026-12-15 20:27:28 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Iron Maiden",
     "title": "Dance Of Death",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 15:36:46Z",
     "last_played_vienna": "2026-12-03 16:36:46 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Vitamin String Quartet",
+    "title": "Kiss From a Rose",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-04 12:17:28Z",
+    "last_played_vienna": "2026-12-04 13:17:28 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
