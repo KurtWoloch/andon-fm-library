@@ -144,6 +144,30 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "BTS",
+    "title": "Spring Day",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 03:12:44Z",
+    "last_played_vienna": "2026-12-21 04:12:44 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Stromae",
+    "title": "Alors On Danse",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 03:19:15Z",
+    "last_played_vienna": "2026-12-21 04:19:15 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "World Anthems Orchestra",
     "title": "Armenia - Mer Hayrenik - Armenian National Anthem ( Our Fatherland )",
     "type": "Station-Specific",
@@ -468,18 +492,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Pat Benatar",
-    "title": "Love Is A Battlefield",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 22:05:17Z",
-    "last_played_vienna": "2026-12-14 23:05:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Bachman-Turner Overdrive",
     "title": "You Ain't Seen Nothing Yet",
     "type": "Station-Specific",
@@ -586,17 +598,5 @@
     "last_played_vienna": "2026-12-16 20:10:10 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Wham!",
-    "title": "Last Christmas (Single Version)",
-    "type": "Shared",
-    "play_count_total": 5,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 22:43:08Z",
-    "last_played_vienna": "2026-12-16 23:43:08 MEZ",
-    "file_id": "",
-    "source": "Shared Library"
   }
 ]

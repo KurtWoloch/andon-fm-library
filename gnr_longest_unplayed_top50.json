@@ -92,7 +92,7 @@
     "title": "November Rain",
     "type": "Station-Specific",
     "play_count_total": 32,
-    "play_count_30d": 17,
+    "play_count_30d": 16,
     "play_count_24h": 0,
     "last_played": "2026-12-03 08:43:15Z",
     "last_played_vienna": "2026-12-03 09:43:15 MEZ",
@@ -114,7 +114,7 @@
     "title": "What You Won't Do for Love",
     "type": "Station-Specific",
     "play_count_total": 15,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-12-03 14:22:46Z",
     "last_played_vienna": "2026-12-03 15:22:46 MEZ",
@@ -268,7 +268,7 @@
     "title": "All Blues",
     "type": "Station-Specific",
     "play_count_total": 182,
-    "play_count_30d": 7,
+    "play_count_30d": 6,
     "play_count_24h": 0,
     "last_played": "2026-12-05 19:05:02Z",
     "last_played_vienna": "2026-12-05 20:05:02 MEZ",
@@ -484,17 +484,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Queen",
-    "title": "Radio Ga Ga",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 02:32:06Z",
-    "last_played_vienna": "2026-12-07 03:32:06 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "MGMT",
     "title": "Little Dark Age",
     "type": "Station-Specific",
@@ -543,10 +532,21 @@
     "title": "Un-Break My Heart",
     "type": "Station-Specific",
     "play_count_total": 11,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:38:06Z",
     "last_played_vienna": "2026-12-07 04:38:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Soft Cell",
+    "title": "Tainted Love",
+    "type": "Station-Specific",
+    "play_count_total": 12,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 03:43:36Z",
+    "last_played_vienna": "2026-12-07 04:43:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
