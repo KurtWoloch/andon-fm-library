@@ -81,21 +81,10 @@
     "title": "Hold the Line",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-21 10:24:30Z",
     "last_played_vienna": "2026-11-21 11:24:30 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Guns N' Roses",
-    "title": "November Rain",
-    "type": "Station-Specific",
-    "play_count_total": 32,
-    "play_count_30d": 16,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 08:43:15Z",
-    "last_played_vienna": "2026-12-03 09:43:15 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -114,7 +103,7 @@
     "title": "What You Won't Do for Love",
     "type": "Station-Specific",
     "play_count_total": 15,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-03 14:22:46Z",
     "last_played_vienna": "2026-12-03 15:22:46 MEZ",
@@ -173,17 +162,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-04 13:53:28Z",
     "last_played_vienna": "2026-12-04 14:53:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Lehrer",
-    "title": "Poisoning Pigeons in the Park",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 14:04:28Z",
-    "last_played_vienna": "2026-12-04 15:04:28 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -374,17 +352,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Nirvana",
-    "title": "Come As You Are",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:51:35Z",
-    "last_played_vienna": "2026-12-06 13:51:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Chris Rea",
     "title": "The Road to Hell, Pt. 1 & 2",
     "type": "Station-Specific",
@@ -404,17 +371,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-06 13:25:35Z",
     "last_played_vienna": "2026-12-06 14:25:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Pink Floyd",
-    "title": "Breathe (In the Air)",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 16:01:05Z",
-    "last_played_vienna": "2026-12-06 17:01:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +503,50 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:43:36Z",
     "last_played_vienna": "2026-12-07 04:43:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kali Uchis",
+    "title": "Loner",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 03:46:36Z",
+    "last_played_vienna": "2026-12-07 04:46:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Mykonos",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 03:56:06Z",
+    "last_played_vienna": "2026-12-07 04:56:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Swan Dive",
+    "title": "Get Back Together",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:00:36Z",
+    "last_played_vienna": "2026-12-07 05:00:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Freedom Now",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:10:36Z",
+    "last_played_vienna": "2026-12-07 05:10:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
