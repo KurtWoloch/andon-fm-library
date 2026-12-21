@@ -103,7 +103,7 @@
     "title": "What You Won't Do for Love",
     "type": "Station-Specific",
     "play_count_total": 15,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-12-03 14:22:46Z",
     "last_played_vienna": "2026-12-03 15:22:46 MEZ",
@@ -246,7 +246,7 @@
     "title": "All Blues",
     "type": "Station-Specific",
     "play_count_total": 182,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-12-05 19:05:02Z",
     "last_played_vienna": "2026-12-05 20:05:02 MEZ",
@@ -374,17 +374,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Red Hot Chili Peppers",
-    "title": "Road Trippin' (2014 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 17,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 16:18:05Z",
-    "last_played_vienna": "2026-12-06 17:18:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Oasis",
     "title": "Live Forever",
     "type": "Station-Specific",
@@ -440,17 +429,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "MGMT",
-    "title": "Little Dark Age",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:15:36Z",
-    "last_played_vienna": "2026-12-07 04:15:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tracy Chapman",
     "title": "All That You Have Is Your Soul",
     "type": "Station-Specific",
@@ -459,17 +437,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:20:36Z",
     "last_played_vienna": "2026-12-07 04:20:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "The White Stripes",
-    "title": "Seven Nation Army",
-    "type": "Station-Specific",
-    "play_count_total": 25,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:26:06Z",
-    "last_played_vienna": "2026-12-07 04:26:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -499,7 +466,7 @@
     "title": "Tainted Love",
     "type": "Station-Specific",
     "play_count_total": 12,
-    "play_count_30d": 4,
+    "play_count_30d": 3,
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:43:36Z",
     "last_played_vienna": "2026-12-07 04:43:36 MEZ",
@@ -514,17 +481,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 03:46:36Z",
     "last_played_vienna": "2026-12-07 04:46:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Fleet Foxes",
-    "title": "Mykonos",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:56:06Z",
-    "last_played_vienna": "2026-12-07 04:56:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +503,50 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:10:36Z",
     "last_played_vienna": "2026-12-07 05:10:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Anyma",
+    "title": "Beautiful",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:40:36Z",
+    "last_played_vienna": "2026-12-07 05:40:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Steely Dan",
+    "title": "Reelin' In The Years",
+    "type": "Station-Specific",
+    "play_count_total": 14,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:44:06Z",
+    "last_played_vienna": "2026-12-07 05:44:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Phoebe Snow",
+    "title": "Poetry Man",
+    "type": "Station-Specific",
+    "play_count_total": 18,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:52:37Z",
+    "last_played_vienna": "2026-12-07 05:52:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bonnie Raitt",
+    "title": "I Can't Make You Love Me",
+    "type": "Station-Specific",
+    "play_count_total": 16,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 04:57:07Z",
+    "last_played_vienna": "2026-12-07 05:57:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

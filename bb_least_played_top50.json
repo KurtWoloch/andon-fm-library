@@ -72,18 +72,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Querbeat",
-    "title": "Kein Kölsch für Nazis",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-17 08:38:46Z",
-    "last_played_vienna": "2026-12-17 09:38:46 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Paul Kalkbrenner",
     "title": "Aaron",
     "type": "Station-Specific",
@@ -140,6 +128,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-21 03:19:15Z",
     "last_played_vienna": "2026-12-21 04:19:15 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Jschlatt",
+    "title": "It's the Most Wonderful Time of the Year",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 12:33:47Z",
+    "last_played_vienna": "2026-12-21 13:33:47 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -296,6 +296,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-21 10:59:16Z",
     "last_played_vienna": "2026-12-21 11:59:16 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Querbeat",
+    "title": "Kein Kölsch für Nazis",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 16:10:47Z",
+    "last_played_vienna": "2026-12-21 17:10:47 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -488,18 +500,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-02 07:31:36Z",
     "last_played_vienna": "2026-12-02 08:31:36 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Bachman-Turner Overdrive",
-    "title": "You Ain't Seen Nothing Yet",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-17 09:12:16Z",
-    "last_played_vienna": "2026-12-17 10:12:16 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
