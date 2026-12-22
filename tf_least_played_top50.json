@@ -114,7 +114,7 @@
     "title": "Civil War",
     "type": "Station-Specific",
     "play_count_total": 1,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-21 20:45:30Z",
     "last_played_vienna": "2026-11-21 21:45:30 MEZ",
@@ -374,6 +374,28 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "Jackie Gleason",
+    "title": "Snowfall (Remastered 1990)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 21:11:47Z",
+    "last_played_vienna": "2026-12-21 22:11:47 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Enya",
+    "title": "Journey of the Angels",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-21 23:25:18Z",
+    "last_played_vienna": "2026-12-22 00:25:18 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -525,28 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-25 05:50:16Z",
     "last_played_vienna": "2026-11-25 06:50:16 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "PianoDreams",
-    "title": "Gates Of Steiner - Steins;Gate OST",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-11-26 01:02:49Z",
-    "last_played_vienna": "2026-11-26 02:02:49 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "P!nk",
-    "title": "Raise Your Glass",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-11-29 18:59:04Z",
-    "last_played_vienna": "2026-11-29 19:59:04 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
