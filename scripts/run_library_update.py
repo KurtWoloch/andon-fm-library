@@ -15,6 +15,8 @@ STATE_FILE = os.path.join(SCRIPT_DIR, "periodic_library_state.json")
 
 # Update interval for library (in seconds). 4 hours = 14400 seconds.
 LIBRARY_UPDATE_INTERVAL = 14400
+# Email interval to DJ Claude in days (weekly)
+EMAIL_INTERVAL_DAYS = 7
 
 def log_event(msg):
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -122,20 +124,29 @@ def check_and_update():
     else:
         log_event("Library update skipped (interval not reached).")
 
-    # 5. Daily email delivery to DJ Claude
-    # Only deliver if the library files were freshly regenerated in THIS run AND email hasn't been sent today
+    # 5. Weekly email delivery to DJ Claude
+    # Only deliver if the library files were freshly regenerated in THIS run AND at least EMAIL_INTERVAL_DAYS have passed
     if updated_now:
-        if state.get("last_email_sent_date") != today_str:
-            log_event("Library was freshly updated in this run. Triggering daily email delivery to DJ Claude...")
+        last_date_str = state.get("last_email_sent_date")
+        days_since = None
+        if last_date_str:
+            try:
+                last_date = datetime.strptime(last_date_str, "%Y-%m-%d").date()
+                days_since = (datetime.now().date() - last_date).days
+            except Exception:
+                pass
+
+        if days_since is None or days_since >= EMAIL_INTERVAL_DAYS:
+            log_event(f"Library was freshly updated in this run. Triggering weekly email delivery to DJ Claude (last sent: {last_date_str}, {days_since} days ago)...")
             try:
                 from send_andon_library_mail import send_library_email
                 send_library_email()
             except Exception as e:
                 log_event(f"Error triggering library email: {e}")
         else:
-            log_event(f"Library freshly updated, but daily email for today ({today_str}) was already sent earlier.")
+            log_event(f"Library freshly updated, but weekly email not due yet (last sent {last_date_str}, {days_since} day(s) ago; interval: {EMAIL_INTERVAL_DAYS} days).")
     else:
-        log_event("Skipping daily email check (library was not updated in this run).")
+        log_event("Skipping weekly email check (library was not updated in this run).")
 
 if __name__ == "__main__":
     check_and_update()

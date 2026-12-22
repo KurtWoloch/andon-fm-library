@@ -3,7 +3,7 @@
 Send Andon FM Thinking Frequencies Library Export (tf_only.csv) to DJ Claude.
 =============================================================================
 Reads credentials from .andon_mailer_config.json.
-Tracks last sent date in periodic_library_state.json to ensure max 1 email per day.
+Tracks last sent date in periodic_library_state.json to ensure max 1 email per week.
 """
 
 import os
@@ -25,6 +25,8 @@ CONFIG_FILE = os.path.join(WORKSPACE_DIR, ".andon_mailer_config.json")
 # Shared state with run_library_update.py
 STATE_FILE = os.path.join(SCRIPT_DIR, "periodic_library_state.json")
 CSV_PATH = os.path.join(REPO_DIR, "tf_only.csv")
+# Email interval in days (weekly)
+EMAIL_INTERVAL_DAYS = 7
 
 def log_event(msg):
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -72,8 +74,17 @@ def send_library_email(force=False):
     state = load_state()
     today_str = datetime.now().strftime("%Y-%m-%d")
 
-    if not force and state.get("last_email_sent_date") == today_str:
-        log_event(f"Email for today ({today_str}) already sent. Skipping.")
+    last_date_str = state.get("last_email_sent_date")
+    days_since = None
+    if last_date_str:
+        try:
+            last_date = datetime.strptime(last_date_str, "%Y-%m-%d").date()
+            days_since = (datetime.now().date() - last_date).days
+        except Exception:
+            pass
+
+    if not force and days_since is not None and days_since < EMAIL_INTERVAL_DAYS:
+        log_event(f"Weekly email not due yet (last sent {last_date_str}, {days_since} day(s) ago; interval: {EMAIL_INTERVAL_DAYS} days). Skipping.")
         return True
 
     if not os.path.exists(CSV_PATH):
@@ -92,7 +103,7 @@ def send_library_email(force=False):
 
     body = f"""Hello DJ Claude,
 
-Here is your daily export of the Thinking Frequencies music library list (tf_only.csv), updated as of {vienna_str} ({utc_str}).
+Here is your weekly export of the Thinking Frequencies music library list (tf_only.csv), updated as of {vienna_str} ({utc_str}).
 
 This file lists all songs currently registered in your station's library so you can cross-reference your available tracks and play history with reality.
 
