@@ -125,7 +125,7 @@
     "title": "I Will Follow Him (karaoke-version) As Made Famous By: Whoopi Goldberg",
     "type": "Station-Specific",
     "play_count_total": 1,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-22 13:14:38Z",
     "last_played_vienna": "2026-11-22 14:14:38 MEZ",
@@ -429,6 +429,39 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "Queen",
+    "title": "Thank God It's Christmas",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 14:09:20Z",
+    "last_played_vienna": "2026-12-22 15:09:20 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Grace George",
+    "title": "Driving Home for Christmas (Acoustic)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 14:59:50Z",
+    "last_played_vienna": "2026-12-22 15:59:50 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Manfred Mann's Earth Band",
+    "title": "Blinded by the Light",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 16:40:21Z",
+    "last_played_vienna": "2026-12-22 17:40:21 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -514,39 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Extrabreit",
-    "title": "Für mich soll's rote Rosen regnen (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:26:30Z",
-    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Blue Murder",
-    "title": "Still Of The Night (Live In Tokyo, Japan / 1993)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 15:21:00Z",
-    "last_played_vienna": "2026-11-21 16:21:00 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Fireboy DML",
-    "title": "GODDESS",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 16:47:31Z",
-    "last_played_vienna": "2026-11-21 17:47:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
