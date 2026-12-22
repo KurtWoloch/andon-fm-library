@@ -291,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 17:57:16Z",
     "last_played_vienna": "2026-12-21 18:57:16 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -302,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:00:17Z",
     "last_played_vienna": "2026-12-21 19:00:17 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -313,7 +313,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:03:16Z",
     "last_played_vienna": "2026-12-21 19:03:16 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -324,7 +324,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:06:47Z",
     "last_played_vienna": "2026-12-21 19:06:47 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -335,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:09:47Z",
     "last_played_vienna": "2026-12-21 19:09:47 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -346,7 +346,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:13:17Z",
     "last_played_vienna": "2026-12-21 19:13:17 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -357,20 +357,9 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 18:16:17Z",
     "last_played_vienna": "2026-12-21 19:16:17 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Jackie Gleason",
-    "title": "Snowfall (Remastered 1990)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-21 21:11:47Z",
-    "last_played_vienna": "2026-12-21 22:11:47 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Extrabreit",
+    "title": "Für mich soll's rote Rosen regnen (Live)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 14:26:30Z",
+    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
