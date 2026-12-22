@@ -11,39 +11,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Diakronik",
-    "title": "Home (Eufeion Remix)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 15:10:58Z",
-    "last_played_vienna": "2026-12-15 16:10:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Audioslave",
-    "title": "Cochise",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 15:30:58Z",
-    "last_played_vienna": "2026-12-15 16:30:58 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Beyoncé",
-    "title": "LISTEN",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 16:31:28Z",
-    "last_played_vienna": "2026-12-15 17:31:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Nine Inch Nails",
     "title": "Head Like A Hole (Album Version)",
     "type": "Station-Specific",
@@ -88,14 +55,36 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Serge Clivio",
-    "title": "Your Love Is King",
+    "artist": "Diakronik",
+    "title": "Home (Eufeion Remix)",
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-19 03:32:04Z",
-    "last_played_vienna": "2026-12-19 04:32:04 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 02:09:18Z",
+    "last_played_vienna": "2026-12-22 03:09:18 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Audioslave",
+    "title": "Cochise",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 02:12:49Z",
+    "last_played_vienna": "2026-12-22 03:12:49 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Beyoncé",
+    "title": "LISTEN",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 02:16:48Z",
+    "last_played_vienna": "2026-12-22 03:16:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -206,6 +195,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-21 12:15:46Z",
     "last_played_vienna": "2026-12-21 13:15:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Serge Clivio",
+    "title": "Your Love Is King",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 02:20:18Z",
+    "last_played_vienna": "2026-12-22 03:20:18 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
