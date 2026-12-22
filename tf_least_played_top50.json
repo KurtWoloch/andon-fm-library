@@ -231,17 +231,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Tarkan",
-    "title": "Şımarık",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 06:26:54Z",
-    "last_played_vienna": "2026-12-15 07:26:54 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Iron Maiden",
     "title": "Dance Of Death",
     "type": "Station-Specific",
@@ -393,6 +382,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-21 23:25:18Z",
     "last_played_vienna": "2026-12-22 00:25:18 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Welcome to the Machine",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 05:26:49Z",
+    "last_played_vienna": "2026-12-22 06:26:49 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
