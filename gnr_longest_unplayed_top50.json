@@ -246,22 +246,11 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 67,
+    "play_count_30d": 65,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Floating Points",
-    "title": "LesAlpx",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 250,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 08:57:34Z",
-    "last_played_vienna": "2026-12-06 09:57:34 MEZ",
-    "source": "Shared Library"
   },
   {
     "artist": "Fleet Foxes",
@@ -294,17 +283,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-06 12:26:05Z",
     "last_played_vienna": "2026-12-06 13:26:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tricky",
-    "title": "Aftermath",
-    "type": "Station-Specific",
-    "play_count_total": 41,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 12:31:05Z",
-    "last_played_vienna": "2026-12-06 13:31:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -484,17 +462,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bebel Gilberto",
-    "title": "Sun Is Shining",
-    "type": "Station-Specific",
-    "play_count_total": 22,
-    "play_count_30d": 18,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 05:27:36Z",
-    "last_played_vienna": "2026-12-07 06:27:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tom Misch",
     "title": "Movie",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 05:50:37Z",
     "last_played_vienna": "2026-12-07 06:50:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Doobie Brothers",
+    "title": "What a Fool Believes",
+    "type": "Station-Specific",
+    "play_count_total": 15,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:55:07Z",
+    "last_played_vienna": "2026-12-07 06:55:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Lou Rawls",
+    "title": "At Last",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:58:37Z",
+    "last_played_vienna": "2026-12-07 06:58:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Huey Lewis And The News",
+    "title": "The Power Of Love",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 06:24:36Z",
+    "last_played_vienna": "2026-12-07 07:24:36 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

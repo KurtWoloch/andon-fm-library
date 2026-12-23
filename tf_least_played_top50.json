@@ -423,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 21:31:51Z",
     "last_played_vienna": "2026-12-22 22:31:51 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -437,6 +437,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-23 15:53:56Z",
     "last_played_vienna": "2026-12-23 16:53:56 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "José Feliciano",
+    "title": "Feliz Navidad",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-23 22:07:27Z",
+    "last_played_vienna": "2026-12-23 23:07:27 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:26:30Z",
     "last_played_vienna": "2026-11-21 15:26:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Blue Murder",
-    "title": "Still Of The Night (Live In Tokyo, Japan / 1993)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 15:21:00Z",
-    "last_played_vienna": "2026-11-21 16:21:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
