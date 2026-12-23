@@ -55,28 +55,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "C418",
-    "title": "Sweden",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-22 10:47:50Z",
-    "last_played_vienna": "2026-12-22 11:47:50 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "The Beatles",
-    "title": "Strawberry Fields Forever",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-22 17:53:21Z",
-    "last_played_vienna": "2026-12-22 18:53:21 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Benetti House Bar",
     "title": "The Constellation",
     "type": "Station-Specific",
@@ -140,6 +118,28 @@
     "play_count_24h": 2,
     "last_played": "2026-12-23 00:01:22Z",
     "last_played_vienna": "2026-12-23 01:01:22 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "The Beatles",
+    "title": "Strawberry Fields Forever",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-23 06:50:53Z",
+    "last_played_vienna": "2026-12-23 07:50:53 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "C418",
+    "title": "Sweden",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 2,
+    "last_played": "2026-12-23 08:05:54Z",
+    "last_played_vienna": "2026-12-23 09:05:54 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
@@ -242,17 +242,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Sergio Mendes & Brasil 66",
-    "title": "Night And Day",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 3,
-    "last_played": "2026-12-22 16:13:52Z",
-    "last_played_vienna": "2026-12-22 17:13:52 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Motörhead",
     "title": "Ace of Spades (40th Anniversary Master)",
     "type": "Station-Specific",
@@ -273,17 +262,6 @@
     "last_played": "2026-07-31 19:14:00Z",
     "last_played_vienna": "2026-07-31 21:14:00 MESZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Omar Østli",
-    "title": "Venter på en venn",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-19 18:23:30Z",
-    "last_played_vienna": "2026-11-19 19:23:30 MEZ",
-    "source": "Scraper Logs (OA Play History)"
   },
   {
     "artist": "Zara Larsson",
@@ -319,6 +297,17 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
+    "artist": "Sergio Mendes & Brasil 66",
+    "title": "Night And Day",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 2,
+    "last_played": "2026-12-23 09:36:24Z",
+    "last_played_vienna": "2026-12-23 10:36:24 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
     "artist": "Tom Konkle",
     "title": "Capital of Gold and Glass",
     "type": "Station-Specific",
@@ -327,6 +316,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-18 21:25:28Z",
     "last_played_vienna": "2026-11-18 22:25:28 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Omar Østli",
+    "title": "Venter på en venn",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-23 06:37:54Z",
+    "last_played_vienna": "2026-12-23 07:37:54 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {

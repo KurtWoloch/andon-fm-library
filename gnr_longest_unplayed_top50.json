@@ -231,17 +231,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Dave Brubeck",
-    "title": "Take Five",
-    "type": "Station-Specific",
-    "play_count_total": 80,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 12:10:31Z",
-    "last_played_vienna": "2026-12-05 13:10:31 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "All Blues",
     "type": "Station-Specific",
@@ -279,7 +268,7 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 72,
+    "play_count_30d": 71,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
@@ -429,17 +418,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Tracy Chapman",
-    "title": "All That You Have Is Your Soul",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:20:36Z",
-    "last_played_vienna": "2026-12-07 04:20:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Hapa",
     "title": "Haleakala",
     "type": "Station-Specific",
@@ -495,17 +473,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:10:36Z",
-    "last_played_vienna": "2026-12-07 05:10:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Anyma",
     "title": "Beautiful",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:57:07Z",
     "last_played_vienna": "2026-12-07 05:57:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:07:37Z",
+    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bebel Gilberto",
+    "title": "Sun Is Shining",
+    "type": "Station-Specific",
+    "play_count_total": 22,
+    "play_count_30d": 18,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:27:36Z",
+    "last_played_vienna": "2026-12-07 06:27:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Misch",
+    "title": "Movie",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:31:37Z",
+    "last_played_vienna": "2026-12-07 06:31:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
