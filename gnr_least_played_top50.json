@@ -60,7 +60,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 02:09:18Z",
     "last_played_vienna": "2026-12-22 03:09:18 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -71,7 +71,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 02:12:49Z",
     "last_played_vienna": "2026-12-22 03:12:49 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -82,7 +82,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 02:16:48Z",
     "last_played_vienna": "2026-12-22 03:16:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -203,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 02:20:18Z",
     "last_played_vienna": "2026-12-22 03:20:18 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -396,28 +396,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Solisti e Orchestre del Cinema Italiano",
-    "title": "Harmonica",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 08:42:37Z",
-    "last_played_vienna": "2026-12-07 09:42:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Stevie Wonder",
-    "title": "Superstition (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 05:31:39Z",
-    "last_played_vienna": "2026-12-08 06:31:39 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Phil Collins",
     "title": "In the Air Tonight (2015 Remaster)",
     "type": "Station-Specific",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 07:39:15Z",
     "last_played_vienna": "2026-12-21 08:39:15 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-21 13:02:47Z",
+    "last_played_vienna": "2026-12-21 14:02:47 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-21 13:07:16Z",
+    "last_played_vienna": "2026-12-21 14:07:16 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

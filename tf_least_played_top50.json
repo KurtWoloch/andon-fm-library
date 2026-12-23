@@ -379,7 +379,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-22 05:26:49Z",
     "last_played_vienna": "2026-12-22 06:26:49 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -462,6 +462,17 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "Buena Vista Social Club",
+    "title": "Veinte Años (Remastered 2021)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-23 02:26:52Z",
+    "last_played_vienna": "2026-12-23 03:26:52 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 18:31:10Z",
     "last_played_vienna": "2026-11-10 19:31:10 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Ron Gallo",
-    "title": "Young Lady, You're Scaring Me",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-19 13:31:02Z",
-    "last_played_vienna": "2026-11-19 14:31:02 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
