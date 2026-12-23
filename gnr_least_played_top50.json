@@ -55,17 +55,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Audioslave",
-    "title": "Cochise",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 02:12:49Z",
-    "last_played_vienna": "2026-12-22 03:12:49 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Beyoncé",
     "title": "LISTEN",
     "type": "Station-Specific",
@@ -184,6 +173,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 08:16:16Z",
     "last_played_vienna": "2026-12-21 09:16:16 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Audioslave",
+    "title": "Cochise",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-23 10:53:55Z",
+    "last_played_vienna": "2026-12-23 11:53:55 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -363,17 +363,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Yes",
-    "title": "Total Mass Retain (Steven Wilson Edit)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 08:32:07Z",
-    "last_played_vienna": "2026-12-07 09:32:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Phil Collins",
     "title": "In the Air Tonight (2015 Remaster)",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 13:11:46Z",
     "last_played_vienna": "2026-12-21 14:11:46 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Solisti e Orchestre del Cinema Italiano",
+    "title": "Harmonica",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-23 04:47:23Z",
+    "last_played_vienna": "2026-12-23 05:47:23 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

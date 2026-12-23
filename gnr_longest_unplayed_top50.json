@@ -88,17 +88,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Meat Loaf",
-    "title": "Bat Out of Hell",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 13:51:47Z",
-    "last_played_vienna": "2026-12-03 14:51:47 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Bobby Caldwell",
     "title": "What You Won't Do for Love",
     "type": "Station-Specific",
@@ -129,17 +118,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-03 16:44:17Z",
     "last_played_vienna": "2026-12-03 17:44:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Branford Marsalis",
-    "title": "The Ruby and The Pearl",
-    "type": "Station-Specific",
-    "play_count_total": 46,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-03 17:48:48Z",
-    "last_played_vienna": "2026-12-03 18:48:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -268,21 +246,10 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 71,
+    "play_count_30d": 68,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Derek & The Dominos",
-    "title": "Layla",
-    "type": "Station-Specific",
-    "play_count_total": 86,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 01:00:33Z",
-    "last_played_vienna": "2026-12-06 02:00:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 05:31:37Z",
     "last_played_vienna": "2026-12-07 06:31:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "No Doubt",
+    "title": "Don't Speak",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:37:37Z",
+    "last_played_vienna": "2026-12-07 06:37:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bobby Hebb",
+    "title": "Sunny",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:42:07Z",
+    "last_played_vienna": "2026-12-07 06:42:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "GoGo Penguin",
+    "title": "Atomised",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 05:46:07Z",
+    "last_played_vienna": "2026-12-07 06:46:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
