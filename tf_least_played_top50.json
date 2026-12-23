@@ -368,7 +368,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-21 23:25:18Z",
     "last_played_vienna": "2026-12-22 00:25:18 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -448,6 +448,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-22 16:40:21Z",
     "last_played_vienna": "2026-12-22 17:40:21 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "France Gall",
+    "title": "Ella, elle l'a (Remasterisé en 2004)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-22 21:31:51Z",
+    "last_played_vienna": "2026-12-22 22:31:51 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -536,17 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Extrabreit",
-    "title": "Für mich soll's rote Rosen regnen (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:26:30Z",
-    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
