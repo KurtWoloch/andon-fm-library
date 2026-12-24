@@ -198,17 +198,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Max Richter",
-    "title": "Quiet",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 11:54:32Z",
-    "last_played_vienna": "2026-12-05 12:54:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "All Blues",
     "type": "Station-Specific",
@@ -246,7 +235,7 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 61,
+    "play_count_30d": 59,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 07:19:37Z",
     "last_played_vienna": "2026-12-07 08:19:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ella Fitzgerald",
+    "title": "Summertime",
+    "type": "Station-Specific",
+    "play_count_total": 17,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:23:07Z",
+    "last_played_vienna": "2026-12-07 08:23:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
