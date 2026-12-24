@@ -72,30 +72,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Daft Punk",
-    "title": "Something About Us",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 17:19:17Z",
-    "last_played_vienna": "2026-12-21 18:19:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Moderat",
-    "title": "Bad Kingdom",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 17:34:17Z",
-    "last_played_vienna": "2026-12-21 18:34:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Talking Heads",
     "title": "This Must Be the Place (Naive Melody) (2005 Remastered LP Version)",
     "type": "Station-Specific",
@@ -116,18 +92,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 18:04:18Z",
     "last_played_vienna": "2026-12-21 19:04:18 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Stardust",
-    "title": "Music Sounds Better With You",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 19:03:17Z",
-    "last_played_vienna": "2026-12-21 20:03:17 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -344,6 +308,42 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 14:40:03Z",
     "last_played_vienna": "2026-12-24 15:40:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Moderat",
+    "title": "Bad Kingdom",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 16:08:32Z",
+    "last_played_vienna": "2026-12-24 17:08:32 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Something About Us",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 16:14:03Z",
+    "last_played_vienna": "2026-12-24 17:14:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Stardust",
+    "title": "Music Sounds Better With You",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 19:29:32Z",
+    "last_played_vienna": "2026-12-24 20:29:32 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
