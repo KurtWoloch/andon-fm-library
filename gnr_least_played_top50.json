@@ -55,17 +55,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Nine Inch Nails",
-    "title": "Head Like A Hole (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-23 08:37:54Z",
-    "last_played_vienna": "2026-12-23 09:37:54 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Spandau Ballet",
     "title": "Gold (2003 Remaster)",
     "type": "Station-Specific",
@@ -176,6 +165,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Nine Inch Nails",
+    "title": "Head Like A Hole (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-24 04:50:00Z",
+    "last_played_vienna": "2026-12-24 05:50:00 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Max Richter",
     "title": "Quiet",
     "type": "Station-Specific",
@@ -247,7 +247,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 06:36:54Z",
     "last_played_vienna": "2026-12-23 07:36:54 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -363,17 +363,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Fleet Foxes",
-    "title": "Mykonos",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 13:24:46Z",
-    "last_played_vienna": "2026-12-21 14:24:46 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Santana",
     "title": "Oye Como Va",
     "type": "Station-Specific",
@@ -404,17 +393,6 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 00:43:00Z",
     "last_played_vienna": "2026-12-24 01:43:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Ben Howard",
-    "title": "Only Love",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 05:07:37Z",
-    "last_played_vienna": "2026-12-07 06:07:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -473,17 +451,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sharon Van Etten",
-    "title": "Seventeen",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 13:02:47Z",
-    "last_played_vienna": "2026-12-21 14:02:47 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Daughter",
     "title": "Youth",
     "type": "Station-Specific",
@@ -511,7 +478,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 04:47:23Z",
     "last_played_vienna": "2026-12-23 05:47:23 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -533,20 +500,53 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 3,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-23 18:20:26Z",
     "last_played_vienna": "2026-12-23 19:20:26 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "No Doubt",
-    "title": "Don't Speak",
+    "artist": "Fleet Foxes",
+    "title": "Mykonos",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 04:22:00Z",
+    "last_played_vienna": "2026-12-24 05:22:00 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Yussef Dayes",
+    "title": "Gelato",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:08:37Z",
+    "last_played_vienna": "2026-12-07 08:08:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Lumineers",
+    "title": "Ho Hey",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:17:07Z",
+    "last_played_vienna": "2026-12-07 08:17:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Antonio Carlos Jobim",
+    "title": "Triste",
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 4,
     "play_count_24h": 0,
-    "last_played": "2026-12-07 05:37:37Z",
-    "last_played_vienna": "2026-12-07 06:37:37 MEZ",
+    "last_played": "2026-12-07 12:19:08Z",
+    "last_played_vienna": "2026-12-07 13:19:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
