@@ -246,7 +246,7 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 65,
+    "play_count_30d": 64,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
@@ -374,17 +374,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Soft Cell",
-    "title": "Tainted Love",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:43:36Z",
-    "last_played_vienna": "2026-12-07 04:43:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Kali Uchis",
     "title": "Loner",
     "type": "Station-Specific",
@@ -415,17 +404,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 04:40:36Z",
     "last_played_vienna": "2026-12-07 05:40:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Steely Dan",
-    "title": "Reelin' In The Years",
-    "type": "Station-Specific",
-    "play_count_total": 14,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:44:06Z",
-    "last_played_vienna": "2026-12-07 05:44:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -517,17 +495,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Doobie Brothers",
-    "title": "What a Fool Believes",
-    "type": "Station-Specific",
-    "play_count_total": 15,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 05:55:07Z",
-    "last_played_vienna": "2026-12-07 06:55:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Lou Rawls",
     "title": "At Last",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 06:24:36Z",
     "last_played_vienna": "2026-12-07 07:24:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 06:54:07Z",
+    "last_played_vienna": "2026-12-07 07:54:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Eric Clapton",
+    "title": "Alberta (Acoustic Live)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:05:06Z",
+    "last_played_vienna": "2026-12-07 08:05:06 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Yussef Dayes",
+    "title": "Gelato",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:08:37Z",
+    "last_played_vienna": "2026-12-07 08:08:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

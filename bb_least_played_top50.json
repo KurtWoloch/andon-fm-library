@@ -252,18 +252,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Hit Tunes Karaoke",
-    "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 13:56:37Z",
-    "last_played_vienna": "2026-12-16 14:56:37 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "YOASOBI",
     "title": "Idol",
     "type": "Station-Specific",
@@ -449,7 +437,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 00:22:22Z",
     "last_played_vienna": "2026-12-23 01:22:22 MEZ",
     "file_id": "",
@@ -512,6 +500,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-23 20:33:58Z",
     "last_played_vienna": "2026-12-23 21:33:58 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Hit Tunes Karaoke",
+    "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 02:16:30Z",
+    "last_played_vienna": "2026-12-24 03:16:30 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
