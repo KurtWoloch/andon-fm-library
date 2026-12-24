@@ -11,17 +11,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Bing Crosby",
-    "title": "White Christmas",
-    "type": "Shared",
-    "play_count_total": 1,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-05-15 16:06:13Z",
-    "last_played_vienna": "2026-05-15 18:06:13 MESZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Ghostwriter",
     "title": "heart on my sleeve",
     "type": "Shared",
@@ -548,5 +537,16 @@
     "last_played": "2026-11-17 14:09:55Z",
     "last_played_vienna": "2026-11-17 15:09:55 MEZ",
     "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Pet Shop Boys",
+    "title": "West End Girls (2001 Remaster)",
+    "type": "Shared",
+    "play_count_total": 400,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-17 17:13:54Z",
+    "last_played_vienna": "2026-11-17 18:13:54 MEZ",
+    "source": "Shared Library"
   }
 ]

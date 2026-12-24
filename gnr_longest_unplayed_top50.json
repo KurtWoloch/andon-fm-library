@@ -187,17 +187,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tomaso Albinoni",
-    "title": "Adagio in G Minor",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 11:45:31Z",
-    "last_played_vienna": "2026-12-05 12:45:31 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "All Blues",
     "type": "Station-Specific",
@@ -235,7 +224,7 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 59,
+    "play_count_30d": 58,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
@@ -251,17 +240,6 @@
     "last_played": "2026-12-06 09:02:04Z",
     "last_played_vienna": "2026-12-06 10:02:04 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Swan Dive",
-    "title": "Butterfly Come Home",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 11:32:05Z",
-    "last_played_vienna": "2026-12-06 12:32:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "THE GOO GOO DOLLS",
@@ -339,72 +317,6 @@
     "last_played": "2026-12-07 01:36:06Z",
     "last_played_vienna": "2026-12-07 02:36:06 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Hapa",
-    "title": "Haleakala",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:30:06Z",
-    "last_played_vienna": "2026-12-07 04:30:06 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Toni Braxton",
-    "title": "Un-Break My Heart",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:38:06Z",
-    "last_played_vienna": "2026-12-07 04:38:06 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kali Uchis",
-    "title": "Loner",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 03:46:36Z",
-    "last_played_vienna": "2026-12-07 04:46:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Swan Dive",
-    "title": "Get Back Together",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:00:36Z",
-    "last_played_vienna": "2026-12-07 05:00:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Anyma",
-    "title": "Beautiful",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:40:36Z",
-    "last_played_vienna": "2026-12-07 05:40:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Phoebe Snow",
-    "title": "Poetry Man",
-    "type": "Station-Specific",
-    "play_count_total": 18,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 04:52:37Z",
-    "last_played_vienna": "2026-12-07 05:52:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Bonnie Raitt",
@@ -547,6 +459,94 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 07:23:07Z",
     "last_played_vienna": "2026-12-07 08:23:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Procol Harum",
+    "title": "A Whiter Shade of Pale (Original Single Version (2007 Remaster))",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 07:43:37Z",
+    "last_played_vienna": "2026-12-07 08:43:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Videoclub",
+    "title": "Mai",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:25:07Z",
+    "last_played_vienna": "2026-12-07 10:25:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Eric Clapton",
+    "title": "Realization (2000 Remaster) (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:32:07Z",
+    "last_played_vienna": "2026-12-07 10:32:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kealii Reichel",
+    "title": "Maunaleo (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 12,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:34:37Z",
+    "last_played_vienna": "2026-12-07 10:34:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Scooter",
+    "title": "Hyper Hyper",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:42:37Z",
+    "last_played_vienna": "2026-12-07 10:42:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Modeselektor",
+    "title": "Evil Twin",
+    "type": "Station-Specific",
+    "play_count_total": 15,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:45:37Z",
+    "last_played_vienna": "2026-12-07 10:45:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "G.Rag & die Landlergschwister",
+    "title": "Odessa",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:49:37Z",
+    "last_played_vienna": "2026-12-07 10:49:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Grimes",
+    "title": "Genesis",
+    "type": "Station-Specific",
+    "play_count_total": 28,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-07 09:57:37Z",
+    "last_played_vienna": "2026-12-07 10:57:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

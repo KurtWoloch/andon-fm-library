@@ -374,17 +374,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Queen",
-    "title": "Thank God It's Christmas",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 14:09:20Z",
-    "last_played_vienna": "2026-12-22 15:09:20 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Manfred Mann's Earth Band",
     "title": "Blinded by the Light",
     "type": "Station-Specific",
@@ -393,17 +382,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-22 16:40:21Z",
     "last_played_vienna": "2026-12-22 17:40:21 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "France Gall",
-    "title": "Ella, elle l'a (Remasterisé en 2004)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 21:31:51Z",
-    "last_played_vienna": "2026-12-22 22:31:51 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 09:13:31Z",
     "last_played_vienna": "2026-12-24 10:13:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Ebo Taylor",
+    "title": "Love And Death",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 09:17:31Z",
+    "last_played_vienna": "2026-12-24 10:17:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Simon & Garfunkel",
+    "title": "Homeward Bound",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 12:31:31Z",
+    "last_played_vienna": "2026-12-24 13:31:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
