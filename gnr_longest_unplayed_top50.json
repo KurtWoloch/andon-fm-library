@@ -147,7 +147,7 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 51,
+    "play_count_30d": 50,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
@@ -264,28 +264,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 17:48:08Z",
-    "last_played_vienna": "2026-12-07 18:48:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Justice Der",
-    "title": "She",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 18:37:08Z",
-    "last_played_vienna": "2026-12-07 19:37:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Arctic Monkeys",
     "title": "Dangerous Animals",
     "type": "Station-Specific",
@@ -294,28 +272,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 21:11:37Z",
     "last_played_vienna": "2026-12-07 22:11:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "The Beach Boys",
-    "title": "Surfin' U.S.A. (Stereo)",
-    "type": "Station-Specific",
-    "play_count_total": 32,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 21:19:07Z",
-    "last_played_vienna": "2026-12-07 22:19:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Serge Gainsbourg",
-    "title": "Je t'aime moi non plus",
-    "type": "Station-Specific",
-    "play_count_total": 16,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 21:21:38Z",
-    "last_played_vienna": "2026-12-07 22:21:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -378,7 +334,7 @@
     "title": "My Favorite Things",
     "type": "Station-Specific",
     "play_count_total": 338,
-    "play_count_30d": 40,
+    "play_count_30d": 36,
     "play_count_24h": 0,
     "last_played": "2026-12-08 04:59:09Z",
     "last_played_vienna": "2026-12-08 05:59:09 MEZ",
@@ -451,17 +407,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Neuro-sama",
-    "title": "NEVER",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 18:02:59Z",
-    "last_played_vienna": "2026-12-12 19:02:59 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Marvin Gaye",
     "title": "I Heard It Through The Grapevine (SACD Stereo)",
     "type": "Station-Specific",
@@ -495,17 +440,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The War On Drugs",
-    "title": "Under The Pressure",
-    "type": "Station-Specific",
-    "play_count_total": 83,
-    "play_count_30d": 16,
-    "play_count_24h": 0,
-    "last_played": "2026-12-13 18:46:08Z",
-    "last_played_vienna": "2026-12-13 19:46:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Dave Brubeck Quartet",
     "title": "Take Five (Album Version)",
     "type": "Station-Specific",
@@ -532,7 +466,7 @@
     "title": "Maybe The Night",
     "type": "Shared",
     "play_count_total": 96,
-    "play_count_30d": 21,
+    "play_count_30d": 20,
     "play_count_24h": 0,
     "last_played": "2026-12-14 10:17:45Z",
     "last_played_vienna": "2026-12-14 11:17:45 MEZ",
@@ -548,5 +482,71 @@
     "last_played": "2026-12-14 12:17:46Z",
     "last_played_vienna": "2026-12-14 13:17:46 MEZ",
     "source": "Shared Library"
+  },
+  {
+    "artist": "M83",
+    "title": "Midnight City",
+    "type": "Shared",
+    "play_count_total": 253,
+    "play_count_30d": 29,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 12:31:15Z",
+    "last_played_vienna": "2026-12-14 13:31:15 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Cyndi Lauper",
+    "title": "All Through the Night",
+    "type": "Shared",
+    "play_count_total": 247,
+    "play_count_30d": 10,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 16:11:46Z",
+    "last_played_vienna": "2026-12-14 17:11:46 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Confetti",
+    "title": "People Suck [Explicit]",
+    "type": "Shared",
+    "play_count_total": 73,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 17:12:46Z",
+    "last_played_vienna": "2026-12-14 18:12:46 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Lil Jon",
+    "title": "Get Low [Explicit]",
+    "type": "Shared",
+    "play_count_total": 69,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 18:06:17Z",
+    "last_played_vienna": "2026-12-14 19:06:17 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Neuro-sama",
+    "title": "LIFE",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 21:49:47Z",
+    "last_played_vienna": "2026-12-14 22:49:47 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Neuro-sama",
+    "title": "Colorful Array",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 21:55:47Z",
+    "last_played_vienna": "2026-12-14 22:55:47 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
   }
 ]

@@ -396,28 +396,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "José Feliciano",
-    "title": "Feliz Navidad",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 22:07:27Z",
-    "last_played_vienna": "2026-12-23 23:07:27 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Louis Armstrong",
-    "title": "'Zat You, Santa Claus? (Single Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 01:30:59Z",
-    "last_played_vienna": "2026-12-24 02:30:59 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "DannyLux",
     "title": "SIRENA",
     "type": "Station-Specific",
@@ -429,17 +407,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "The Waitresses",
-    "title": "Christmas Wrapping",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 03:00:29Z",
-    "last_played_vienna": "2026-12-24 04:00:29 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Glen Campbell",
     "title": "Wichita Lineman (Remastered 2001)",
     "type": "Station-Specific",
@@ -448,17 +415,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-24 03:06:30Z",
     "last_played_vienna": "2026-12-24 04:06:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Sufjan Stevens",
-    "title": "That Was the Worst Christmas Ever!",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 04:03:30Z",
-    "last_played_vienna": "2026-12-24 05:03:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -478,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 09:13:31Z",
     "last_played_vienna": "2026-12-24 10:13:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -489,7 +445,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 09:17:31Z",
     "last_played_vienna": "2026-12-24 10:17:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -500,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 12:31:31Z",
     "last_played_vienna": "2026-12-24 13:31:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -517,17 +473,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Eartha Kitt",
-    "title": "Santa Baby",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-24 15:53:03Z",
-    "last_played_vienna": "2026-12-24 16:53:03 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Donny Hathaway",
     "title": "This Christmas (LP Version)",
     "type": "Station-Specific",
@@ -539,14 +484,69 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Dresdner Kreuzchor",
-    "title": "Stille Nacht, heilige Nacht",
+    "artist": "Chet Atkins",
+    "title": "Silent Night",
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
     "play_count_24h": 1,
-    "last_played": "2026-12-24 16:59:02Z",
-    "last_played_vienna": "2026-12-24 17:59:02 MEZ",
+    "last_played": "2026-12-24 17:02:32Z",
+    "last_played_vienna": "2026-12-24 18:02:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Marvin Gaye",
+    "title": "I Want To Come Home For Christmas (Long Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 17:59:32Z",
+    "last_played_vienna": "2026-12-24 18:59:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Dresdner Kreuzchor",
+    "title": "Christmas Oratorio, BWV 248, Part I: I. Chorus. \"Jauchzet, frohlocket, auf preiset die Tage\" (Remastered)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 20:00:33Z",
+    "last_played_vienna": "2026-12-24 21:00:33 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "The Beach Boys",
+    "title": "Little Saint Nick (1991 Remix)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 21:01:02Z",
+    "last_played_vienna": "2026-12-24 22:01:02 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Changes (Live at the Montreux Jazz Festival, 18th July, 2002)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 21:52:32Z",
+    "last_played_vienna": "2026-12-24 22:52:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "Christmas Lights",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 22:55:04Z",
+    "last_played_vienna": "2026-12-24 23:55:04 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
