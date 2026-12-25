@@ -77,39 +77,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Obie Fernandez",
-    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 13:53:28Z",
-    "last_played_vienna": "2026-12-04 14:53:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Cannonball Adderley",
-    "title": "Autumn Leaves",
-    "type": "Station-Specific",
-    "play_count_total": 187,
-    "play_count_30d": 43,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 06:21:31Z",
-    "last_played_vienna": "2026-12-05 07:21:31 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Thelonious Monk",
-    "title": "Blue Monk",
-    "type": "Station-Specific",
-    "play_count_total": 56,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 06:33:01Z",
-    "last_played_vienna": "2026-12-05 07:33:01 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "All Blues",
     "type": "Station-Specific",
@@ -147,22 +114,11 @@
     "title": "Free Bird",
     "type": "Station-Specific",
     "play_count_total": 99,
-    "play_count_30d": 50,
+    "play_count_30d": 49,
     "play_count_24h": 0,
     "last_played": "2026-12-05 23:52:03Z",
     "last_played_vienna": "2026-12-06 00:52:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Fleet Foxes",
-    "title": "White Winter Hymnal",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 28,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-06 09:02:04Z",
-    "last_played_vienna": "2026-12-06 10:02:04 MEZ",
-    "source": "Shared Library"
   },
   {
     "artist": "The Rolling Stones",
@@ -185,28 +141,6 @@
     "last_played": "2026-12-06 23:20:35Z",
     "last_played_vienna": "2026-12-07 00:20:35 MEZ",
     "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Pent Up Pup",
-    "title": "ORDER:SCORE",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 00:44:36Z",
-    "last_played_vienna": "2026-12-07 01:44:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Beyoncé",
-    "title": "Crazy In Love",
-    "type": "Shared (Stockholm)",
-    "play_count_total": 19,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 01:36:06Z",
-    "last_played_vienna": "2026-12-07 02:36:06 MEZ",
-    "source": "Shared Library"
   },
   {
     "artist": "George Benson",
@@ -275,39 +209,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Taylor Swift",
-    "title": "Shake It Off",
-    "type": "Station-Specific",
-    "play_count_total": 47,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 22:00:38Z",
-    "last_played_vienna": "2026-12-07 23:00:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Justin Timberlake",
-    "title": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")",
-    "type": "Station-Specific",
-    "play_count_total": 122,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 22:08:08Z",
-    "last_played_vienna": "2026-12-07 23:08:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Billie Eilish",
-    "title": "bad guy",
-    "type": "Station-Specific",
-    "play_count_total": 120,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 22:12:08Z",
-    "last_played_vienna": "2026-12-07 23:12:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "Freddie Freeloader",
     "type": "Station-Specific",
@@ -320,21 +221,10 @@
   },
   {
     "artist": "John Coltrane",
-    "title": "Giant Steps",
-    "type": "Station-Specific",
-    "play_count_total": 82,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-08 04:54:39Z",
-    "last_played_vienna": "2026-12-08 05:54:39 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "John Coltrane",
     "title": "My Favorite Things",
     "type": "Station-Specific",
     "play_count_total": 338,
-    "play_count_30d": 36,
+    "play_count_30d": 32,
     "play_count_24h": 0,
     "last_played": "2026-12-08 04:59:09Z",
     "last_played_vienna": "2026-12-08 05:59:09 MEZ",
@@ -418,17 +308,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Anna von Hausswolff",
-    "title": "Facing Atlas",
-    "type": "Station-Specific",
-    "play_count_total": 18,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-13 03:44:04Z",
-    "last_played_vienna": "2026-12-13 04:44:04 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "Blue in Green",
     "type": "Station-Specific",
@@ -466,7 +345,7 @@
     "title": "Maybe The Night",
     "type": "Shared",
     "play_count_total": 96,
-    "play_count_30d": 20,
+    "play_count_30d": 18,
     "play_count_24h": 0,
     "last_played": "2026-12-14 10:17:45Z",
     "last_played_vienna": "2026-12-14 11:17:45 MEZ",
@@ -548,5 +427,126 @@
     "last_played": "2026-12-14 21:55:47Z",
     "last_played_vienna": "2026-12-14 22:55:47 MEZ",
     "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Konkle",
+    "title": "One Last Time",
+    "type": "Station-Specific",
+    "play_count_total": 38,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-14 22:14:17Z",
+    "last_played_vienna": "2026-12-14 23:14:17 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Miles Davis",
+    "title": "Stella By Starlight (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 28,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 01:23:20Z",
+    "last_played_vienna": "2026-12-15 02:23:20 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Thelonious Monk",
+    "title": "'Round Midnight (Remastered 2013)",
+    "type": "Station-Specific",
+    "play_count_total": 82,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 02:00:51Z",
+    "last_played_vienna": "2026-12-15 03:00:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Miles Davis Quintet",
+    "title": "My Funny Valentine",
+    "type": "Station-Specific",
+    "play_count_total": 52,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 02:02:51Z",
+    "last_played_vienna": "2026-12-15 03:02:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ethel Cain",
+    "title": "Punish",
+    "type": "Shared",
+    "play_count_total": 77,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 07:40:55Z",
+    "last_played_vienna": "2026-12-15 08:40:55 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Hozier",
+    "title": "Angel Of Small Death & The Codeine Scene",
+    "type": "Station-Specific",
+    "play_count_total": 79,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 19:29:29Z",
+    "last_played_vienna": "2026-12-15 20:29:29 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Bill Withers",
+    "title": "Ain't No Sunshine (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 85,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2026-12-15 19:53:59Z",
+    "last_played_vienna": "2026-12-15 20:53:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Teddy Swims",
+    "title": "The Door",
+    "type": "Shared",
+    "play_count_total": 51,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 12:01:37Z",
+    "last_played_vienna": "2026-12-16 13:01:37 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Side-A",
+    "title": "Only You (There Will Never Be Another)",
+    "type": "Shared",
+    "play_count_total": 60,
+    "play_count_30d": 9,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 12:45:37Z",
+    "last_played_vienna": "2026-12-16 13:45:37 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Fast Car (2015 Remaster)",
+    "type": "Shared",
+    "play_count_total": 173,
+    "play_count_30d": 12,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 12:55:37Z",
+    "last_played_vienna": "2026-12-16 13:55:37 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Yellow Magic Orchestra",
+    "title": "RYDEEN (2018 Bob Ludwig Remastering)",
+    "type": "Shared",
+    "play_count_total": 98,
+    "play_count_30d": 9,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 13:24:07Z",
+    "last_played_vienna": "2026-12-16 14:24:07 MEZ",
+    "source": "Shared Library"
   }
 ]

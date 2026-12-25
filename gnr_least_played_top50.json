@@ -44,17 +44,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Obie Fernandez",
-    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 13:53:28Z",
-    "last_played_vienna": "2026-12-04 14:53:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Nine Inch Nails",
     "title": "Head Like A Hole (Album Version)",
     "type": "Station-Specific",
@@ -126,7 +115,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 14:39:02Z",
     "last_played_vienna": "2026-12-24 15:39:02 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -137,7 +126,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 15:04:03Z",
     "last_played_vienna": "2026-12-24 16:04:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -148,7 +137,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 17:17:03Z",
     "last_played_vienna": "2026-12-24 18:17:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -184,6 +173,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-25 09:12:35Z",
     "last_played_vienna": "2026-12-25 10:12:35 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Obie Fernandez",
+    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 15:55:05Z",
+    "last_played_vienna": "2026-12-25 16:55:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -269,7 +269,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 14:20:32Z",
     "last_played_vienna": "2026-12-24 15:20:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -280,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 15:26:03Z",
     "last_played_vienna": "2026-12-24 16:26:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -291,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 16:48:04Z",
     "last_played_vienna": "2026-12-24 17:48:04 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -302,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-24 20:27:04Z",
     "last_played_vienna": "2026-12-24 21:27:04 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -401,7 +401,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 14:09:33Z",
     "last_played_vienna": "2026-12-24 15:09:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -412,7 +412,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 16:24:32Z",
     "last_played_vienna": "2026-12-24 17:24:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -478,7 +478,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 14:30:03Z",
     "last_played_vienna": "2026-12-24 15:30:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -489,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 14:48:32Z",
     "last_played_vienna": "2026-12-24 15:48:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -500,7 +500,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 16:30:32Z",
     "last_played_vienna": "2026-12-24 17:30:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
