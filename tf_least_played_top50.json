@@ -407,39 +407,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Mahalia Jackson",
-    "title": "Silent Night, Holy Night (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 23:15:58Z",
-    "last_played_vienna": "2026-12-24 00:15:58 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Chuck Berry",
-    "title": "Run Rudolph Run",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 00:11:59Z",
-    "last_played_vienna": "2026-12-24 01:11:59 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Vince Guaraldi Trio",
-    "title": "Skating (Remastered 2012)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 00:57:59Z",
-    "last_played_vienna": "2026-12-24 01:57:59 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Louis Armstrong",
     "title": "'Zat You, Santa Claus? (Single Version)",
     "type": "Station-Specific",
@@ -500,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 09:01:31Z",
     "last_played_vienna": "2026-12-24 10:01:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +514,39 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 15:04:31Z",
     "last_played_vienna": "2026-12-24 16:04:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Eartha Kitt",
+    "title": "Santa Baby",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 15:53:03Z",
+    "last_played_vienna": "2026-12-24 16:53:03 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Donny Hathaway",
+    "title": "This Christmas (LP Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 16:07:32Z",
+    "last_played_vienna": "2026-12-24 17:07:32 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Dresdner Kreuzchor",
+    "title": "Stille Nacht, heilige Nacht",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 16:59:02Z",
+    "last_played_vienna": "2026-12-24 17:59:02 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

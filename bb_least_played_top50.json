@@ -60,18 +60,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Faber",
-    "title": "Alles Gute",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 18:04:18Z",
-    "last_played_vienna": "2026-12-21 19:04:18 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "N.W.A",
     "title": "Express Yourself",
     "type": "Station-Specific",
@@ -89,7 +77,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 08:01:02Z",
     "last_played_vienna": "2026-12-24 09:01:02 MEZ",
     "file_id": "",
@@ -101,7 +89,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 08:03:31Z",
     "last_played_vienna": "2026-12-24 09:03:31 MEZ",
     "file_id": "",
@@ -128,18 +116,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-23 13:53:11Z",
     "last_played_vienna": "2026-11-23 14:53:11 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "KALUSH",
-    "title": "Stefania (Kalush Orchestra)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 10:59:16Z",
-    "last_played_vienna": "2026-12-21 11:59:16 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -216,18 +192,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Element Of Crime",
-    "title": "Weißes Papier",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 1,
-    "last_played": "2026-12-24 14:40:03Z",
-    "last_played_vienna": "2026-12-24 15:40:03 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Moderat",
     "title": "Bad Kingdom",
     "type": "Station-Specific",
@@ -300,6 +264,18 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Faber",
+    "title": "Alles Gute",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 07:50:05Z",
+    "last_played_vienna": "2026-12-25 08:50:05 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "K.I.Z",
     "title": "Ich bin Adolf Hitler",
     "type": "Station-Specific",
@@ -316,7 +292,7 @@
     "title": "Smooth Criminal",
     "type": "Station-Specific",
     "play_count_total": 3,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-11-25 07:12:17Z",
     "last_played_vienna": "2026-11-25 08:12:17 MEZ",
@@ -524,6 +500,30 @@
     "play_count_24h": 1,
     "last_played": "2026-12-25 03:14:34Z",
     "last_played_vienna": "2026-12-25 04:14:34 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "KALUSH",
+    "title": "Stefania (Kalush Orchestra)",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 06:50:05Z",
+    "last_played_vienna": "2026-12-25 07:50:05 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Element Of Crime",
+    "title": "Weißes Papier",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 2,
+    "last_played": "2026-12-25 08:51:35Z",
+    "last_played_vienna": "2026-12-25 09:51:35 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
