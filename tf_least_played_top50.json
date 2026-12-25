@@ -401,7 +401,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 22:07:27Z",
     "last_played_vienna": "2026-12-23 23:07:27 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -412,7 +412,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 23:15:58Z",
     "last_played_vienna": "2026-12-24 00:15:58 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -423,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 00:11:59Z",
     "last_played_vienna": "2026-12-24 01:11:59 MEZ",
     "source": "Scraper Logs (TF Play History)"

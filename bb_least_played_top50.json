@@ -60,30 +60,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Jschlatt",
-    "title": "It's the Most Wonderful Time of the Year",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 12:33:47Z",
-    "last_played_vienna": "2026-12-21 13:33:47 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Talking Heads",
-    "title": "This Must Be the Place (Naive Melody) (2005 Remastered LP Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 17:39:47Z",
-    "last_played_vienna": "2026-12-21 18:39:47 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Faber",
     "title": "Alles Gute",
     "type": "Station-Specific",
@@ -92,18 +68,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 18:04:18Z",
     "last_played_vienna": "2026-12-21 19:04:18 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Kraftwerk",
-    "title": "Das Model",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 19:12:17Z",
-    "last_played_vienna": "2026-12-21 20:12:17 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -168,18 +132,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "City",
-    "title": "Am Fenster",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 10:01:16Z",
-    "last_played_vienna": "2026-12-21 11:01:16 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "KALUSH",
     "title": "Stefania (Kalush Orchestra)",
     "type": "Station-Specific",
@@ -200,18 +152,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 16:10:47Z",
     "last_played_vienna": "2026-12-21 17:10:47 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Michael Jackson",
-    "title": "Stranger in Moscow",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 07:37:19Z",
-    "last_played_vienna": "2026-12-22 08:37:19 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -344,6 +284,42 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 19:29:32Z",
     "last_played_vienna": "2026-12-24 20:29:32 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Talking Heads",
+    "title": "This Must Be the Place (Naive Melody) (2005 Remastered LP Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 21:50:03Z",
+    "last_played_vienna": "2026-12-24 22:50:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Kraftwerk",
+    "title": "Das Model",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 22:32:33Z",
+    "last_played_vienna": "2026-12-24 23:32:33 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Jschlatt",
+    "title": "It's the Most Wonderful Time of the Year",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 00:31:03Z",
+    "last_played_vienna": "2026-12-25 01:31:03 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -485,7 +461,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 20:25:57Z",
     "last_played_vienna": "2026-12-23 21:25:57 MEZ",
     "file_id": "",
@@ -497,7 +473,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-23 20:33:58Z",
     "last_played_vienna": "2026-12-23 21:33:58 MEZ",
     "file_id": "",
@@ -524,6 +500,30 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 03:33:00Z",
     "last_played_vienna": "2026-12-24 04:33:00 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Stranger in Moscow",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 22:46:03Z",
+    "last_played_vienna": "2026-12-24 23:46:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "City",
+    "title": "Am Fenster",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 00:19:03Z",
+    "last_played_vienna": "2026-12-25 01:19:03 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
