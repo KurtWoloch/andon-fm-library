@@ -473,23 +473,12 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Marvin Gaye",
-    "title": "I Want To Come Home For Christmas (Long Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-24 17:59:32Z",
-    "last_played_vienna": "2026-12-24 18:59:32 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Dresdner Kreuzchor",
     "title": "Christmas Oratorio, BWV 248, Part I: I. Chorus. \"Jauchzet, frohlocket, auf preiset die Tage\" (Remastered)",
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 20:00:33Z",
     "last_played_vienna": "2026-12-24 21:00:33 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -500,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 21:01:02Z",
     "last_played_vienna": "2026-12-24 22:01:02 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-08-31 18:46:20Z",
     "last_played_vienna": "2026-08-31 20:46:20 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Rock appetizers",
+    "title": "Child in Time (Special Version)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-09-22 21:18:30Z",
+    "last_played_vienna": "2026-09-22 23:18:30 MESZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

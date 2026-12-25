@@ -319,17 +319,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "John T. Williams",
-    "title": "Anything Goes",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-16 05:14:34Z",
-    "last_played_vienna": "2026-10-16 07:14:34 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Weird Al Yankovic",
     "title": "Ode to a Superhero (Parody of \"Piano Man\" by Billy Joel)",
     "type": "Station-Specific",
@@ -404,17 +393,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-18 11:27:56Z",
     "last_played_vienna": "2026-10-18 13:27:56 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Tom Jones",
-    "title": "Cwm Rhondda",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-18 13:57:57Z",
-    "last_played_vienna": "2026-10-18 15:57:57 MESZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-23 21:44:32Z",
     "last_played_vienna": "2026-10-23 23:44:32 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Mree",
+    "title": "Into the Well",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-25 11:01:43Z",
+    "last_played_vienna": "2026-10-25 12:01:43 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Obie Fernandez",
+    "title": "Naked",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-25 13:18:43Z",
+    "last_played_vienna": "2026-10-25 14:18:43 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

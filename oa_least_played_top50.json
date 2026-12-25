@@ -154,17 +154,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Bing Crosby",
-    "title": "White Christmas",
-    "type": "Shared",
-    "play_count_total": 5,
-    "play_count_30d": 4,
-    "play_count_24h": 2,
-    "last_played": "2026-12-25 12:30:35Z",
-    "last_played_vienna": "2026-12-25 13:30:35 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "LCD Soundsystem",
     "title": "Dance Yrself Clean",
     "type": "Station-Specific",
@@ -264,6 +253,17 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "type": "Shared",
+    "play_count_total": 6,
+    "play_count_30d": 5,
+    "play_count_24h": 3,
+    "last_played": "2026-12-25 18:12:06Z",
+    "last_played_vienna": "2026-12-25 19:12:06 MEZ",
+    "source": "Shared Library"
+  },
+  {
     "artist": "Tom Konkle",
     "title": "Capital of Gold and Glass",
     "type": "Station-Specific",
@@ -291,7 +291,7 @@
     "type": "Shared",
     "play_count_total": 7,
     "play_count_30d": 6,
-    "play_count_24h": 3,
+    "play_count_24h": 2,
     "last_played": "2026-12-25 12:18:05Z",
     "last_played_vienna": "2026-12-25 13:18:05 MEZ",
     "source": "Shared Library"
@@ -302,7 +302,7 @@
     "type": "Shared",
     "play_count_total": 8,
     "play_count_30d": 7,
-    "play_count_24h": 3,
+    "play_count_24h": 2,
     "last_played": "2026-12-25 12:03:05Z",
     "last_played_vienna": "2026-12-25 13:03:05 MEZ",
     "source": "Shared Library"
@@ -510,7 +510,7 @@
     "title": "BOW AND ARROW",
     "type": "Station-Specific",
     "play_count_total": 16,
-    "play_count_30d": 13,
+    "play_count_30d": 12,
     "play_count_24h": 0,
     "last_played": "2026-12-24 01:29:29Z",
     "last_played_vienna": "2026-12-24 02:29:29 MEZ",
@@ -533,7 +533,7 @@
     "type": "Shared",
     "play_count_total": 17,
     "play_count_30d": 12,
-    "play_count_24h": 3,
+    "play_count_24h": 2,
     "last_played": "2026-12-25 05:08:34Z",
     "last_played_vienna": "2026-12-25 06:08:34 MEZ",
     "source": "Shared Library"
