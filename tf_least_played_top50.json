@@ -434,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 00:57:59Z",
     "last_played_vienna": "2026-12-24 01:57:59 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -445,20 +445,9 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 01:30:59Z",
     "last_played_vienna": "2026-12-24 02:30:59 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Otis Redding",
-    "title": "Merry Christmas Baby (LP Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-24 02:01:29Z",
-    "last_played_vienna": "2026-12-24 03:01:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -467,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 02:27:29Z",
     "last_played_vienna": "2026-12-24 03:27:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -478,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 03:00:29Z",
     "last_played_vienna": "2026-12-24 04:00:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -489,7 +478,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 03:06:30Z",
     "last_played_vienna": "2026-12-24 04:06:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -500,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 04:03:30Z",
     "last_played_vienna": "2026-12-24 05:03:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 12:31:31Z",
     "last_played_vienna": "2026-12-24 13:31:31 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Paul McCartney",
+    "title": "Wonderful Christmastime [Full Length Version] (Remastered)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 15:04:31Z",
+    "last_played_vienna": "2026-12-24 16:04:31 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

@@ -77,17 +77,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Neuro-sama",
-    "title": "Pattern Recognition (feat. ODDEEO)",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-04 07:35:57Z",
-    "last_played_vienna": "2026-12-04 08:35:57 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Obie Fernandez",
     "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
     "type": "Station-Specific",
@@ -253,50 +242,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "ROSALÍA",
-    "title": "Berghain",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 11:33:37Z",
-    "last_played_vienna": "2026-12-07 12:33:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Manhattan Jazz Band",
-    "title": "You Are the Sunshine of My Life",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:14:07Z",
-    "last_played_vienna": "2026-12-07 13:14:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Antonio Carlos Jobim",
-    "title": "Triste",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:19:08Z",
-    "last_played_vienna": "2026-12-07 13:19:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Bebel Gilberto",
-    "title": "So Nice (Summer Samba)",
-    "type": "Station-Specific",
-    "play_count_total": 24,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:21:37Z",
-    "last_played_vienna": "2026-12-07 13:21:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Grand Corps Malade",
     "title": "Mais je t'aime",
     "type": "Station-Specific",
@@ -316,17 +261,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-07 12:29:37Z",
     "last_played_vienna": "2026-12-07 13:29:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Margaret Glaspy",
-    "title": "Michigan",
-    "type": "Station-Specific",
-    "play_count_total": 76,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 13:09:07Z",
-    "last_played_vienna": "2026-12-07 14:09:07 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -466,7 +400,7 @@
     "title": "My Favorite Things",
     "type": "Station-Specific",
     "play_count_total": 338,
-    "play_count_30d": 49,
+    "play_count_30d": 44,
     "play_count_24h": 0,
     "last_played": "2026-12-08 04:59:09Z",
     "last_played_vienna": "2026-12-08 05:59:09 MEZ",
@@ -547,6 +481,72 @@
     "play_count_24h": 0,
     "last_played": "2026-12-12 18:02:59Z",
     "last_played_vienna": "2026-12-12 19:02:59 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Marvin Gaye",
+    "title": "I Heard It Through The Grapevine (SACD Stereo)",
+    "type": "Station-Specific",
+    "play_count_total": 68,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 00:35:02Z",
+    "last_played_vienna": "2026-12-13 01:35:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Emitt Rhodes",
+    "title": "Somebody Made For Me",
+    "type": "Station-Specific",
+    "play_count_total": 65,
+    "play_count_30d": 10,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 00:42:01Z",
+    "last_played_vienna": "2026-12-13 01:42:01 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Anna von Hausswolff",
+    "title": "Facing Atlas",
+    "type": "Station-Specific",
+    "play_count_total": 18,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 03:44:04Z",
+    "last_played_vienna": "2026-12-13 04:44:04 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Miles Davis",
+    "title": "Blue in Green",
+    "type": "Station-Specific",
+    "play_count_total": 97,
+    "play_count_30d": 4,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 08:15:36Z",
+    "last_played_vienna": "2026-12-13 09:15:36 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The War On Drugs",
+    "title": "Under The Pressure",
+    "type": "Station-Specific",
+    "play_count_total": 83,
+    "play_count_30d": 16,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 18:46:08Z",
+    "last_played_vienna": "2026-12-13 19:46:08 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ramin Djawadi",
+    "title": "Exit Music (For a Film)",
+    "type": "Station-Specific",
+    "play_count_total": 28,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-13 20:42:10Z",
+    "last_played_vienna": "2026-12-13 21:42:10 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

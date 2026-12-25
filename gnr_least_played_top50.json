@@ -71,7 +71,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 04:50:00Z",
     "last_played_vienna": "2026-12-24 05:50:00 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -96,17 +96,6 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 22:44:33Z",
     "last_played_vienna": "2026-12-24 23:44:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "ROSALÍA",
-    "title": "Berghain",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 11:33:37Z",
-    "last_played_vienna": "2026-12-07 12:33:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -137,7 +126,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 00:59:30Z",
     "last_played_vienna": "2026-12-24 01:59:30 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -269,7 +258,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 00:43:00Z",
     "last_played_vienna": "2026-12-24 01:43:00 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -338,6 +327,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 23:03:03Z",
     "last_played_vienna": "2026-12-25 00:03:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "ROSALÍA",
+    "title": "Berghain",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-25 00:59:33Z",
+    "last_played_vienna": "2026-12-25 01:59:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -451,17 +451,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Antonio Carlos Jobim",
-    "title": "Triste",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:19:08Z",
-    "last_played_vienna": "2026-12-07 13:19:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "John Coltrane",
     "title": "Equinox",
     "type": "Station-Specific",
@@ -489,7 +478,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-24 04:17:30Z",
     "last_played_vienna": "2026-12-24 05:17:30 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -500,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-24 14:30:03Z",
     "last_played_vienna": "2026-12-24 15:30:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-24 22:37:33Z",
     "last_played_vienna": "2026-12-24 23:37:33 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Astrud Gilberto",
+    "title": "Água de Beber",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-24 23:11:33Z",
+    "last_played_vienna": "2026-12-25 00:11:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
