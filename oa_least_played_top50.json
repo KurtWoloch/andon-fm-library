@@ -132,17 +132,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Dilla",
-    "title": "photosynthese",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 20:16:37Z",
-    "last_played_vienna": "2026-12-07 21:16:37 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Neuro-sama",
     "title": "Pattern Recognition (feat. ODDEEO)",
     "type": "Station-Specific",
@@ -220,6 +209,17 @@
     "source": "Shared Library"
   },
   {
+    "artist": "Dilla",
+    "title": "photosynthese",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 23:00:40Z",
+    "last_played_vienna": "2026-12-27 00:00:40 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
     "artist": "Tom Konkle",
     "title": "Capital of Gold and Glass",
     "type": "Station-Specific",
@@ -280,7 +280,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 8,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-26 08:54:38Z",
     "last_played_vienna": "2026-12-26 09:54:38 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -291,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 8,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-26 09:11:08Z",
     "last_played_vienna": "2026-12-26 10:11:08 MEZ",
     "source": "Scraper Logs (OA Play History)"
