@@ -352,17 +352,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Manfred Mann's Earth Band",
-    "title": "Blinded by the Light",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 16:40:21Z",
-    "last_played_vienna": "2026-12-22 17:40:21 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Coldplay",
     "title": "Adventure of a Lifetime",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-10-21 22:06:16Z",
     "last_played_vienna": "2026-10-22 00:06:16 MESZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Buckcherry",
+    "title": "Crazy Bitch",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-10 18:31:10Z",
+    "last_played_vienna": "2026-11-10 19:31:10 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
