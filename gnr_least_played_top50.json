@@ -209,17 +209,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "ROSALÍA",
-    "title": "Berghain",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 00:59:33Z",
-    "last_played_vienna": "2026-12-25 01:59:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Justice Der",
     "title": "She",
     "type": "Station-Specific",
@@ -363,6 +352,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "ROSALÍA",
+    "title": "Berghain",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 11:33:39Z",
+    "last_played_vienna": "2026-12-26 12:33:39 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "John Coltrane",
     "title": "Equinox",
     "type": "Station-Specific",
@@ -495,23 +495,12 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Antonio Carlos Jobim",
-    "title": "Triste",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 02:12:33Z",
-    "last_played_vienna": "2026-12-25 03:12:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Neuro-sama",
     "title": "NEVER",
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 12:53:05Z",
     "last_played_vienna": "2026-12-25 13:53:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-26 04:12:08Z",
     "last_played_vienna": "2026-12-26 05:12:08 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Solisti e Orchestre del Cinema Italiano",
+    "title": "Harmonica",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 09:07:09Z",
+    "last_played_vienna": "2026-12-26 10:07:09 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

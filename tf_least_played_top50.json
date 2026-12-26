@@ -429,23 +429,12 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Crowded House",
-    "title": "Weather With You",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 01:15:03Z",
-    "last_played_vienna": "2026-12-25 02:15:03 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "La Zarra",
     "title": "Santa Baby",
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 13:02:05Z",
     "last_played_vienna": "2026-12-25 14:02:05 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-19 13:31:02Z",
     "last_played_vienna": "2026-11-19 14:31:02 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Extrabreit",
+    "title": "Für mich soll's rote Rosen regnen (Live)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 14:26:30Z",
+    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

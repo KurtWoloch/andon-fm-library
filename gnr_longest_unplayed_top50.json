@@ -143,28 +143,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Grand Corps Malade",
-    "title": "Mais je t'aime",
-    "type": "Station-Specific",
-    "play_count_total": 11,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:25:07Z",
-    "last_played_vienna": "2026-12-07 13:25:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Diana Krall",
-    "title": "Dancing In The Dark",
-    "type": "Station-Specific",
-    "play_count_total": 36,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 12:29:37Z",
-    "last_played_vienna": "2026-12-07 13:29:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Måneskin",
     "title": "Torna a casa",
     "type": "Station-Specific",
@@ -202,7 +180,7 @@
     "title": "My Favorite Things",
     "type": "Station-Specific",
     "play_count_total": 338,
-    "play_count_30d": 15,
+    "play_count_30d": 11,
     "play_count_24h": 0,
     "last_played": "2026-12-08 04:59:09Z",
     "last_played_vienna": "2026-12-08 05:59:09 MEZ",
@@ -301,7 +279,7 @@
     "title": "Maybe The Night",
     "type": "Shared",
     "play_count_total": 96,
-    "play_count_30d": 12,
+    "play_count_30d": 10,
     "play_count_24h": 0,
     "last_played": "2026-12-14 10:17:45Z",
     "last_played_vienna": "2026-12-14 11:17:45 MEZ",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-16 13:49:08Z",
     "last_played_vienna": "2026-12-16 14:49:08 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Tinashe",
+    "title": "Nasty",
+    "type": "Shared",
+    "play_count_total": 33,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 14:09:07Z",
+    "last_played_vienna": "2026-12-16 15:09:07 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Megadeth",
+    "title": "Tipping Point",
+    "type": "Shared",
+    "play_count_total": 40,
+    "play_count_30d": 10,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 14:58:08Z",
+    "last_played_vienna": "2026-12-16 15:58:08 MEZ",
     "source": "Shared Library"
   }
 ]

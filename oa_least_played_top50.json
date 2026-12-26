@@ -214,7 +214,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 14:34:35Z",
     "last_played_vienna": "2026-12-25 15:34:35 MEZ",
     "source": "Scraper Logs (OA Play History)"
@@ -225,7 +225,7 @@
     "type": "Shared",
     "play_count_total": 6,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-25 18:12:06Z",
     "last_played_vienna": "2026-12-25 19:12:06 MEZ",
     "source": "Shared Library"
@@ -269,7 +269,7 @@
     "type": "Shared",
     "play_count_total": 7,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 12:18:05Z",
     "last_played_vienna": "2026-12-25 13:18:05 MEZ",
     "source": "Shared Library"
@@ -324,7 +324,7 @@
     "type": "Shared",
     "play_count_total": 9,
     "play_count_30d": 8,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-25 16:59:36Z",
     "last_played_vienna": "2026-12-25 17:59:36 MEZ",
     "source": "Shared Library"
@@ -335,7 +335,7 @@
     "type": "Shared",
     "play_count_total": 9,
     "play_count_30d": 8,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2026-12-26 01:56:07Z",
     "last_played_vienna": "2026-12-26 02:56:07 MEZ",
     "source": "Shared Library"
