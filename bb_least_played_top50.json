@@ -132,18 +132,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Stromae",
-    "title": "Alors On Danse",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 03:53:30Z",
-    "last_played_vienna": "2026-12-24 04:53:30 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Air",
     "title": "La femme d'argent",
     "type": "Station-Specific",
@@ -420,6 +408,18 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
+    "artist": "Stromae",
+    "title": "Alors On Danse",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 18:38:40Z",
+    "last_played_vienna": "2026-12-26 19:38:40 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
     "artist": "SUV WHATEVER",
     "title": "Dein Pimmel Geht Mir Nicht Mehr Aus Dem Kopf",
     "type": "Station-Specific",
@@ -496,7 +496,7 @@
     "title": "We Are The Champions",
     "type": "Station-Specific",
     "play_count_total": 4,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-12-02 07:31:36Z",
     "last_played_vienna": "2026-12-02 08:31:36 MEZ",
@@ -533,7 +533,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 17:54:07Z",
     "last_played_vienna": "2026-12-25 18:54:07 MEZ",
     "file_id": "",
@@ -545,7 +545,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 18:12:06Z",
     "last_played_vienna": "2026-12-25 19:12:06 MEZ",
     "file_id": "",

@@ -451,6 +451,28 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
+    "artist": "Donna Summer",
+    "title": "MacArthur Park (Single Version)",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 18:09:09Z",
+    "last_played_vienna": "2026-12-26 19:09:09 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "The Kinks",
+    "title": "Waterloo Sunset",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 18:44:39Z",
+    "last_played_vienna": "2026-12-26 19:44:39 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
     "artist": "Studio Group",
     "title": "Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can't Help Believing / Love Me Tender (karaoke-version) As Made Famous By: Elvis Presley",
     "type": "Station-Specific",
@@ -525,28 +547,6 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 18:31:10Z",
     "last_played_vienna": "2026-11-10 19:31:10 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Ron Gallo",
-    "title": "Young Lady, You're Scaring Me",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-19 13:31:02Z",
-    "last_played_vienna": "2026-11-19 14:31:02 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Extrabreit",
-    "title": "Für mich soll's rote Rosen regnen (Live)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-21 14:26:30Z",
-    "last_played_vienna": "2026-11-21 15:26:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

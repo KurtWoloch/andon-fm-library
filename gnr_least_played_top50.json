@@ -110,23 +110,12 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 09:12:35Z",
-    "last_played_vienna": "2026-12-25 10:12:35 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Obie Fernandez",
     "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-25 15:55:05Z",
     "last_played_vienna": "2026-12-25 16:55:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -209,17 +198,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Justice Der",
-    "title": "She",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 10:15:05Z",
-    "last_played_vienna": "2026-12-25 11:15:05 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Billy Joel",
     "title": "Vienna (Album Version)",
     "type": "Station-Specific",
@@ -261,6 +239,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-26 05:32:38Z",
     "last_played_vienna": "2026-12-26 06:32:38 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Annie K.",
+    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 18:28:40Z",
+    "last_played_vienna": "2026-12-26 19:28:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -360,6 +349,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-26 11:33:39Z",
     "last_played_vienna": "2026-12-26 12:33:39 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Justice Der",
+    "title": "She",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-26 19:13:40Z",
+    "last_played_vienna": "2026-12-26 20:13:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
