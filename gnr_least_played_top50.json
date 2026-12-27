@@ -220,17 +220,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Rolling Stones",
-    "title": "Brown Sugar",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 03:02:38Z",
-    "last_played_vienna": "2026-12-26 04:02:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tom Lehrer",
     "title": "Poisoning Pigeons in the Park",
     "type": "Station-Specific",
@@ -308,17 +297,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Anyma",
-    "title": "Beautiful",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 03:17:07Z",
-    "last_played_vienna": "2026-12-26 04:17:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "GoGo Penguin",
     "title": "Atomised",
     "type": "Station-Specific",
@@ -363,6 +341,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "The Rolling Stones",
+    "title": "Brown Sugar",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 14:29:14Z",
+    "last_played_vienna": "2026-12-27 15:29:14 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "John Coltrane",
     "title": "Equinox",
     "type": "Station-Specific",
@@ -371,17 +360,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-12 09:42:56Z",
     "last_played_vienna": "2026-12-12 10:42:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 14:48:32Z",
-    "last_played_vienna": "2026-12-24 15:48:32 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -440,17 +418,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Steppenwolf",
-    "title": "Born To Be Wild (Single Version)",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 06:16:38Z",
-    "last_played_vienna": "2026-12-26 07:16:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Eric Clapton",
     "title": "Alberta (Acoustic Live)",
     "type": "Station-Specific",
@@ -481,6 +448,17 @@
     "play_count_24h": 2,
     "last_played": "2026-12-27 08:13:13Z",
     "last_played_vienna": "2026-12-27 09:13:13 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Anyma",
+    "title": "Beautiful",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 14:42:44Z",
+    "last_played_vienna": "2026-12-27 15:42:44 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -528,17 +506,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sugar Ray",
-    "title": "Fly",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 04:12:08Z",
-    "last_played_vienna": "2026-12-26 05:12:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Solisti e Orchestre del Cinema Italiano",
     "title": "Harmonica",
     "type": "Station-Specific",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-26 09:07:09Z",
     "last_played_vienna": "2026-12-26 10:07:09 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Scooter",
+    "title": "Hyper Hyper",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-26 10:00:08Z",
+    "last_played_vienna": "2026-12-26 11:00:08 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Astrud Gilberto",
+    "title": "Água de Beber",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-26 10:26:09Z",
+    "last_played_vienna": "2026-12-26 11:26:09 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Freedom Now",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 14:33:44Z",
+    "last_played_vienna": "2026-12-27 15:33:44 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

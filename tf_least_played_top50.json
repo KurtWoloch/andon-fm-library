@@ -363,17 +363,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Glen Campbell",
-    "title": "Wichita Lineman (Remastered 2001)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 03:06:30Z",
-    "last_played_vienna": "2026-12-24 04:06:30 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Mory Kante",
     "title": "Yeke Yeke (Album Version)",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-10 18:31:10Z",
     "last_played_vienna": "2026-11-10 19:31:10 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Ron Gallo",
+    "title": "Young Lady, You're Scaring Me",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-19 13:31:02Z",
+    "last_played_vienna": "2026-11-19 14:31:02 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

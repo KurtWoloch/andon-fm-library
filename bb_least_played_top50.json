@@ -240,18 +240,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Wet",
-    "title": "Old Bone",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 20:25:57Z",
-    "last_played_vienna": "2026-12-23 21:25:57 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "My Chemical Romance",
     "title": "Cubicles",
     "type": "Station-Specific",
@@ -480,18 +468,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Bershy",
-    "title": "Radio",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-21 18:23:17Z",
-    "last_played_vienna": "2026-12-21 19:23:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Element Of Crime",
     "title": "Weißes Papier",
     "type": "Station-Specific",
@@ -596,6 +572,30 @@
     "play_count_24h": 1,
     "last_played": "2026-12-26 22:39:40Z",
     "last_played_vienna": "2026-12-26 23:39:40 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Stranger in Moscow",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 06:19:13Z",
+    "last_played_vienna": "2026-12-27 07:19:13 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Wet",
+    "title": "Old Bone",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 13:07:44Z",
+    "last_played_vienna": "2026-12-27 14:07:44 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
