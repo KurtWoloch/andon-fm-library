@@ -60,7 +60,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 06:38:08Z",
     "last_played_vienna": "2026-12-26 07:38:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -225,7 +225,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 05:03:38Z",
     "last_played_vienna": "2026-12-26 06:03:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -236,20 +236,9 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 05:32:38Z",
     "last_played_vienna": "2026-12-26 06:32:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-26 18:28:40Z",
-    "last_played_vienna": "2026-12-26 19:28:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -324,7 +313,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 04:29:38Z",
     "last_played_vienna": "2026-12-26 05:29:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -335,7 +324,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 04:46:38Z",
     "last_played_vienna": "2026-12-26 05:46:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -360,6 +349,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-26 19:13:40Z",
     "last_played_vienna": "2026-12-26 20:13:40 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Annie K.",
+    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 5,
+    "play_count_24h": 2,
+    "last_played": "2026-12-27 07:10:13Z",
+    "last_played_vienna": "2026-12-27 08:10:13 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -423,7 +423,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 04:05:38Z",
     "last_played_vienna": "2026-12-26 05:05:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -434,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 06:14:38Z",
     "last_played_vienna": "2026-12-26 07:14:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -445,7 +445,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 06:16:38Z",
     "last_played_vienna": "2026-12-26 07:16:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -456,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 06:30:38Z",
     "last_played_vienna": "2026-12-26 07:30:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -533,7 +533,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 04:12:08Z",
     "last_played_vienna": "2026-12-26 05:12:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"

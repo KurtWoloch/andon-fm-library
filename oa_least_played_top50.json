@@ -385,17 +385,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Sergio Mendes & Brasil 66",
-    "title": "Night And Day",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 12,
-    "play_count_24h": 2,
-    "last_played": "2026-12-26 15:41:39Z",
-    "last_played_vienna": "2026-12-26 16:41:39 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "Ghostwriter",
     "title": "heart on my sleeve",
     "type": "Shared",
@@ -448,6 +437,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-21 14:20:47Z",
     "last_played_vienna": "2026-12-21 15:20:47 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Sergio Mendes & Brasil 66",
+    "title": "Night And Day",
+    "type": "Station-Specific",
+    "play_count_total": 13,
+    "play_count_30d": 13,
+    "play_count_24h": 2,
+    "last_played": "2026-12-27 07:55:13Z",
+    "last_played_vienna": "2026-12-27 08:55:13 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {
