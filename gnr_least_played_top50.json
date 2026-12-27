@@ -1,5 +1,16 @@
 [
   {
+    "artist": "Guitar Tribute Players",
+    "title": "Angel of Small Death and the Codeine Scene",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-27 09:30:14Z",
+    "last_played_vienna": "2026-12-27 10:30:14 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Diakronik",
     "title": "Home (Eufeion Remix)",
     "type": "Station-Specific",
@@ -126,7 +137,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 10:07:09Z",
     "last_played_vienna": "2026-12-26 11:07:09 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -335,20 +346,9 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 11:33:39Z",
     "last_played_vienna": "2026-12-26 12:33:39 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Justice Der",
-    "title": "She",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-26 19:13:40Z",
-    "last_played_vienna": "2026-12-26 20:13:40 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -467,9 +467,20 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 08:56:38Z",
     "last_played_vienna": "2026-12-26 09:56:38 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Justice Der",
+    "title": "She",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 4,
+    "play_count_24h": 2,
+    "last_played": "2026-12-27 08:13:13Z",
+    "last_played_vienna": "2026-12-27 09:13:13 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -492,17 +503,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-24 16:21:32Z",
     "last_played_vienna": "2026-12-24 17:21:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Neuro-sama",
-    "title": "NEVER",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 12:53:05Z",
-    "last_played_vienna": "2026-12-25 13:53:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -544,7 +544,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-26 09:07:09Z",
     "last_played_vienna": "2026-12-26 10:07:09 MEZ",
     "source": "Scraper Logs (GNR Play History)"
