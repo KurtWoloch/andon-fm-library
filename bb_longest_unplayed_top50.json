@@ -496,7 +496,7 @@
     "title": "San Francisco (Be Sure to Wear Flowers in Your Hair) (Single Version)",
     "type": "Station-Specific",
     "play_count_total": 7,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-01 20:40:09Z",
     "last_played_vienna": "2026-12-01 21:40:09 MEZ",
@@ -564,18 +564,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Katrina And The Waves",
-    "title": "Walking On Sunshine",
-    "type": "Station-Specific",
-    "play_count_total": 29,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 11:01:45Z",
-    "last_played_vienna": "2026-12-14 12:01:45 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Snollebollekes",
     "title": "Links Rechts",
     "type": "Station-Specific",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-14 17:44:16Z",
     "last_played_vienna": "2026-12-14 18:44:16 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Die Woodys",
+    "title": "Fichtl's Lied",
+    "type": "Station-Specific",
+    "play_count_total": 20,
+    "play_count_30d": 3,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 04:23:33Z",
+    "last_played_vienna": "2026-12-16 05:23:33 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
