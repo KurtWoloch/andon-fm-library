@@ -540,18 +540,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Kiddy Club",
-    "title": "Tanzt das Brot (From \"Bernd das Brot\")",
-    "type": "Station-Specific",
-    "play_count_total": 61,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 10:57:45Z",
-    "last_played_vienna": "2026-12-14 11:57:45 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Snollebollekes",
     "title": "Links Rechts",
     "type": "Station-Specific",
@@ -560,18 +548,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-14 11:35:45Z",
     "last_played_vienna": "2026-12-14 12:35:45 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Bill Haley And His Comets",
-    "title": "Rock Around The Clock (Remastered)",
-    "type": "Station-Specific",
-    "play_count_total": 33,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 17:44:16Z",
-    "last_played_vienna": "2026-12-14 18:44:16 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -592,10 +568,34 @@
     "title": "52 CHICKEN NUGGET (McRave)",
     "type": "Station-Specific",
     "play_count_total": 24,
-    "play_count_30d": 2,
+    "play_count_30d": 1,
     "play_count_24h": 0,
     "last_played": "2026-12-16 08:43:06Z",
     "last_played_vienna": "2026-12-16 09:43:06 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Ikkimel",
+    "title": "WHO'S THAT",
+    "type": "Station-Specific",
+    "play_count_total": 28,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 10:40:07Z",
+    "last_played_vienna": "2026-12-16 11:40:07 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "102 Boyz",
+    "title": "Bier",
+    "type": "Station-Specific",
+    "play_count_total": 54,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 11:00:38Z",
+    "last_played_vienna": "2026-12-16 12:00:38 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

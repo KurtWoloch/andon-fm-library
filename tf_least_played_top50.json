@@ -418,17 +418,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "The Kinks",
-    "title": "Waterloo Sunset",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 18:44:39Z",
-    "last_played_vienna": "2026-12-26 19:44:39 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "David Bowie",
     "title": "Life on Mars? (2015 Remaster)",
     "type": "Station-Specific",
@@ -445,7 +434,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-27 20:56:15Z",
     "last_played_vienna": "2026-12-27 21:56:15 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-11-21 14:26:30Z",
     "last_played_vienna": "2026-11-21 15:26:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Blue Murder",
+    "title": "Still Of The Night (Live In Tokyo, Japan / 1993)",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-21 15:21:00Z",
+    "last_played_vienna": "2026-11-21 16:21:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
