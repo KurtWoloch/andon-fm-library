@@ -143,17 +143,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Måneskin",
-    "title": "Torna a casa",
-    "type": "Station-Specific",
-    "play_count_total": 12,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-07 17:19:38Z",
-    "last_played_vienna": "2026-12-07 18:19:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Miles Davis",
     "title": "Freddie Freeloader",
     "type": "Station-Specific",
@@ -290,7 +279,7 @@
     "title": "Midnight City",
     "type": "Shared",
     "play_count_total": 253,
-    "play_count_30d": 19,
+    "play_count_30d": 18,
     "play_count_24h": 0,
     "last_played": "2026-12-14 12:31:15Z",
     "last_played_vienna": "2026-12-14 13:31:15 MEZ",
@@ -400,7 +389,7 @@
     "title": "Ain't No Sunshine (Album Version)",
     "type": "Station-Specific",
     "play_count_total": 85,
-    "play_count_30d": 6,
+    "play_count_30d": 5,
     "play_count_24h": 0,
     "last_played": "2026-12-15 19:53:59Z",
     "last_played_vienna": "2026-12-15 20:53:59 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-16 18:19:40Z",
     "last_played_vienna": "2026-12-16 19:19:40 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Djo",
+    "title": "End of Beginning",
+    "type": "Shared",
+    "play_count_total": 57,
+    "play_count_30d": 14,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 18:37:38Z",
+    "last_played_vienna": "2026-12-16 19:37:38 MEZ",
     "source": "Shared Library"
   }
 ]

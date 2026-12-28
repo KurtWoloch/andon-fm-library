@@ -228,18 +228,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "My Chemical Romance",
-    "title": "Cubicles",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 20:33:58Z",
-    "last_played_vienna": "2026-12-23 21:33:58 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Hit Tunes Karaoke",
     "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
     "type": "Station-Specific",
@@ -365,7 +353,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-27 03:31:13Z",
     "last_played_vienna": "2026-12-27 04:31:13 MEZ",
     "file_id": "",
@@ -380,6 +368,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-27 17:31:14Z",
     "last_played_vienna": "2026-12-27 18:31:14 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "",
+    "title": "- Unknown",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 3,
+    "last_played": "2026-12-28 04:45:47Z",
+    "last_played_vienna": "2026-12-28 05:45:47 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
