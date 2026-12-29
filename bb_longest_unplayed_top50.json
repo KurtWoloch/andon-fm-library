@@ -528,18 +528,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "DJ TÖRKE",
-    "title": "HÄRTERE DRINKS",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 09:02:15Z",
-    "last_played_vienna": "2026-12-14 10:02:15 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Die Woodys",
     "title": "Fichtl's Lied",
     "type": "Station-Specific",
@@ -564,18 +552,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Ikkimel",
-    "title": "WHO'S THAT",
-    "type": "Station-Specific",
-    "play_count_total": 28,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 10:40:07Z",
-    "last_played_vienna": "2026-12-16 11:40:07 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "102 Boyz",
     "title": "Bier",
     "type": "Station-Specific",
@@ -596,6 +572,30 @@
     "play_count_24h": 0,
     "last_played": "2026-12-16 11:27:07Z",
     "last_played_vienna": "2026-12-16 12:27:07 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Hgich.T",
+    "title": "Tanke",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 2,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 11:47:37Z",
+    "last_played_vienna": "2026-12-16 12:47:37 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Jan Jester",
+    "title": "Sauberina",
+    "type": "Station-Specific",
+    "play_count_total": 21,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 12:38:07Z",
+    "last_played_vienna": "2026-12-16 13:38:07 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

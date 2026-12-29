@@ -229,18 +229,6 @@
   },
   {
     "artist": "Daft Punk",
-    "title": "Digital Love",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 10:45:05Z",
-    "last_played_vienna": "2026-12-25 11:45:05 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Daft Punk",
     "title": "Something About Us",
     "type": "Station-Specific",
     "play_count_total": 3,
@@ -456,18 +444,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Element Of Crime",
-    "title": "Weißes Papier",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 13:59:36Z",
-    "last_played_vienna": "2026-12-25 14:59:36 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Weezer",
     "title": "I Just Threw Out The Love Of My Dreams",
     "type": "Station-Specific",
@@ -488,18 +464,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-25 18:12:06Z",
     "last_played_vienna": "2026-12-25 19:12:06 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "IU",
-    "title": "LILAC",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 02:56:08Z",
-    "last_played_vienna": "2026-12-26 03:56:08 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -596,6 +560,42 @@
     "play_count_24h": 0,
     "last_played": "2026-12-28 01:14:46Z",
     "last_played_vienna": "2026-12-28 02:14:46 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 04:13:20Z",
+    "last_played_vienna": "2026-12-29 05:13:20 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "SXTN",
+    "title": "Die Fotzen sind wieder da",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-08 01:35:19Z",
+    "last_played_vienna": "2026-10-08 03:35:19 MESZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "The Show Must Go On",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-11-30 04:10:03Z",
+    "last_played_vienna": "2026-11-30 05:10:03 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

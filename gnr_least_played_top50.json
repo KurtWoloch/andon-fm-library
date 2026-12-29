@@ -1,16 +1,5 @@
 [
   {
-    "artist": "Guitar Tribute Players",
-    "title": "Angel of Small Death and the Codeine Scene",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 09:30:14Z",
-    "last_played_vienna": "2026-12-27 10:30:14 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Ivy",
     "title": "Digging Your Scene",
     "type": "Station-Specific",
@@ -41,6 +30,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-22 02:16:48Z",
     "last_played_vienna": "2026-12-22 03:16:48 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Guitar Tribute Players",
+    "title": "Angel of Small Death and the Codeine Scene",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 05:08:20Z",
+    "last_played_vienna": "2026-12-29 06:08:20 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
