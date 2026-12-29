@@ -88,17 +88,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "John Coltrane",
-    "title": "Equinox",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 09:42:56Z",
-    "last_played_vienna": "2026-12-12 10:42:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tove Lo",
     "title": "No One Dies From Love",
     "type": "Shared",
@@ -136,7 +125,7 @@
     "title": "Night Shift",
     "type": "Shared",
     "play_count_total": 160,
-    "play_count_30d": 14,
+    "play_count_30d": 13,
     "play_count_24h": 0,
     "last_played": "2026-12-14 12:17:46Z",
     "last_played_vienna": "2026-12-14 13:17:46 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 00:27:40Z",
     "last_played_vienna": "2026-12-17 01:27:40 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "John Mayer",
+    "title": "New Light",
+    "type": "Shared",
+    "play_count_total": 162,
+    "play_count_30d": 13,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:33:40Z",
+    "last_played_vienna": "2026-12-17 01:33:40 MEZ",
     "source": "Shared Library"
   }
 ]

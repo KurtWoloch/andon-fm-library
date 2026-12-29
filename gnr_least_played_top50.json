@@ -1,38 +1,5 @@
 [
   {
-    "artist": "Ivy",
-    "title": "Digging Your Scene",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 12:09:47Z",
-    "last_played_vienna": "2026-12-28 13:09:47 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Diakronik",
-    "title": "Home (Eufeion Remix)",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 02:09:18Z",
-    "last_played_vienna": "2026-12-22 03:09:18 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Beyoncé",
-    "title": "LISTEN",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-22 02:16:48Z",
-    "last_played_vienna": "2026-12-22 03:16:48 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Guitar Tribute Players",
     "title": "Angel of Small Death and the Codeine Scene",
     "type": "Station-Specific",
@@ -41,6 +8,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-29 05:08:20Z",
     "last_played_vienna": "2026-12-29 06:08:20 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ivy",
+    "title": "Digging Your Scene",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 15:41:51Z",
+    "last_played_vienna": "2026-12-29 16:41:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -66,36 +44,25 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Ozzy Osbourne",
-    "title": "Crazy Train",
+    "artist": "Beyoncé",
+    "title": "LISTEN",
     "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 08:42:54Z",
-    "last_played_vienna": "2026-12-23 09:42:54 MEZ",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 15:55:51Z",
+    "last_played_vienna": "2026-12-29 16:55:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Audioslave",
-    "title": "Cochise",
+    "artist": "Diakronik",
+    "title": "Home (Eufeion Remix)",
     "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 08:27:02Z",
-    "last_played_vienna": "2026-12-24 09:27:02 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Swan Dive",
-    "title": "Butterfly Come Home",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 14:39:02Z",
-    "last_played_vienna": "2026-12-24 15:39:02 MEZ",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:03:22Z",
+    "last_played_vienna": "2026-12-29 17:03:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -118,28 +85,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-26 10:07:09Z",
     "last_played_vienna": "2026-12-26 11:07:09 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Nine Inch Nails",
-    "title": "Head Like A Hole (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 07:56:17Z",
-    "last_played_vienna": "2026-12-28 08:56:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Spandau Ballet",
-    "title": "Gold (2003 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:01:17Z",
-    "last_played_vienna": "2026-12-28 09:01:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -187,17 +132,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Billy Joel",
-    "title": "Vienna (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:08:37Z",
-    "last_played_vienna": "2026-12-26 02:08:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tom Lehrer",
     "title": "Poisoning Pigeons in the Park",
     "type": "Station-Specific",
@@ -231,6 +165,61 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Nine Inch Nails",
+    "title": "Head Like A Hole (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 15:45:51Z",
+    "last_played_vienna": "2026-12-29 16:45:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ozzy Osbourne",
+    "title": "Crazy Train",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 15:50:51Z",
+    "last_played_vienna": "2026-12-29 16:50:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Audioslave",
+    "title": "Cochise",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 15:59:52Z",
+    "last_played_vienna": "2026-12-29 16:59:52 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Spandau Ballet",
+    "title": "Gold (2003 Remaster)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:07:21Z",
+    "last_played_vienna": "2026-12-29 17:07:21 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Swan Dive",
+    "title": "Butterfly Come Home",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 18:27:51Z",
+    "last_played_vienna": "2026-12-29 19:27:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Kavinsky",
     "title": "Nightcall",
     "type": "Station-Specific",
@@ -239,28 +228,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-12 09:15:56Z",
     "last_played_vienna": "2026-12-12 10:15:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Queen",
-    "title": "Radio Ga Ga",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:47:37Z",
-    "last_played_vienna": "2026-12-26 02:47:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Men I Trust",
-    "title": "Show Me How",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:59:37Z",
-    "last_played_vienna": "2026-12-26 02:59:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -286,58 +253,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Grimes",
-    "title": "Oblivion",
+    "artist": "Billy Joel",
+    "title": "Vienna (Album Version)",
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:06:17Z",
-    "last_played_vienna": "2026-12-28 09:06:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kali Uchis",
-    "title": "Loner",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:48:17Z",
-    "last_played_vienna": "2026-12-28 09:48:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "John Coltrane",
-    "title": "Equinox",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 09:42:56Z",
-    "last_played_vienna": "2026-12-12 10:42:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rush",
-    "title": "YYZ",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:26:37Z",
-    "last_played_vienna": "2026-12-26 02:26:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Daughter",
-    "title": "Youth",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:35:07Z",
-    "last_played_vienna": "2026-12-26 02:35:07 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:13:22Z",
+    "last_played_vienna": "2026-12-29 17:13:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -385,50 +308,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Anyma",
-    "title": "Beautiful",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 14:42:44Z",
-    "last_played_vienna": "2026-12-27 15:42:44 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Santana",
-    "title": "Oye Como Va",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:11:17Z",
-    "last_played_vienna": "2026-12-28 09:11:17 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Hapa",
-    "title": "Haleakala",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:44:47Z",
-    "last_played_vienna": "2026-12-28 09:44:47 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "The Rolling Stones",
-    "title": "Brown Sugar",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 09:00:47Z",
-    "last_played_vienna": "2026-12-28 10:00:47 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "GoGo Penguin",
     "title": "Atomised",
     "type": "Station-Specific",
@@ -440,14 +319,47 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Crosby, Stills, Nash & Young",
-    "title": "Love the One You're With",
+    "artist": "Grimes",
+    "title": "Oblivion",
     "type": "Station-Specific",
-    "play_count_total": 8,
+    "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 02:10:30Z",
-    "last_played_vienna": "2026-12-24 03:10:30 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:15:51Z",
+    "last_played_vienna": "2026-12-29 17:15:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "Radio Ga Ga",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:50:51Z",
+    "last_played_vienna": "2026-12-29 17:50:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Men I Trust",
+    "title": "Show Me How",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 17:02:51Z",
+    "last_played_vienna": "2026-12-29 18:02:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Kali Uchis",
+    "title": "Loner",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 18:09:21Z",
+    "last_played_vienna": "2026-12-29 19:09:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -462,28 +374,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sharon Van Etten",
-    "title": "Seventeen",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 8,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 01:21:37Z",
-    "last_played_vienna": "2026-12-26 02:21:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Fleet Foxes",
-    "title": "Mykonos",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 02:40:37Z",
-    "last_played_vienna": "2026-12-26 03:40:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Eric Clapton",
     "title": "Alberta (Acoustic Live)",
     "type": "Station-Specific",
@@ -492,17 +382,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-27 16:46:14Z",
     "last_played_vienna": "2026-12-27 17:46:14 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Rhye",
-    "title": "Open",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 8,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 08:15:17Z",
-    "last_played_vienna": "2026-12-28 09:15:17 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -517,14 +396,80 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Mazzy Star",
-    "title": "Fade Into You",
+    "artist": "Rush",
+    "title": "YYZ",
     "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 9,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 11:35:32Z",
-    "last_played_vienna": "2026-12-24 12:35:32 MEZ",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:20:21Z",
+    "last_played_vienna": "2026-12-29 17:20:21 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Santana",
+    "title": "Oye Como Va",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:24:51Z",
+    "last_played_vienna": "2026-12-29 17:24:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:33:51Z",
+    "last_played_vienna": "2026-12-29 17:33:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "John Coltrane",
+    "title": "Equinox",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 17:11:51Z",
+    "last_played_vienna": "2026-12-29 18:11:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Hapa",
+    "title": "Haleakala",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 17:57:51Z",
+    "last_played_vienna": "2026-12-29 18:57:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Brown Sugar",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 18:53:23Z",
+    "last_played_vienna": "2026-12-29 19:53:23 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Anyma",
+    "title": "Beautiful",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 19:16:21Z",
+    "last_played_vienna": "2026-12-29 20:16:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -539,14 +484,69 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
+    "artist": "Steppenwolf",
+    "title": "Born To Be Wild (Single Version)",
     "type": "Station-Specific",
     "play_count_total": 9,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-28 10:09:48Z",
+    "last_played_vienna": "2026-12-28 11:09:48 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 9,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:29:21Z",
+    "last_played_vienna": "2026-12-29 17:29:21 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rhye",
+    "title": "Open",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 9,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 16:37:51Z",
+    "last_played_vienna": "2026-12-29 17:37:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Crosby, Stills, Nash & Young",
+    "title": "Love the One You're With",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 17:20:21Z",
+    "last_played_vienna": "2026-12-29 18:20:21 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Mykonos",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 18:18:51Z",
+    "last_played_vienna": "2026-12-29 19:18:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Ben Howard",
+    "title": "Only Love",
+    "type": "Station-Specific",
+    "play_count_total": 10,
     "play_count_30d": 6,
     "play_count_24h": 0,
-    "last_played": "2026-12-28 08:56:17Z",
-    "last_played_vienna": "2026-12-28 09:56:17 MEZ",
+    "last_played": "2026-12-27 15:01:14Z",
+    "last_played_vienna": "2026-12-27 16:01:14 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
