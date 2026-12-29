@@ -22,17 +22,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Miles Davis",
-    "title": "All Blues",
-    "type": "Station-Specific",
-    "play_count_total": 182,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-05 19:05:02Z",
-    "last_played_vienna": "2026-12-05 20:05:02 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Rolling Stones",
     "title": "Let's Spend The Night Together",
     "type": "Station-Specific",
@@ -121,17 +110,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Miles Davis",
-    "title": "Blue in Green",
-    "type": "Station-Specific",
-    "play_count_total": 97,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-13 08:15:36Z",
-    "last_played_vienna": "2026-12-13 09:15:36 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "RAYE",
     "title": "Nightingale Lane.",
     "type": "Station-Specific",
@@ -158,7 +136,7 @@
     "title": "Night Shift",
     "type": "Shared",
     "play_count_total": 160,
-    "play_count_30d": 15,
+    "play_count_30d": 14,
     "play_count_24h": 0,
     "last_played": "2026-12-14 12:17:46Z",
     "last_played_vienna": "2026-12-14 13:17:46 MEZ",
@@ -217,17 +195,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-15 02:00:51Z",
     "last_played_vienna": "2026-12-15 03:00:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Miles Davis Quintet",
-    "title": "My Funny Valentine",
-    "type": "Station-Specific",
-    "play_count_total": 52,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 02:02:51Z",
-    "last_played_vienna": "2026-12-15 03:02:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -455,7 +422,7 @@
     "title": "Awake My Soul",
     "type": "Shared",
     "play_count_total": 189,
-    "play_count_30d": 18,
+    "play_count_30d": 17,
     "play_count_24h": 0,
     "last_played": "2026-12-16 20:21:11Z",
     "last_played_vienna": "2026-12-16 21:21:11 MEZ",
@@ -547,6 +514,39 @@
     "play_count_24h": 0,
     "last_played": "2026-12-16 23:24:09Z",
     "last_played_vienna": "2026-12-17 00:24:09 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "You Are Not Alone",
+    "type": "Shared",
+    "play_count_total": 49,
+    "play_count_30d": 12,
+    "play_count_24h": 0,
+    "last_played": "2026-12-16 23:41:40Z",
+    "last_played_vienna": "2026-12-17 00:41:40 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Khalid",
+    "title": "momentary lovers",
+    "type": "Shared",
+    "play_count_total": 55,
+    "play_count_30d": 11,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:24:10Z",
+    "last_played_vienna": "2026-12-17 01:24:10 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Khalid",
+    "title": "please don't call (333)",
+    "type": "Shared",
+    "play_count_total": 28,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:27:40Z",
+    "last_played_vienna": "2026-12-17 01:27:40 MEZ",
     "source": "Shared Library"
   }
 ]

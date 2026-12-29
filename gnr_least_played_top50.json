@@ -5,7 +5,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-28 12:09:47Z",
     "last_played_vienna": "2026-12-28 13:09:47 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -107,17 +107,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-24 22:26:33Z",
     "last_played_vienna": "2026-12-24 23:26:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Obie Fernandez",
-    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 15:55:05Z",
-    "last_played_vienna": "2026-12-25 16:55:05 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -228,6 +217,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-26 05:32:38Z",
     "last_played_vienna": "2026-12-26 06:32:38 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Obie Fernandez",
+    "title": "Goodbye Love (Obie’s ‘So Long & Thanks For All The Fish’ Mix)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 12:11:21Z",
+    "last_played_vienna": "2026-12-29 13:11:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -511,7 +511,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-28 12:32:48Z",
     "last_played_vienna": "2026-12-28 13:32:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
