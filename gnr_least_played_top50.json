@@ -33,17 +33,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bruce Kaphan",
-    "title": "Dorothy's Adobe (feat. T. Bruce Bowers, Jeffrey Potter & Kent Darnielle)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 06:38:08Z",
-    "last_played_vienna": "2026-12-26 07:38:08 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Beyoncé",
     "title": "LISTEN",
     "type": "Station-Specific",
@@ -88,6 +77,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Bruce Kaphan",
+    "title": "Dorothy's Adobe (feat. T. Bruce Bowers, Jeffrey Potter & Kent Darnielle)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 22:56:22Z",
+    "last_played_vienna": "2026-12-29 23:56:22 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "The Rolling Stones",
     "title": "Let's Spend The Night Together",
     "type": "Station-Specific",
@@ -129,28 +129,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-24 15:26:03Z",
     "last_played_vienna": "2026-12-24 16:26:03 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Lehrer",
-    "title": "Poisoning Pigeons in the Park",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 05:03:38Z",
-    "last_played_vienna": "2026-12-26 06:03:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Chris Rea",
-    "title": "The Road to Hell, Pt. 1 & 2",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 05:32:38Z",
-    "last_played_vienna": "2026-12-26 06:32:38 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -231,17 +209,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Max Richter",
-    "title": "Quiet",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 04:46:38Z",
-    "last_played_vienna": "2026-12-26 05:46:38 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Annie K.",
     "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
     "type": "Station-Specific",
@@ -264,25 +231,25 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tom Misch",
-    "title": "Movie",
+    "artist": "Tom Lehrer",
+    "title": "Poisoning Pigeons in the Park",
     "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 04:05:38Z",
-    "last_played_vienna": "2026-12-26 05:05:38 MEZ",
+    "play_count_total": 6,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 21:17:52Z",
+    "last_played_vienna": "2026-12-29 22:17:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Pretty Boy Aaron",
-    "title": "Nicotine",
+    "artist": "Chris Rea",
+    "title": "The Road to Hell, Pt. 1 & 2",
     "type": "Station-Specific",
-    "play_count_total": 7,
+    "play_count_total": 6,
     "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 06:14:38Z",
-    "last_played_vienna": "2026-12-26 07:14:38 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 21:45:22Z",
+    "last_played_vienna": "2026-12-29 22:45:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -305,17 +272,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-27 08:13:13Z",
     "last_played_vienna": "2026-12-27 09:13:13 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "GoGo Penguin",
-    "title": "Atomised",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 09:33:18Z",
-    "last_played_vienna": "2026-12-28 10:33:18 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -363,25 +319,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Bebel Gilberto",
-    "title": "Sem Contenção",
+    "artist": "Max Richter",
+    "title": "Quiet",
     "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 16:21:32Z",
-    "last_played_vienna": "2026-12-24 17:21:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Eric Clapton",
-    "title": "Alberta (Acoustic Live)",
-    "type": "Station-Specific",
-    "play_count_total": 8,
+    "play_count_total": 7,
     "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 16:46:14Z",
-    "last_played_vienna": "2026-12-27 17:46:14 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 21:00:52Z",
+    "last_played_vienna": "2026-12-29 22:00:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -473,25 +418,36 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Sugar Ray",
-    "title": "Fly",
+    "artist": "Tom Misch",
+    "title": "Movie",
     "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 15:20:16Z",
-    "last_played_vienna": "2026-12-27 16:20:16 MEZ",
+    "play_count_total": 8,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 20:20:22Z",
+    "last_played_vienna": "2026-12-29 21:20:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Steppenwolf",
-    "title": "Born To Be Wild (Single Version)",
+    "artist": "GoGo Penguin",
+    "title": "Atomised",
     "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 10:09:48Z",
-    "last_played_vienna": "2026-12-28 11:09:48 MEZ",
+    "play_count_total": 8,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 20:43:53Z",
+    "last_played_vienna": "2026-12-29 21:43:53 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 22:27:22Z",
+    "last_played_vienna": "2026-12-29 23:27:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -539,14 +495,58 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Ben Howard",
-    "title": "Only Love",
+    "artist": "Bebel Gilberto",
+    "title": "Sem Contenção",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 20:16:53Z",
+    "last_played_vienna": "2026-12-29 21:16:53 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Eric Clapton",
+    "title": "Alberta (Acoustic Live)",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2026-12-29 22:44:22Z",
+    "last_played_vienna": "2026-12-29 23:44:22 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Solisti e Orchestre del Cinema Italiano",
+    "title": "Harmonica",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 6,
+    "play_count_30d": 7,
     "play_count_24h": 0,
-    "last_played": "2026-12-27 15:01:14Z",
-    "last_played_vienna": "2026-12-27 16:01:14 MEZ",
+    "last_played": "2026-12-28 11:03:48Z",
+    "last_played_vienna": "2026-12-28 12:03:48 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Scooter",
+    "title": "Hyper Hyper",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-28 11:29:48Z",
+    "last_played_vienna": "2026-12-28 12:29:48 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Astrud Gilberto",
+    "title": "Água de Beber",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-28 11:44:48Z",
+    "last_played_vienna": "2026-12-28 12:44:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
