@@ -360,30 +360,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Weezer",
-    "title": "Pink Triangle (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 18:12:06Z",
-    "last_played_vienna": "2026-12-25 19:12:06 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Clay K Slider",
-    "title": "Mayonaka no Door/Stay With Me",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 05:50:08Z",
-    "last_played_vienna": "2026-12-26 06:50:08 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "City",
     "title": "Am Fenster",
     "type": "Station-Specific",
@@ -485,7 +461,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 10:03:51Z",
     "last_played_vienna": "2026-12-29 11:03:51 MEZ",
     "file_id": "",
@@ -497,7 +473,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 10:08:51Z",
     "last_played_vienna": "2026-12-29 11:08:51 MEZ",
     "file_id": "",
@@ -509,7 +485,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 10:51:21Z",
     "last_played_vienna": "2026-12-29 11:51:21 MEZ",
     "file_id": "",
@@ -596,6 +572,30 @@
     "play_count_24h": 0,
     "last_played": "2026-11-30 04:10:03Z",
     "last_played_vienna": "2026-11-30 05:10:03 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Bershy",
+    "title": "Radio",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-27 12:58:44Z",
+    "last_played_vienna": "2026-12-27 13:58:44 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "IU",
+    "title": "LILAC",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-29 03:22:50Z",
+    "last_played_vienna": "2026-12-29 04:22:50 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
