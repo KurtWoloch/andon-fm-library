@@ -216,18 +216,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Akin Yai",
-    "title": "Feather",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-23 05:40:53Z",
-    "last_played_vienna": "2026-12-23 06:40:53 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Hit Tunes Karaoke",
     "title": "In der Weihnachtsbäckerei (Originally Performed By Rolf Zuckowski) (Karaoke Version)",
     "type": "Station-Specific",
@@ -252,18 +240,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Moderat",
-    "title": "Bad Kingdom",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 21:47:10Z",
-    "last_played_vienna": "2026-12-26 22:47:10 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Air",
     "title": "La femme d'argent",
     "type": "Station-Specific",
@@ -272,18 +248,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-26 23:17:11Z",
     "last_played_vienna": "2026-12-27 00:17:11 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Tame Impala",
-    "title": "Let It Happen",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 03:31:13Z",
-    "last_played_vienna": "2026-12-27 04:31:13 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -521,7 +485,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 04:13:20Z",
     "last_played_vienna": "2026-12-29 05:13:20 MEZ",
     "file_id": "",
@@ -584,6 +548,42 @@
     "play_count_24h": 1,
     "last_played": "2026-12-29 14:20:51Z",
     "last_played_vienna": "2026-12-29 15:20:51 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Akin Yai",
+    "title": "Feather",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 03:42:24Z",
+    "last_played_vienna": "2026-12-30 04:42:24 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Moderat",
+    "title": "Bad Kingdom",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 03:53:54Z",
+    "last_played_vienna": "2026-12-30 04:53:54 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Tame Impala",
+    "title": "Let It Happen",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 04:08:54Z",
+    "last_played_vienna": "2026-12-30 05:08:54 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
