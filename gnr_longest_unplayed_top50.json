@@ -11,17 +11,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Miles Davis",
-    "title": "Ahmad's Blues",
-    "type": "Station-Specific",
-    "play_count_total": 13,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-11-09 05:40:07Z",
-    "last_played_vienna": "2026-11-09 06:40:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "The Rolling Stones",
     "title": "Let's Spend The Night Together",
     "type": "Station-Specific",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 00:37:40Z",
     "last_played_vienna": "2026-12-17 01:37:40 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Johnny Cash",
+    "title": "Redemption Day (Album Version)",
+    "type": "Shared",
+    "play_count_total": 76,
+    "play_count_30d": 12,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:41:10Z",
+    "last_played_vienna": "2026-12-17 01:41:10 MEZ",
     "source": "Shared Library"
   }
 ]

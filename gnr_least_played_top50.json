@@ -16,7 +16,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 15:41:51Z",
     "last_played_vienna": "2026-12-29 16:41:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -38,20 +38,9 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 15:55:51Z",
     "last_played_vienna": "2026-12-29 16:55:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Diakronik",
-    "title": "Home (Eufeion Remix)",
-    "type": "Station-Specific",
-    "play_count_total": 3,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-29 16:03:22Z",
-    "last_played_vienna": "2026-12-29 17:03:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -85,6 +74,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-29 22:56:22Z",
     "last_played_vienna": "2026-12-29 23:56:22 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Diakronik",
+    "title": "Home (Eufeion Remix)",
+    "type": "Station-Specific",
+    "play_count_total": 4,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 17:34:56Z",
+    "last_played_vienna": "2026-12-30 18:34:56 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -148,7 +148,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 15:45:51Z",
     "last_played_vienna": "2026-12-29 16:45:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -159,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 15:50:51Z",
     "last_played_vienna": "2026-12-29 16:50:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -170,7 +170,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 15:59:52Z",
     "last_played_vienna": "2026-12-29 16:59:52 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -181,7 +181,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:07:21Z",
     "last_played_vienna": "2026-12-29 17:07:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -225,7 +225,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:13:22Z",
     "last_played_vienna": "2026-12-29 17:13:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -275,23 +275,12 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Grimes",
-    "title": "Oblivion",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 7,
-    "play_count_24h": 1,
-    "last_played": "2026-12-29 16:15:51Z",
-    "last_played_vienna": "2026-12-29 17:15:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Queen",
     "title": "Radio Ga Ga",
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:50:51Z",
     "last_played_vienna": "2026-12-29 17:50:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -302,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 17:02:51Z",
     "last_played_vienna": "2026-12-29 18:02:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -346,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 8,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:20:21Z",
     "last_played_vienna": "2026-12-29 17:20:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -357,7 +346,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 8,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:24:51Z",
     "last_played_vienna": "2026-12-29 17:24:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -368,20 +357,9 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 8,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:33:51Z",
     "last_played_vienna": "2026-12-29 17:33:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "John Coltrane",
-    "title": "Equinox",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 4,
-    "play_count_24h": 1,
-    "last_played": "2026-12-29 17:11:51Z",
-    "last_played_vienna": "2026-12-29 18:11:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -451,12 +429,23 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Grimes",
+    "title": "Oblivion",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 17:38:26Z",
+    "last_played_vienna": "2026-12-30 18:38:26 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Sharon Van Etten",
     "title": "Seventeen",
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 9,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:29:21Z",
     "last_played_vienna": "2026-12-29 17:29:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -467,7 +456,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 9,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 16:37:51Z",
     "last_played_vienna": "2026-12-29 17:37:51 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -478,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 8,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 17:20:21Z",
     "last_played_vienna": "2026-12-29 18:20:21 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -514,6 +503,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-29 22:44:22Z",
     "last_played_vienna": "2026-12-29 23:44:22 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "John Coltrane",
+    "title": "Equinox",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 13:28:55Z",
+    "last_played_vienna": "2026-12-30 14:28:55 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
