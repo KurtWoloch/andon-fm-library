@@ -5,7 +5,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 05:08:20Z",
     "last_played_vienna": "2026-12-29 06:08:20 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -544,7 +544,7 @@
     "type": "Station-Specific",
     "play_count_total": 10,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-29 06:57:50Z",
     "last_played_vienna": "2026-12-29 07:57:50 MEZ",
     "source": "Scraper Logs (GNR Play History)"

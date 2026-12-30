@@ -361,18 +361,6 @@
   },
   {
     "artist": "Weezer",
-    "title": "I Just Threw Out The Love Of My Dreams",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-25 17:54:07Z",
-    "last_played_vienna": "2026-12-25 18:54:07 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Weezer",
     "title": "Pink Triangle (Album Version)",
     "type": "Station-Specific",
     "play_count_total": 4,
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-10-08 01:35:19Z",
     "last_played_vienna": "2026-10-08 03:35:19 MESZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Queen",
+    "title": "The Show Must Go On",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-11-30 04:10:03Z",
+    "last_played_vienna": "2026-11-30 05:10:03 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
