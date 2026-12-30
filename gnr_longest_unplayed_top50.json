@@ -44,17 +44,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Kavinsky",
-    "title": "Nightcall",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 09:15:56Z",
-    "last_played_vienna": "2026-12-12 10:15:56 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Lord Huron",
     "title": "The Night We Met",
     "type": "Station-Specific",
@@ -152,17 +141,6 @@
     "last_played": "2026-12-14 18:06:17Z",
     "last_played_vienna": "2026-12-14 19:06:17 MEZ",
     "source": "Shared Library"
-  },
-  {
-    "artist": "Thelonious Monk",
-    "title": "'Round Midnight (Remastered 2013)",
-    "type": "Station-Specific",
-    "play_count_total": 82,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-15 02:00:51Z",
-    "last_played_vienna": "2026-12-15 03:00:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
   },
   {
     "artist": "Teddy Swims",
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 00:41:10Z",
     "last_played_vienna": "2026-12-17 01:41:10 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Lana Del Rey",
+    "title": "Diet Mountain Dew",
+    "type": "Shared",
+    "play_count_total": 69,
+    "play_count_30d": 13,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:45:42Z",
+    "last_played_vienna": "2026-12-17 01:45:42 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Pete Seeger",
+    "title": "Solidarity Forever",
+    "type": "Shared",
+    "play_count_total": 87,
+    "play_count_30d": 8,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 00:55:10Z",
+    "last_played_vienna": "2026-12-17 01:55:10 MEZ",
     "source": "Shared Library"
   }
 ]
