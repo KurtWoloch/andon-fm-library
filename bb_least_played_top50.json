@@ -336,18 +336,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "KALUSH",
-    "title": "Stefania (Kalush Orchestra)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 11:13:09Z",
-    "last_played_vienna": "2026-12-26 12:13:09 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Boney M.",
     "title": "Daddy Cool",
     "type": "Station-Specific",
@@ -461,7 +449,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 03:42:24Z",
     "last_played_vienna": "2026-12-30 04:42:24 MEZ",
     "file_id": "",
@@ -473,7 +461,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 03:53:54Z",
     "last_played_vienna": "2026-12-30 04:53:54 MEZ",
     "file_id": "",
@@ -485,7 +473,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 04:08:54Z",
     "last_played_vienna": "2026-12-30 05:08:54 MEZ",
     "file_id": "",
@@ -581,7 +569,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 05:43:25Z",
     "last_played_vienna": "2026-12-30 06:43:25 MEZ",
     "file_id": "",
@@ -596,6 +584,18 @@
     "play_count_24h": 1,
     "last_played": "2026-12-30 12:31:55Z",
     "last_played_vienna": "2026-12-30 13:31:55 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Clay K Slider",
+    "title": "Mayonaka no Door/Stay With Me",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 1,
+    "last_played": "2026-12-30 13:03:26Z",
+    "last_played_vienna": "2026-12-30 14:03:26 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
