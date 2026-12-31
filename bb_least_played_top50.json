@@ -48,18 +48,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "The Cars",
-    "title": "Drive",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-27 08:38:43Z",
-    "last_played_vienna": "2026-12-27 09:38:43 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Taylor Swift",
     "title": "The Fate of Ophelia",
     "type": "Station-Specific",
@@ -152,6 +140,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-28 17:47:19Z",
     "last_played_vienna": "2026-12-28 18:47:19 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "The Cars",
+    "title": "Drive",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2026-12-31 14:40:29Z",
+    "last_played_vienna": "2026-12-31 15:40:29 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -348,18 +348,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "YOASOBI",
-    "title": "Idol",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-26 22:39:40Z",
-    "last_played_vienna": "2026-12-26 23:39:40 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Wet",
     "title": "Old Bone",
     "type": "Station-Specific",
@@ -485,7 +473,7 @@
     "type": "Station-Specific",
     "play_count_total": 4,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 13:15:26Z",
     "last_played_vienna": "2026-12-30 14:15:26 MEZ",
     "file_id": "",
@@ -581,7 +569,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 12:31:55Z",
     "last_played_vienna": "2026-12-30 13:31:55 MEZ",
     "file_id": "",
@@ -593,9 +581,21 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-30 13:03:26Z",
     "last_played_vienna": "2026-12-30 14:03:26 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-30 13:33:56Z",
+    "last_played_vienna": "2026-12-30 14:33:56 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
