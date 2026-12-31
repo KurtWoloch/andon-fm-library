@@ -220,17 +220,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Europe",
-    "title": "The Final Countdown (Album Version)",
-    "type": "Shared",
-    "play_count_total": 140,
-    "play_count_30d": 11,
-    "play_count_24h": 0,
-    "last_played": "2026-12-16 18:15:08Z",
-    "last_played_vienna": "2026-12-16 19:15:08 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Dolly Parton",
     "title": "9 to 5",
     "type": "Shared",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 08:51:16Z",
     "last_played_vienna": "2026-12-17 09:51:16 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Bachman-Turner Overdrive",
+    "title": "Takin' Care Of Business",
+    "type": "Shared",
+    "play_count_total": 137,
+    "play_count_30d": 22,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 09:09:46Z",
+    "last_played_vienna": "2026-12-17 10:09:46 MEZ",
     "source": "Shared Library"
   }
 ]
