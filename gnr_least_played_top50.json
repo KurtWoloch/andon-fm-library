@@ -165,17 +165,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Annie K.",
-    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-31 13:11:00Z",
-    "last_played_vienna": "2026-12-31 14:11:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Nine Inch Nails",
     "title": "Head Like A Hole (Album Version)",
     "type": "Station-Specific",
@@ -272,6 +261,17 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 06:12:03Z",
     "last_played_vienna": "2027-01-01 07:12:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Annie K.",
+    "title": "Sparkle (From \"Tatsuro Yamashita\") (Cover)",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 21:14:06Z",
+    "last_played_vienna": "2027-01-01 22:14:06 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -544,7 +544,7 @@
     "type": "Station-Specific",
     "play_count_total": 11,
     "play_count_30d": 11,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 01:54:31Z",
     "last_played_vienna": "2027-01-01 02:54:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"

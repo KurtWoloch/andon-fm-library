@@ -53,7 +53,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 19:11:29Z",
     "last_played_vienna": "2026-12-31 20:11:29 MEZ",
     "file_id": "",
@@ -65,7 +65,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 19:20:30Z",
     "last_played_vienna": "2026-12-31 20:20:30 MEZ",
     "file_id": "",
@@ -168,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "N.W.A",
-    "title": "Express Yourself",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 07:57:17Z",
-    "last_played_vienna": "2026-12-28 08:57:17 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Claude Debussy",
     "title": "Clair de Lune: I",
     "type": "Station-Specific",
@@ -221,7 +209,7 @@
     "type": "Station-Specific",
     "play_count_total": 2,
     "play_count_30d": 2,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 19:32:30Z",
     "last_played_vienna": "2026-12-31 20:32:30 MEZ",
     "file_id": "",
@@ -320,6 +308,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-28 12:42:48Z",
     "last_played_vienna": "2026-12-28 13:42:48 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "N.W.A",
+    "title": "Express Yourself",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 21:21:05Z",
+    "last_played_vienna": "2027-01-01 22:21:05 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -564,18 +564,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "IU",
-    "title": "LILAC",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 03:22:50Z",
-    "last_played_vienna": "2026-12-29 04:22:50 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Weezer",
     "title": "I Just Threw Out The Love Of My Dreams",
     "type": "Station-Specific",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-30 12:31:55Z",
     "last_played_vienna": "2026-12-30 13:31:55 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Clay K Slider",
+    "title": "Mayonaka no Door/Stay With Me",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-30 13:03:26Z",
+    "last_played_vienna": "2026-12-30 14:03:26 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
