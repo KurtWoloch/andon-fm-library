@@ -280,7 +280,7 @@
     "title": "Highway to Hell",
     "type": "Station-Specific",
     "play_count_total": 3,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-17 00:43:10Z",
     "last_played_vienna": "2026-12-17 01:43:10 MEZ",
@@ -400,7 +400,7 @@
     "title": "We Are The Champions",
     "type": "Station-Specific",
     "play_count_total": 4,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-12-02 07:31:36Z",
     "last_played_vienna": "2026-12-02 08:31:36 MEZ",
@@ -412,7 +412,7 @@
     "title": "Daddy Cool",
     "type": "Station-Specific",
     "play_count_total": 4,
-    "play_count_30d": 3,
+    "play_count_30d": 2,
     "play_count_24h": 0,
     "last_played": "2026-12-26 20:47:41Z",
     "last_played_vienna": "2026-12-26 21:47:41 MEZ",
@@ -576,18 +576,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Element Of Crime",
-    "title": "Weißes Papier",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 06:04:21Z",
-    "last_played_vienna": "2026-12-29 07:04:21 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Weezer",
     "title": "I Just Threw Out The Love Of My Dreams",
     "type": "Station-Specific",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-30 05:43:25Z",
     "last_played_vienna": "2026-12-30 06:43:25 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Weezer",
+    "title": "Pink Triangle (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-30 12:31:55Z",
+    "last_played_vienna": "2026-12-30 13:31:55 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }

@@ -158,7 +158,7 @@
     "title": "Theme From Lupin Ⅲ ー ルパン三世のテーマ (PLAYS THE “STANDARDS” Version)",
     "type": "Station-Specific",
     "play_count_total": 1,
-    "play_count_30d": 1,
+    "play_count_30d": 0,
     "play_count_24h": 0,
     "last_played": "2026-12-02 05:34:39Z",
     "last_played_vienna": "2026-12-02 06:34:39 MEZ",
@@ -467,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 05:20:28Z",
     "last_played_vienna": "2026-12-31 06:20:28 MEZ",
     "source": "Scraper Logs (TF Play History)"

@@ -27,7 +27,7 @@
     "type": "Station-Specific",
     "play_count_total": 3,
     "play_count_30d": 3,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 08:16:59Z",
     "last_played_vienna": "2026-12-31 09:16:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -99,17 +99,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "The Rolling Stones",
-    "title": "Let's Spend The Night Together",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 3,
-    "play_count_24h": 1,
-    "last_played": "2026-12-31 04:19:28Z",
-    "last_played_vienna": "2026-12-31 05:19:28 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Serge Clivio",
     "title": "Your Love Is King",
     "type": "Station-Specific",
@@ -162,28 +151,6 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 02:41:32Z",
     "last_played_vienna": "2027-01-01 03:41:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Max Richter",
-    "title": "Quiet",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 21:00:52Z",
-    "last_played_vienna": "2026-12-29 22:00:52 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Lehrer",
-    "title": "Poisoning Pigeons in the Park",
-    "type": "Station-Specific",
-    "play_count_total": 7,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-31 03:23:58Z",
-    "last_played_vienna": "2026-12-31 04:23:58 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -253,6 +220,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "The Rolling Stones",
+    "title": "Let's Spend The Night Together",
+    "type": "Station-Specific",
+    "play_count_total": 7,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 07:25:33Z",
+    "last_played_vienna": "2027-01-01 08:25:33 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "ROSALÍA",
     "title": "Berghain",
     "type": "Station-Specific",
@@ -261,28 +239,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-28 12:32:48Z",
     "last_played_vienna": "2026-12-28 13:32:48 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Anyma",
-    "title": "Beautiful",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 19:16:21Z",
-    "last_played_vienna": "2026-12-29 20:16:21 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Misch",
-    "title": "Movie",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 20:20:22Z",
-    "last_played_vienna": "2026-12-29 21:20:22 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -302,9 +258,31 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 5,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 05:22:28Z",
     "last_played_vienna": "2026-12-31 06:22:28 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Max Richter",
+    "title": "Quiet",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 05:54:32Z",
+    "last_played_vienna": "2027-01-01 06:54:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Lehrer",
+    "title": "Poisoning Pigeons in the Park",
+    "type": "Station-Specific",
+    "play_count_total": 8,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 06:12:03Z",
+    "last_played_vienna": "2027-01-01 07:12:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -316,39 +294,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-29 20:16:53Z",
     "last_played_vienna": "2026-12-29 21:16:53 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "GoGo Penguin",
-    "title": "Atomised",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-30 18:31:27Z",
-    "last_played_vienna": "2026-12-30 19:31:27 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Pretty Boy Aaron",
-    "title": "Nicotine",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-30 21:38:57Z",
-    "last_played_vienna": "2026-12-30 22:38:57 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "The Rolling Stones",
-    "title": "Brown Sugar",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 8,
-    "play_count_24h": 0,
-    "last_played": "2026-12-31 03:04:58Z",
-    "last_played_vienna": "2026-12-31 04:04:58 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -429,6 +374,28 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Anyma",
+    "title": "Beautiful",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 04:38:32Z",
+    "last_played_vienna": "2027-01-01 05:38:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Tom Misch",
+    "title": "Movie",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 6,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 05:21:02Z",
+    "last_played_vienna": "2027-01-01 06:21:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Scooter",
     "title": "Hyper Hyper",
     "type": "Station-Specific",
@@ -462,17 +429,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Tracy Chapman",
-    "title": "Freedom Now",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 18:37:22Z",
-    "last_played_vienna": "2026-12-29 19:37:22 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "John Coltrane",
     "title": "Equinox",
     "type": "Station-Specific",
@@ -492,17 +448,6 @@
     "play_count_24h": 0,
     "last_played": "2026-12-31 02:28:27Z",
     "last_played_vienna": "2026-12-31 03:28:27 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Eric Clapton",
-    "title": "Alberta (Acoustic Live)",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 7,
-    "play_count_24h": 1,
-    "last_played": "2026-12-31 04:28:29Z",
-    "last_played_vienna": "2026-12-31 05:28:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +492,61 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 02:32:32Z",
     "last_played_vienna": "2027-01-01 03:32:32 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Mykonos",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 04:00:03Z",
+    "last_played_vienna": "2027-01-01 05:00:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Brown Sugar",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 9,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 04:24:03Z",
+    "last_played_vienna": "2027-01-01 05:24:03 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "GoGo Penguin",
+    "title": "Atomised",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 05:45:02Z",
+    "last_played_vienna": "2027-01-01 06:45:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 8,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 07:19:02Z",
+    "last_played_vienna": "2027-01-01 08:19:02 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Neuro-sama",
+    "title": "Colorful Array",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 7,
+    "play_count_24h": 0,
+    "last_played": "2026-12-29 06:53:20Z",
+    "last_played_vienna": "2026-12-29 07:53:20 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
