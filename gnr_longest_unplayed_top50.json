@@ -11,17 +11,6 @@
     "source": "Shared Library"
   },
   {
-    "artist": "Lord Huron",
-    "title": "The Night We Met",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-12 09:20:26Z",
-    "last_played_vienna": "2026-12-12 10:20:26 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Tove Lo",
     "title": "No One Dies From Love",
     "type": "Shared",
@@ -543,10 +532,21 @@
     "title": "Takin' Care Of Business",
     "type": "Shared",
     "play_count_total": 137,
-    "play_count_30d": 22,
+    "play_count_30d": 21,
     "play_count_24h": 0,
     "last_played": "2026-12-17 09:09:46Z",
     "last_played_vienna": "2026-12-17 10:09:46 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Benson Boone",
+    "title": "Beautiful Things",
+    "type": "Shared",
+    "play_count_total": 66,
+    "play_count_30d": 15,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 09:25:46Z",
+    "last_played_vienna": "2026-12-17 10:25:46 MEZ",
     "source": "Shared Library"
   }
 ]
