@@ -5,7 +5,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 09:00:59Z",
     "last_played_vienna": "2026-12-31 10:00:59 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -41,17 +41,6 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 01:15:00Z",
     "last_played_vienna": "2027-01-01 02:15:00 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Eric Clapton",
-    "title": "Realization (2000 Remaster) (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 22:26:33Z",
-    "last_played_vienna": "2026-12-24 23:26:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -93,9 +82,20 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 5,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 01:29:31Z",
     "last_played_vienna": "2027-01-01 02:29:31 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Eric Clapton",
+    "title": "Realization (2000 Remaster) (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 09:45:33Z",
+    "last_played_vienna": "2027-01-01 10:45:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -104,7 +104,7 @@
     "type": "Station-Specific",
     "play_count_total": 6,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 09:49:29Z",
     "last_played_vienna": "2026-12-31 10:49:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -159,7 +159,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 10:35:29Z",
     "last_played_vienna": "2026-12-31 11:35:29 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -170,7 +170,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 6,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 13:11:00Z",
     "last_played_vienna": "2026-12-31 14:11:00 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -192,7 +192,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 01:33:00Z",
     "last_played_vienna": "2027-01-01 02:33:00 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -203,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 7,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 01:41:01Z",
     "last_played_vienna": "2027-01-01 02:41:01 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -228,17 +228,6 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 07:25:33Z",
     "last_played_vienna": "2027-01-01 08:25:33 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "ROSALÍA",
-    "title": "Berghain",
-    "type": "Station-Specific",
-    "play_count_total": 8,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 12:32:48Z",
-    "last_played_vienna": "2026-12-28 13:32:48 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -302,7 +291,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 9,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 01:50:31Z",
     "last_played_vienna": "2027-01-01 02:50:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -346,7 +335,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 9,
-    "play_count_24h": 2,
+    "play_count_24h": 1,
     "last_played": "2027-01-01 03:06:03Z",
     "last_played_vienna": "2027-01-01 04:06:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -396,25 +385,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Scooter",
-    "title": "Hyper Hyper",
+    "artist": "ROSALÍA",
+    "title": "Berghain",
     "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 5,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 11:29:48Z",
-    "last_played_vienna": "2026-12-28 12:29:48 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Astrud Gilberto",
-    "title": "Água de Beber",
-    "type": "Station-Specific",
-    "play_count_total": 10,
+    "play_count_total": 9,
     "play_count_30d": 7,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 11:44:48Z",
-    "last_played_vienna": "2026-12-28 12:44:48 MEZ",
+    "play_count_24h": 1,
+    "last_played": "2027-01-01 12:14:03Z",
+    "last_played_vienna": "2027-01-01 13:14:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-12-29 06:53:20Z",
     "last_played_vienna": "2026-12-29 07:53:20 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Cigarettes After Sex",
+    "title": "Young & Dumb",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2026-12-29 08:42:51Z",
+    "last_played_vienna": "2026-12-29 09:42:51 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Grimes",
+    "title": "Oblivion",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 11,
+    "play_count_24h": 2,
+    "last_played": "2027-01-01 01:54:31Z",
+    "last_played_vienna": "2027-01-01 02:54:31 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

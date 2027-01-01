@@ -440,17 +440,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Peggy Lee",
-    "title": "Black Coffee (Single Version)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-30 11:15:55Z",
-    "last_played_vienna": "2026-12-30 12:15:55 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "David Bowie",
     "title": "Lazarus",
     "type": "Station-Specific",
@@ -478,7 +467,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 09:17:28Z",
     "last_played_vienna": "2026-12-31 10:17:28 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -489,7 +478,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 11:56:29Z",
     "last_played_vienna": "2026-12-31 12:56:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -500,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 12:21:59Z",
     "last_played_vienna": "2026-12-31 13:21:59 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-31 17:24:29Z",
     "last_played_vienna": "2026-12-31 18:24:29 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Tan Dun",
+    "title": "The Eternal Vow",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-31 20:15:30Z",
+    "last_played_vienna": "2026-12-31 21:15:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

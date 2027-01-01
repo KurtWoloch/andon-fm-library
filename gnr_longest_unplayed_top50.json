@@ -33,17 +33,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Ben&Ben",
-    "title": "Maybe The Night",
-    "type": "Shared",
-    "play_count_total": 96,
-    "play_count_30d": 9,
-    "play_count_24h": 0,
-    "last_played": "2026-12-14 10:17:45Z",
-    "last_played_vienna": "2026-12-14 11:17:45 MEZ",
-    "source": "Shared Library"
-  },
-  {
     "artist": "Lucy Dacus",
     "title": "Night Shift",
     "type": "Shared",
@@ -532,7 +521,7 @@
     "title": "Takin' Care Of Business",
     "type": "Shared",
     "play_count_total": 137,
-    "play_count_30d": 20,
+    "play_count_30d": 19,
     "play_count_24h": 0,
     "last_played": "2026-12-17 09:09:46Z",
     "last_played_vienna": "2026-12-17 10:09:46 MEZ",
@@ -547,6 +536,17 @@
     "play_count_24h": 0,
     "last_played": "2026-12-17 09:25:46Z",
     "last_played_vienna": "2026-12-17 10:25:46 MEZ",
+    "source": "Shared Library"
+  },
+  {
+    "artist": "Bleachers",
+    "title": "I Wanna Get Better",
+    "type": "Shared",
+    "play_count_total": 57,
+    "play_count_30d": 16,
+    "play_count_24h": 0,
+    "last_played": "2026-12-17 09:59:16Z",
+    "last_played_vienna": "2026-12-17 10:59:16 MEZ",
     "source": "Shared Library"
   }
 ]
