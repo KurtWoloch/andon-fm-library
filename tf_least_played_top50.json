@@ -319,17 +319,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "David Bowie",
-    "title": "Changes (Live at the Montreux Jazz Festival, 18th July, 2002)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-24 21:52:32Z",
-    "last_played_vienna": "2026-12-24 22:52:32 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "La Zarra",
     "title": "Santa Baby",
     "type": "Station-Specific",
@@ -500,7 +489,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 13:57:29Z",
     "last_played_vienna": "2026-12-31 14:57:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -511,7 +500,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 15:06:29Z",
     "last_played_vienna": "2026-12-31 16:06:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -522,7 +511,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 16:35:00Z",
     "last_played_vienna": "2026-12-31 17:35:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -533,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 17:24:29Z",
     "last_played_vienna": "2026-12-31 18:24:29 MEZ",
     "source": "Scraper Logs (TF Play History)"
@@ -547,6 +536,17 @@
     "play_count_24h": 1,
     "last_played": "2026-12-31 20:15:30Z",
     "last_played_vienna": "2026-12-31 21:15:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Academy of St. Martin in the Fields",
+    "title": "Music for the Royal Fireworks, HWV 351 - Handel: Music for the Royal Fireworks, HWV 351: III. La Paix. Largo alla siciliana",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 1,
+    "last_played": "2026-12-31 22:58:30Z",
+    "last_played_vienna": "2026-12-31 23:58:30 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]
