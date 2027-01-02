@@ -66,17 +66,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Swan Dive",
-    "title": "Butterfly Come Home",
-    "type": "Station-Specific",
-    "play_count_total": 5,
-    "play_count_30d": 3,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 18:27:51Z",
-    "last_played_vienna": "2026-12-29 19:27:51 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Beyoncé",
     "title": "LISTEN",
     "type": "Station-Specific",
@@ -140,6 +129,17 @@
     "play_count_24h": 0,
     "last_played": "2027-01-01 01:37:00Z",
     "last_played_vienna": "2027-01-01 02:37:00 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Swan Dive",
+    "title": "Butterfly Come Home",
+    "type": "Station-Specific",
+    "play_count_total": 6,
+    "play_count_30d": 4,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 13:18:08Z",
+    "last_played_vienna": "2027-01-02 14:18:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -268,7 +268,7 @@
     "title": "Sem Contenção",
     "type": "Station-Specific",
     "play_count_total": 9,
-    "play_count_30d": 5,
+    "play_count_30d": 4,
     "play_count_24h": 0,
     "last_played": "2026-12-29 20:16:53Z",
     "last_played_vienna": "2026-12-29 21:16:53 MEZ",
@@ -290,7 +290,7 @@
     "title": "Beautiful",
     "type": "Station-Specific",
     "play_count_total": 9,
-    "play_count_30d": 8,
+    "play_count_30d": 7,
     "play_count_24h": 0,
     "last_played": "2027-01-01 04:38:32Z",
     "last_played_vienna": "2027-01-01 05:38:32 MEZ",
@@ -302,7 +302,7 @@
     "type": "Station-Specific",
     "play_count_total": 9,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 12:14:03Z",
     "last_played_vienna": "2027-01-01 13:14:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -378,7 +378,7 @@
     "title": "Mykonos",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 8,
+    "play_count_30d": 7,
     "play_count_24h": 0,
     "last_played": "2027-01-01 04:00:03Z",
     "last_played_vienna": "2027-01-01 05:00:03 MEZ",
@@ -407,28 +407,6 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Billy Joel",
-    "title": "Vienna (Album Version)",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 10,
-    "play_count_24h": 1,
-    "last_played": "2027-01-02 04:40:37Z",
-    "last_played_vienna": "2027-01-02 05:40:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Daughter",
-    "title": "Youth",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 10,
-    "play_count_24h": 1,
-    "last_played": "2027-01-02 04:49:07Z",
-    "last_played_vienna": "2027-01-02 05:49:07 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Kavinsky",
     "title": "Nightcall",
     "type": "Station-Specific",
@@ -440,47 +418,14 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Men I Trust",
-    "title": "Show Me How",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 10,
-    "play_count_24h": 1,
-    "last_played": "2027-01-02 05:25:37Z",
-    "last_played_vienna": "2027-01-02 06:25:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
     "artist": "Hapa",
     "title": "Haleakala",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 8,
+    "play_count_30d": 7,
     "play_count_24h": 1,
     "last_played": "2027-01-02 05:38:37Z",
     "last_played_vienna": "2027-01-02 06:38:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Kali Uchis",
-    "title": "Loner",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 9,
-    "play_count_24h": 1,
-    "last_played": "2027-01-02 05:42:37Z",
-    "last_played_vienna": "2027-01-02 06:42:37 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Misch",
-    "title": "Movie",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 7,
-    "play_count_24h": 1,
-    "last_played": "2027-01-02 06:16:37Z",
-    "last_played_vienna": "2027-01-02 07:16:37 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -539,14 +484,69 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Astrud Gilberto",
-    "title": "Água de Beber",
+    "artist": "Sharon Van Etten",
+    "title": "Seventeen",
     "type": "Station-Specific",
     "play_count_total": 11,
-    "play_count_30d": 8,
-    "play_count_24h": 0,
-    "last_played": "2027-01-01 10:21:03Z",
-    "last_played_vienna": "2027-01-01 11:21:03 MEZ",
+    "play_count_30d": 11,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 04:44:37Z",
+    "last_played_vienna": "2027-01-02 05:44:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Rhye",
+    "title": "Open",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 11,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 04:58:07Z",
+    "last_played_vienna": "2027-01-02 05:58:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Pretty Boy Aaron",
+    "title": "Nicotine",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 9,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 06:50:07Z",
+    "last_played_vienna": "2027-01-02 07:50:07 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Billy Joel",
+    "title": "Vienna (Album Version)",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 11,
+    "play_count_24h": 2,
+    "last_played": "2027-01-02 12:43:38Z",
+    "last_played_vienna": "2027-01-02 13:43:38 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Daughter",
+    "title": "Youth",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 11,
+    "play_count_24h": 2,
+    "last_played": "2027-01-02 12:47:38Z",
+    "last_played_vienna": "2027-01-02 13:47:38 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Men I Trust",
+    "title": "Show Me How",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 10,
+    "play_count_24h": 2,
+    "last_played": "2027-01-02 13:01:08Z",
+    "last_played_vienna": "2027-01-02 14:01:08 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]

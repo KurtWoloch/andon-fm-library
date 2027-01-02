@@ -313,7 +313,7 @@
     "type": "Station-Specific",
     "play_count_total": 10,
     "play_count_30d": 10,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 13:49:04Z",
     "last_played_vienna": "2027-01-01 14:49:04 MEZ",
     "source": "Scraper Logs (OA Play History)"
