@@ -429,17 +429,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "LCD Soundsystem",
-    "title": "Dance Yrself Clean",
-    "type": "Station-Specific",
-    "play_count_total": 16,
-    "play_count_30d": 16,
-    "play_count_24h": 2,
-    "last_played": "2027-01-01 05:49:03Z",
-    "last_played_vienna": "2027-01-01 06:49:03 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "TV Girl",
     "title": "Not Allowed",
     "type": "Station-Specific",
@@ -484,6 +473,17 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
+    "artist": "LCD Soundsystem",
+    "title": "Dance Yrself Clean",
+    "type": "Station-Specific",
+    "play_count_total": 17,
+    "play_count_30d": 17,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 04:07:06Z",
+    "last_played_vienna": "2027-01-02 05:07:06 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
     "artist": "Wham!",
     "title": "Last Christmas (Single Version)",
     "type": "Shared",
@@ -522,7 +522,7 @@
     "type": "Station-Specific",
     "play_count_total": 19,
     "play_count_30d": 14,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 03:09:01Z",
     "last_played_vienna": "2027-01-01 04:09:01 MEZ",
     "source": "Scraper Logs (OA Play History)"

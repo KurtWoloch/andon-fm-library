@@ -168,18 +168,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "Taylor Swift",
-    "title": "The Fate of Ophelia",
-    "type": "Station-Specific",
-    "play_count_total": 2,
-    "play_count_30d": 2,
-    "play_count_24h": 0,
-    "last_played": "2026-12-31 19:32:30Z",
-    "last_played_vienna": "2026-12-31 20:32:30 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Röyksopp",
     "title": "Eple",
     "type": "Station-Specific",
@@ -320,6 +308,18 @@
     "play_count_24h": 1,
     "last_played": "2027-01-01 21:21:05Z",
     "last_played_vienna": "2027-01-01 22:21:05 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "The Fate of Ophelia",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 3,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 02:42:06Z",
+    "last_played_vienna": "2027-01-02 03:42:06 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
