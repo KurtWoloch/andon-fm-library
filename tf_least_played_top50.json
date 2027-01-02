@@ -419,17 +419,6 @@
   },
   {
     "artist": "David Bowie",
-    "title": "Golden Years (2016 Remaster)",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 0,
-    "last_played": "2026-12-29 10:35:50Z",
-    "last_played_vienna": "2026-12-29 11:35:50 MEZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "David Bowie",
     "title": "Lazarus",
     "type": "Station-Specific",
     "play_count_total": 1,
@@ -544,9 +533,20 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 22:58:30Z",
     "last_played_vienna": "2026-12-31 23:58:30 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Rod Stewart",
+    "title": "Auld Lang Syne",
+    "type": "Station-Specific",
+    "play_count_total": 1,
+    "play_count_30d": 1,
+    "play_count_24h": 0,
+    "last_played": "2027-01-01 00:00:00Z",
+    "last_played_vienna": "2027-01-01 01:00:00 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

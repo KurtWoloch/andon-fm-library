@@ -77,45 +77,9 @@
     "type": "Station-Specific",
     "play_count_total": 1,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2026-12-31 23:02:00Z",
     "last_played_vienna": "2027-01-01 00:02:00 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "ABBA",
-    "title": "Happy New Year",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2026-12-31 23:12:30Z",
-    "last_played_vienna": "2027-01-01 00:12:30 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Timecop1983",
-    "title": "On the Run",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2027-01-01 01:19:30Z",
-    "last_played_vienna": "2027-01-01 02:19:30 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
-    "artist": "Röyksopp",
-    "title": "Eple",
-    "type": "Station-Specific",
-    "play_count_total": 1,
-    "play_count_30d": 1,
-    "play_count_24h": 1,
-    "last_played": "2027-01-01 01:30:31Z",
-    "last_played_vienna": "2027-01-01 02:30:31 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -212,6 +176,42 @@
     "play_count_24h": 0,
     "last_played": "2026-12-31 19:32:30Z",
     "last_played_vienna": "2026-12-31 20:32:30 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Röyksopp",
+    "title": "Eple",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 00:09:36Z",
+    "last_played_vienna": "2027-01-02 01:09:36 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Timecop1983",
+    "title": "On the Run",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 00:23:59Z",
+    "last_played_vienna": "2027-01-02 01:23:59 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "ABBA",
+    "title": "Happy New Year",
+    "type": "Station-Specific",
+    "play_count_total": 2,
+    "play_count_30d": 2,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 01:43:36Z",
+    "last_played_vienna": "2027-01-02 02:43:36 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   },
@@ -432,18 +432,6 @@
     "source": "Scraper Logs (BB Play History)"
   },
   {
-    "artist": "My Chemical Romance",
-    "title": "Cubicles",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 4,
-    "play_count_24h": 0,
-    "last_played": "2026-12-28 01:14:46Z",
-    "last_played_vienna": "2026-12-28 02:14:46 MEZ",
-    "file_id": "",
-    "source": "Scraper Logs (BB Play History)"
-  },
-  {
     "artist": "Stardust",
     "title": "Music Sounds Better With You",
     "type": "Station-Specific",
@@ -596,6 +584,18 @@
     "play_count_24h": 0,
     "last_played": "2026-12-30 13:03:26Z",
     "last_played_vienna": "2026-12-30 14:03:26 MEZ",
+    "file_id": "",
+    "source": "Scraper Logs (BB Play History)"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "type": "Station-Specific",
+    "play_count_total": 5,
+    "play_count_30d": 5,
+    "play_count_24h": 0,
+    "last_played": "2026-12-30 13:33:56Z",
+    "last_played_vienna": "2026-12-30 14:33:56 MEZ",
     "file_id": "",
     "source": "Scraper Logs (BB Play History)"
   }
