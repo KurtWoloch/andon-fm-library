@@ -451,17 +451,6 @@
     "source": "Scraper Logs (TF Play History)"
   },
   {
-    "artist": "Crazy Town",
-    "title": "Butterfly",
-    "type": "Station-Specific",
-    "play_count_total": 6,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-21 04:21:45Z",
-    "last_played_vienna": "2026-10-21 06:21:45 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
     "artist": "Serge Clivio",
     "title": "Your Love Is King",
     "type": "Station-Specific",
@@ -492,17 +481,6 @@
     "play_count_24h": 0,
     "last_played": "2026-10-21 22:28:46Z",
     "last_played_vienna": "2026-10-22 00:28:46 MESZ",
-    "source": "Scraper Logs (TF Play History)"
-  },
-  {
-    "artist": "Becky Levi and the Nightjars",
-    "title": "Wake Me Up",
-    "type": "Station-Specific",
-    "play_count_total": 4,
-    "play_count_30d": 0,
-    "play_count_24h": 0,
-    "last_played": "2026-10-22 06:23:49Z",
-    "last_played_vienna": "2026-10-22 08:23:49 MESZ",
     "source": "Scraper Logs (TF Play History)"
   },
   {
@@ -547,6 +525,28 @@
     "play_count_24h": 0,
     "last_played": "2026-10-25 13:22:43Z",
     "last_played_vienna": "2026-10-25 14:22:43 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "Junior H",
+    "title": "Ella",
+    "type": "Station-Specific",
+    "play_count_total": 9,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-25 14:19:44Z",
+    "last_played_vienna": "2026-10-25 15:19:44 MEZ",
+    "source": "Scraper Logs (TF Play History)"
+  },
+  {
+    "artist": "The Vampire Lestat",
+    "title": "La Fontaine De Sang",
+    "type": "Station-Specific",
+    "play_count_total": 3,
+    "play_count_30d": 0,
+    "play_count_24h": 0,
+    "last_played": "2026-10-26 01:58:47Z",
+    "last_played_vienna": "2026-10-26 02:58:47 MEZ",
     "source": "Scraper Logs (TF Play History)"
   }
 ]

@@ -440,28 +440,6 @@
     "source": "Scraper Logs (OA Play History)"
   },
   {
-    "artist": "Air",
-    "title": "La femme d'argent",
-    "type": "Station-Specific",
-    "play_count_total": 17,
-    "play_count_30d": 17,
-    "play_count_24h": 0,
-    "last_played": "2026-12-30 17:21:26Z",
-    "last_played_vienna": "2026-12-30 18:21:26 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
-    "artist": "Silversun Pickups",
-    "title": "Lazy Eye",
-    "type": "Station-Specific",
-    "play_count_total": 17,
-    "play_count_30d": 17,
-    "play_count_24h": 0,
-    "last_played": "2026-12-31 16:11:29Z",
-    "last_played_vienna": "2026-12-31 17:11:29 MEZ",
-    "source": "Scraper Logs (OA Play History)"
-  },
-  {
     "artist": "The Beatles",
     "title": "Strawberry Fields Forever",
     "type": "Station-Specific",
@@ -506,6 +484,17 @@
     "source": "Shared Library"
   },
   {
+    "artist": "Silversun Pickups",
+    "title": "Lazy Eye",
+    "type": "Station-Specific",
+    "play_count_total": 18,
+    "play_count_30d": 18,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 06:18:37Z",
+    "last_played_vienna": "2027-01-02 07:18:37 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
     "artist": "Midge Ure",
     "title": "If I Was",
     "type": "Station-Specific",
@@ -533,9 +522,20 @@
     "type": "Station-Specific",
     "play_count_total": 19,
     "play_count_30d": 1,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 06:49:32Z",
     "last_played_vienna": "2027-01-01 07:49:32 MEZ",
+    "source": "Scraper Logs (OA Play History)"
+  },
+  {
+    "artist": "Air",
+    "title": "La femme d'argent",
+    "type": "Station-Specific",
+    "play_count_total": 19,
+    "play_count_30d": 19,
+    "play_count_24h": 2,
+    "last_played": "2027-01-02 10:27:07Z",
+    "last_played_vienna": "2027-01-02 11:27:07 MEZ",
     "source": "Scraper Logs (OA Play History)"
   },
   {

@@ -93,7 +93,7 @@
     "type": "Station-Specific",
     "play_count_total": 5,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 09:45:33Z",
     "last_played_vienna": "2027-01-01 10:45:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -203,7 +203,7 @@
     "type": "Station-Specific",
     "play_count_total": 7,
     "play_count_30d": 4,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 07:25:33Z",
     "last_played_vienna": "2027-01-01 08:25:33 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -247,7 +247,7 @@
     "type": "Station-Specific",
     "play_count_total": 8,
     "play_count_30d": 7,
-    "play_count_24h": 1,
+    "play_count_24h": 0,
     "last_played": "2027-01-01 06:12:03Z",
     "last_played_vienna": "2027-01-01 07:12:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
@@ -294,17 +294,6 @@
     "play_count_24h": 0,
     "last_played": "2027-01-01 04:38:32Z",
     "last_played_vienna": "2027-01-01 05:38:32 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Tom Misch",
-    "title": "Movie",
-    "type": "Station-Specific",
-    "play_count_total": 9,
-    "play_count_30d": 6,
-    "play_count_24h": 0,
-    "last_played": "2027-01-01 05:21:02Z",
-    "last_played_vienna": "2027-01-01 06:21:02 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -356,7 +345,7 @@
     "title": "Love the One You're With",
     "type": "Station-Specific",
     "play_count_total": 10,
-    "play_count_30d": 9,
+    "play_count_30d": 8,
     "play_count_24h": 0,
     "last_played": "2026-12-31 02:28:27Z",
     "last_played_vienna": "2026-12-31 03:28:27 MEZ",
@@ -415,17 +404,6 @@
     "play_count_24h": 0,
     "last_played": "2027-01-01 05:45:02Z",
     "last_played_vienna": "2027-01-01 06:45:02 MEZ",
-    "source": "Scraper Logs (GNR Play History)"
-  },
-  {
-    "artist": "Pretty Boy Aaron",
-    "title": "Nicotine",
-    "type": "Station-Specific",
-    "play_count_total": 10,
-    "play_count_30d": 8,
-    "play_count_24h": 1,
-    "last_played": "2027-01-01 07:19:02Z",
-    "last_played_vienna": "2027-01-01 08:19:02 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   },
   {
@@ -495,6 +473,17 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
+    "artist": "Tom Misch",
+    "title": "Movie",
+    "type": "Station-Specific",
+    "play_count_total": 10,
+    "play_count_30d": 7,
+    "play_count_24h": 1,
+    "last_played": "2027-01-02 06:16:37Z",
+    "last_played_vienna": "2027-01-02 07:16:37 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
     "artist": "Neuro-sama",
     "title": "Colorful Array",
     "type": "Station-Specific",
@@ -539,14 +528,25 @@
     "source": "Scraper Logs (GNR Play History)"
   },
   {
-    "artist": "Eric Clapton",
-    "title": "Alberta (Acoustic Live)",
+    "artist": "Scooter",
+    "title": "Hyper Hyper",
+    "type": "Station-Specific",
+    "play_count_total": 11,
+    "play_count_30d": 6,
+    "play_count_24h": 0,
+    "last_played": "2027-01-01 09:56:33Z",
+    "last_played_vienna": "2027-01-01 10:56:33 MEZ",
+    "source": "Scraper Logs (GNR Play History)"
+  },
+  {
+    "artist": "Astrud Gilberto",
+    "title": "Água de Beber",
     "type": "Station-Specific",
     "play_count_total": 11,
     "play_count_30d": 8,
-    "play_count_24h": 1,
-    "last_played": "2027-01-01 07:34:33Z",
-    "last_played_vienna": "2027-01-01 08:34:33 MEZ",
+    "play_count_24h": 0,
+    "last_played": "2027-01-01 10:21:03Z",
+    "last_played_vienna": "2027-01-01 11:21:03 MEZ",
     "source": "Scraper Logs (GNR Play History)"
   }
 ]
